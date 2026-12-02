@@ -1,0 +1,67 @@
+{
+ "name": "liquid-sun-hero",
+ "notes": "Liquid Sun end frame: UltraSmart on a round plinth, orange halves at its base, sun flare from behind the top of the bottle, key from high camera left. 9:16.",
+ "backdrop": {
+  "color": 0.5,
+  "y_back": 0.55,
+  "radius": 0.45
+ },
+ "plinth": {
+  "r": 0.072,
+  "h": 0.034
+ },
+ "products": [
+  {
+   "x": 0.0,
+   "y": 0.0,
+   "overcap": true
+  }
+ ],
+ "oranges": [
+  {
+   "x": -0.047,
+   "y": -0.004,
+   "z": 0.026,
+   "r": 0.03,
+   "yaw": 38,
+   "tilt": 52
+  },
+  {
+   "x": 0.047,
+   "y": -0.004,
+   "z": 0.026,
+   "r": 0.03,
+   "yaw": -38,
+   "tilt": 52
+  }
+ ],
+ "lights": [
+  {
+   "name": "key_high_camera_left",
+   "elev": 48,
+   "azim": -40,
+   "strength": 3.2,
+   "angle": 1.2
+  },
+  {
+   "name": "back_sun_behind_top",
+   "elev": 18,
+   "azim": 172,
+   "strength": 5.0,
+   "angle": 2.5
+  }
+ ],
+ "camera": {
+  "loc": [
+   0.0,
+   -0.66,
+   0.16
+  ],
+  "target": [
+   0.0,
+   0.0,
+   0.112
+  ],
+  "lens": 85
+ }
+}
