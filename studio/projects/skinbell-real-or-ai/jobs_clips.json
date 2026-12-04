@@ -5,9 +5,9 @@
   "body": {
    "model": "magi-2/image-to-video",
    "input": {
-    "prompt": "Very slow push-in from above. The full white coffee cup at the upper right tips over and falls onto its side; black coffee with golden crema gushes out and spreads fast across the white table in glossy rivers, flowing around the sunglasses, the bottle and the overcap, glinting in the hard sun. Sound: a porcelain clink, then a liquid gush and splatter; no music, no voices. The bottle never moves, never turns and never changes size; its label stays sharp and unchanged. High-end product commercial, real-world physics, true colour, fine film grain. No people, no new objects, no added text.",
-    "first_frame_url": "https://tempfile.aiquickdraw.com/seedream55/1796417866463-vd60n1o5ymn.png",
-    "last_frame_url": "https://tempfile.aiquickdraw.com/seedream55/1796417913860-ds5brur16oc.png",
+    "prompt": "Very slow push-in from above. The metal beach bucket at the upper right tips over and falls onto its side; fine golden sand pours out in a hissing stream and spreads across the white table in soft drifts and rivulets, flowing around the sunglasses, the bottle and the overcap, grains bouncing and sparkling in the hard sun. Sound: a light metal clink, then the soft hiss and patter of pouring sand; no music, no voices. The bottle never moves, never turns and never changes size; its label stays sharp and unchanged. High-end product commercial, real-world physics, true colour, fine film grain. No people, no new objects, no added text.",
+    "first_frame_url": "https://tempfile.aiquickdraw.com/seedream55/1796418038144-fzuc23gfmct.png",
+    "last_frame_url": "https://tempfile.aiquickdraw.com/seedream55/1796418077349-uwdkjdqfjd.png",
     "duration": 4,
     "resolution": "1080p",
     "generate_audio": true
@@ -15,13 +15,13 @@
   }
  },
  {
-  "label": "S3-glass magi",
+  "label": "S3-ice magi",
   "stage": "final",
   "body": {
    "model": "magi-2/image-to-video",
    "input": {
-    "prompt": "Locked-off camera with a very slow tilt up. Inside the glass, streams of tiny champagne bubbles rise continuously around the submerged bottle, and two large round air bubbles wobble up from the top of the cap to the surface; the champagne surface ripples gently. Sound: soft fizzing and a deep underwater bubble pop; no music, no voices. The bottle never moves, never turns and never changes size; its label stays sharp and unchanged. High-end product commercial, real-world physics, true colour, fine film grain. No people, no new objects, no added text.",
-    "first_frame_url": "https://tempfile.aiquickdraw.com/seedream55/1796417865678-4gwp4v2gyud.png",
+    "prompt": "Locked-off camera with a very slow tilt up. Condensation droplets slide slowly down the cap and the upper bottle, one ice cube shifts and settles with a glint as it melts, and a thin cold mist drifts up past the bottle. Sound: a crisp ice crackle and a single water drip; no music, no voices. The bottle never moves, never turns and never changes size; its label stays sharp and unchanged. High-end product commercial, real-world physics, true colour, fine film grain. No people, no new objects, no added text.",
+    "first_frame_url": "https://tempfile.aiquickdraw.com/seedream55/1796418026691-7epxtvon6bu.png",
     "duration": 4,
     "resolution": "1080p",
     "generate_audio": true
