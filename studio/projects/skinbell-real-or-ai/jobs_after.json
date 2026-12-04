@@ -1,0 +1,19 @@
+[
+ {
+  "label": "S2-after",
+  "stage": "final",
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "Reference 1 is the exact first frame of this shot; keep the camera, framing, light, white table, sunglasses, overcap and the bottle identical, the bottle in exactly the same place and size, and its label exactly as in reference 2, the real product. Change only this: the white coffee cup at the upper right has now fallen over onto its side, and a large glossy puddle of black coffee has flooded across the white table from the upper right, flowing in smooth rivers around the sunglasses, the bottle and the overcap and pooling against them, with fine golden crema foam at its edges and real reflections of the sun in it. The coffee never covers the label; the bottle stays clean and dry. STRICT PRODUCT SCALE LOCK: the bottle is about 13 cm tall and 3.5 cm wide; it never grows or shrinks. Shot on a real medium-format camera, a real commercial set, not CGI: true translucency of the orange plastic, tiny real scuffs, real liquid physics, crisp physical shadows, natural depth of field, fine film grain. No added text, no logos other than the label, no watermark.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796417866463-vd60n1o5ymn.png",
+     "https://d2ol7oe51mr4n9.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/910551f6-1b0b-47cd-8d83-d8721bbfb06e.png"
+    ],
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ }
+]

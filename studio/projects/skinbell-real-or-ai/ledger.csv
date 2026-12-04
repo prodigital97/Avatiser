@@ -1,0 +1,6 @@
+label,task,model,state,credits,usd,seconds
+S1-bts,7681d9d0c184187750769b3ab2791c02,seedream/5-5-image-to-image,success,7.74,0.0387,20
+S2-before,1b94d0e1c6d21d683aa757bde89235e2,seedream/5-5-image-to-image,success,7.74,0.0387,24
+S3-glass,408fed28c0ef3ec501ea4cdf836c5262,seedream/5-5-image-to-image,success,7.74,0.0387,24
+S4-tongs,816ef0a7b5ee9e49761aa0f3d59e6688,seedream/5-5-image-to-image,success,7.74,0.0387,26
+S2-after,0d1fff57c90fb4da2fd4e8e32f6cb420,seedream/5-5-image-to-image,success,9.18,0.0459,22
