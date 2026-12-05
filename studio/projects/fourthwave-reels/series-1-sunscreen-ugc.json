@@ -12,7 +12,7 @@
  ],
  "cover_t": 0.9,
  "clips": {
-  "host": "host.mp4",
+  "host": "host2.mp4",
   "sun_ugc": "v1.mp4",
   "dryer_ugc": "v2.mp4",
   "iron_film": "v3.mp4",
@@ -26,21 +26,21 @@
  "video": [
   {
    "t": 0.0,
-   "dur": 2.6,
+   "dur": 2.8,
    "clip": "host",
    "in": 0.0
   },
   {
    "t": 0.0,
-   "dur": 2.6,
+   "dur": 2.8,
    "clip": "p_tube",
    "in": 0.0,
    "still": true,
    "region": [
-    330,
-    1075,
-    750,
-    1495
+    350,
+    1105,
+    730,
+    1485
    ],
    "radius": 28,
    "shadow": true,
@@ -50,17 +50,17 @@
    ]
   },
   {
-   "t": 2.6,
+   "t": 2.8,
    "dur": 1.5999999999999996,
    "clip": "host",
-   "in": 4.2,
+   "in": 4.4,
    "zoom": [
     1.04,
     1.08
    ]
   },
   {
-   "t": 4.199999999999999,
+   "t": 4.3999999999999995,
    "dur": 15.04,
    "clip": "sun_ugc",
    "in": 0.0
@@ -69,28 +69,28 @@
  "texts": [
   {
    "t": 0.0,
-   "dur": 2.6,
+   "dur": 2.8,
    "lines": [
     "Client: here's one photo",
     "of our sunscreen. Can you",
     "make a UGC ad from it?"
    ],
    "style": "shadow",
-   "y": 0.475,
+   "y": 0.505,
    "size": 54
   },
   {
-   "t": 2.6,
+   "t": 2.8,
    "dur": 1.5999999999999996,
    "lines": [
     "Me: say less."
    ],
    "style": "shadow",
-   "y": 0.43,
+   "y": 0.5,
    "size": 64
   },
   {
-   "t": 4.199999999999999,
+   "t": 4.3999999999999995,
    "dur": 1.5,
    "lines": [
     "Made from that one photo."
@@ -105,18 +105,18 @@
    "clip": "host",
    "in": 0.0,
    "t": 0.0,
-   "dur": 2.6
+   "dur": 2.8
   },
   {
    "clip": "host",
-   "in": 4.2,
-   "t": 2.6,
+   "in": 4.4,
+   "t": 2.8,
    "dur": 1.5999999999999996
   },
   {
    "clip": "sun_ugc",
    "in": 0.0,
-   "t": 4.199999999999999,
+   "t": 4.3999999999999995,
    "dur": 15.04,
    "gain_db": 0,
    "fade_out": 0.3

@@ -9,7 +9,7 @@ source time, stepping at each cut), never re-ordered or trimmed.
 import json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CLIPS = {"host": "host.mp4", "sun_ugc": "v1.mp4", "dryer_ugc": "v2.mp4", "iron_film": "v3.mp4", "dryer_film": "v4.mp4",
+CLIPS = {"host": "host2.mp4", "sun_ugc": "v1.mp4", "dryer_ugc": "v2.mp4", "iron_film": "v3.mp4", "dryer_film": "v4.mp4",
          "dryer_film2": "v5.mp4", "p_tube": "p_tube.png", "p_ugcdryer": "p_ugcdryer.png", "p_ikdryer": "p_ikdryer.png",
          "p_iron": "p_iron.png"}
 DUR = {"sun_ugc": 15.04, "dryer_ugc": 15.04, "iron_film": 15.04, "dryer_film": 10.0, "dryer_film2": 15.04}
@@ -25,6 +25,9 @@ def steps(cuts_x):
     return keys
 
 
+# host2.mp4: reads her phone 0-1.2 s, laughs into her hand 1.5-2.6 s, looks up 3.5 s, smirk and nod 4.4-6.7 s;
+# her lips part after 6.8 s, so the "Me" slices end before that.
+
 # crop centres per shot, from the shot breakdowns (an2/*_native_sheet.jpg); a list inside a shot is a pan
 X = {
     "iron_film": steps([(0, .55), (1.0, .5), (1.42, .48), (2.29, .36), (2.62, .5), (3.46, .55), (5.5, .5), (6.42, .35),
@@ -36,15 +39,15 @@ X = {
 }
 
 REELS = [
-    {"id": "1-sunscreen-ugc", "clip": "sun_ugc", "card": "p_tube", "a": (0.0, 2.6), "b": (4.2, 5.8),
+    {"id": "1-sunscreen-ugc", "clip": "sun_ugc", "card": "p_tube", "a": (0.0, 2.8), "b": (4.4, 6.0),
      "client": ["Client: here's one photo", "of our sunscreen. Can you", "make a UGC ad from it?"], "me": "Me: say less."},
-    {"id": "2-dryer-ugc", "clip": "dryer_ugc", "card": "p_ugcdryer", "a": (0.6, 2.9), "b": (5.2, 6.9), "y": 0.4,
+    {"id": "2-dryer-ugc", "clip": "dryer_ugc", "card": "p_ugcdryer", "a": (0.5, 3.0), "b": (4.6, 6.3), "y": 0.4,
      "client": ["Client: here's one photo", "of our hair dryer. Need a", "creator review by Friday."], "me": "Me: on it."},
-    {"id": "3-straightener-film", "clip": "iron_film", "card": "p_iron", "a": (2.4, 4.4), "b": (4.4, 6.2),
+    {"id": "3-straightener-film", "clip": "iron_film", "card": "p_iron", "a": (1.0, 3.3), "b": (4.8, 6.5),
      "client": ["Client: our straightener", "on a white background.", "Make it feel premium."], "me": "Me: no notes."},
-    {"id": "4-dryer-launch", "clip": "dryer_film", "card": "p_ikdryer", "a": (0.0, 2.4), "b": (5.4, 7.1),
+    {"id": "4-dryer-launch", "clip": "dryer_film", "card": "p_ikdryer", "a": (0.0, 2.6), "b": (5.0, 6.7),
      "client": ["Client: one packshot of", "our new dryer. Can it be", "a launch film?"], "me": "Me: easy."},
-    {"id": "5-dryer-specs", "clip": "dryer_film2", "card": "p_ikdryer", "a": (2.6, 4.4), "b": (4.0, 5.7),
+    {"id": "5-dryer-specs", "clip": "dryer_film2", "card": "p_ikdryer", "a": (0.8, 3.2), "b": (4.3, 5.9),
      "client": ["Client: same dryer photo.", "Now we need a film that", "sells the specs."], "me": "Me: watch this."},
 ]
 
@@ -64,14 +67,14 @@ def reel(r):
         "clips": CLIPS,
         "video": [
             {"t": 0.0, "dur": da, "clip": "host", "in": a0},
-            {"t": 0.0, "dur": da, "clip": r["card"], "in": 0.0, "still": True, "region": [330, 1075, 750, 1495],
+            {"t": 0.0, "dur": da, "clip": r["card"], "in": 0.0, "still": True, "region": [350, 1105, 730, 1485],
              "radius": 28, "shadow": True, "zoom": [1.0, 1.03]},
             {"t": da, "dur": db, "clip": "host", "in": b0, "zoom": [1.04, 1.08]},
             main,
         ],
         "texts": [
-            {"t": 0.0, "dur": da, "lines": r["client"], "style": "shadow", "y": 0.475, "size": 54},
-            {"t": da, "dur": db, "lines": [r["me"]], "style": "shadow", "y": 0.43, "size": 64},
+            {"t": 0.0, "dur": da, "lines": r["client"], "style": "shadow", "y": 0.505, "size": 54},
+            {"t": da, "dur": db, "lines": [r["me"]], "style": "shadow", "y": 0.5, "size": 64},
             {"t": t0, "dur": 1.5, "lines": ["Made from that one photo."], "style": "box", "y": 0.13, "size": 46},
         ],
         "audio": [

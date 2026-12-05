@@ -12,7 +12,7 @@
  ],
  "cover_t": 0.9,
  "clips": {
-  "host": "host.mp4",
+  "host": "host2.mp4",
   "sun_ugc": "v1.mp4",
   "dryer_ugc": "v2.mp4",
   "iron_film": "v3.mp4",
@@ -26,21 +26,21 @@
  "video": [
   {
    "t": 0.0,
-   "dur": 2.4,
+   "dur": 2.6,
    "clip": "host",
    "in": 0.0
   },
   {
    "t": 0.0,
-   "dur": 2.4,
+   "dur": 2.6,
    "clip": "p_ikdryer",
    "in": 0.0,
    "still": true,
    "region": [
-    330,
-    1075,
-    750,
-    1495
+    350,
+    1105,
+    730,
+    1485
    ],
    "radius": 28,
    "shadow": true,
@@ -50,17 +50,17 @@
    ]
   },
   {
-   "t": 2.4,
-   "dur": 1.6999999999999993,
+   "t": 2.6,
+   "dur": 1.7000000000000002,
    "clip": "host",
-   "in": 5.4,
+   "in": 5.0,
    "zoom": [
     1.04,
     1.08
    ]
   },
   {
-   "t": 4.1,
+   "t": 4.300000000000001,
    "dur": 10.0,
    "clip": "dryer_film",
    "in": 0.0,
@@ -151,28 +151,28 @@
  "texts": [
   {
    "t": 0.0,
-   "dur": 2.4,
+   "dur": 2.6,
    "lines": [
     "Client: one packshot of",
     "our new dryer. Can it be",
     "a launch film?"
    ],
    "style": "shadow",
-   "y": 0.475,
+   "y": 0.505,
    "size": 54
   },
   {
-   "t": 2.4,
-   "dur": 1.6999999999999993,
+   "t": 2.6,
+   "dur": 1.7000000000000002,
    "lines": [
     "Me: easy."
    ],
    "style": "shadow",
-   "y": 0.43,
+   "y": 0.5,
    "size": 64
   },
   {
-   "t": 4.1,
+   "t": 4.300000000000001,
    "dur": 1.5,
    "lines": [
     "Made from that one photo."
@@ -187,18 +187,18 @@
    "clip": "host",
    "in": 0.0,
    "t": 0.0,
-   "dur": 2.4
+   "dur": 2.6
   },
   {
    "clip": "host",
-   "in": 5.4,
-   "t": 2.4,
-   "dur": 1.6999999999999993
+   "in": 5.0,
+   "t": 2.6,
+   "dur": 1.7000000000000002
   },
   {
    "clip": "dryer_film",
    "in": 0.0,
-   "t": 4.1,
+   "t": 4.300000000000001,
    "dur": 10.0,
    "gain_db": 0,
    "fade_out": 0.3

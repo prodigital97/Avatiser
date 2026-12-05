@@ -18,9 +18,9 @@ There are five separate reels, one per client clip. Each clip plays **uncut and 
 
 | Time | Picture | Text |
 |---|---|---|
-| 0–2.4 s | The studio host's selfie clip: she reads the brief on her phone and laughs into her hand. The client's single plain packshot sits on a card below. | Client: three short lines |
-| 2.4–4.4 s | Jump cut: she looks into the lens with a slow smirk and a nod | "Me: …" |
-| 4.4 s to the end | The client clip in full, with its own sound. The 16:9 films are reframed to 9:16 shot by shot. | "Made from that one photo." for 1.5 s |
+| 0 to about 2.5 s | The studio host at her desk, filmed by a phone propped in front of her (`host2.mp4`): she reads the brief on her phone and laughs into her hand. The client's single plain packshot sits on a card below. | Client: three short lines |
+| about 2.5–4.2 s | Jump cut: she looks into the lens with a slow smirk and a nod | "Me: …" |
+| from about 4.2 s to the end | The client clip in full, with its own sound. The 16:9 films are reframed to 9:16 shot by shot. | "Made from that one photo." for 1.5 s |
 
 | Reel | Clip | Card | Client line / Me |
 |---|---|---|---|
@@ -34,7 +34,9 @@ Each reel uses a different slice of the host clip, so the five hooks aren't iden
 
 `build_series.py` writes the `series-*.json` edit lists. To render one: `python3 -I studio/tools/clip_reel.py series-1-sunscreen-ugc.json CLIPS_DIR OUT_DIR`.
 
-**Generated assets** (Poyo, `jobs_hook.json`, `jobs_hook_video.json`, `ledger.csv`; 99 credits in total):
+**Current host clip:** `host2.mp4` is Veo 3.1 Fast on Kie (`jobs_hook_video_v3_kie.json`, 60 credits plus 5 for the 1080p version), animated from `H2-host-start.png`. That still is Seedream 5.5 from the model's face photo and a studio scene, and was the frame chosen after the realism tests (`jobs_hook_v3.json`, `kie_flux_v3.json`, `jobs_flux_more.json`, `jobs_flux_working.json`, `jobs_seedream_working*.json`; all costs are in `ledger.csv`).
+
+**First host version** (Poyo, `jobs_hook.json`, `jobs_hook_video.json`; 99 credits in total):
 
 | File | Source | Credits |
 |---|---|---|
