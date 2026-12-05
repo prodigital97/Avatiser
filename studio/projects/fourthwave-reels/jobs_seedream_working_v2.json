@@ -1,0 +1,34 @@
+[
+ {
+  "label": "S1-laptop-glance-v2",
+  "credits": 7.74,
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "The woman in Reference 1, keep her exact face and features, dark hair in a loose low bun with a few strands falling out. A frame from a casual iPhone video, seen through the lens of a phone she has propped up on the table, slightly below eye level; the phone itself is not in the picture. She wears an oversized soft grey hoodie. She sits at a small wooden desk typing on an open laptop, a mug and a notebook beside it, and glances up at the camera mid-thought with a neutral, slightly tired expression. Soft overcast daylight from a window, plain off-white walls, an ordinary lived-in room. Light everyday makeup, natural skin, nothing retouched. Ordinary home video look, slightly soft, not a photo shoot, no text, no phone or phone stand visible.",
+    "image_urls": [
+     "https://cdn.tempfile.dev/files/20261205185310_77bdc5f23e02299fef879534bd186d2a.png"
+    ],
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "S3-desk-smirk-v2",
+  "credits": 7.74,
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "The woman in Reference 1, keep her exact face and features, dark hair in a loose low bun with a few strands falling out. A frame from a casual iPhone video, seen through the lens of a phone she has propped up on the table, slightly below eye level; the phone itself is not in the picture. She wears an oversized soft grey hoodie. She sits at a small wooden desk with an open laptop, one hand still on the trackpad, and looks straight into the lens with a small knowing smile. Soft overcast daylight from a window, plain off-white walls, an ordinary lived-in room. Light everyday makeup, natural skin, nothing retouched. Ordinary home video look, slightly soft, not a photo shoot, no text, no phone or phone stand visible.",
+    "image_urls": [
+     "https://cdn.tempfile.dev/files/20261205185310_77bdc5f23e02299fef879534bd186d2a.png"
+    ],
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ }
+]

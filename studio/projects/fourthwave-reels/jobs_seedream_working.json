@@ -1,0 +1,66 @@
+[
+ {
+  "label": "S1-laptop-glance",
+  "credits": 7.74,
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "The woman in Reference 1, keep her exact face and features, dark hair in a loose low bun with a few strands falling out. A still from a casual iPhone video: the phone is propped up on the table in front of her, slightly below eye level. She wears an oversized soft grey hoodie. She sits at a small wooden desk typing on an open laptop, a mug and a notebook beside it, and glances up at the camera mid-thought with a neutral, slightly tired expression. Soft overcast daylight from a window, plain off-white walls, an ordinary lived-in room. Light everyday makeup, natural skin, nothing retouched. Ordinary home video look, slightly soft, not a photo shoot, no text.",
+    "image_urls": [
+     "https://cdn.tempfile.dev/files/20261205185310_77bdc5f23e02299fef879534bd186d2a.png"
+    ],
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "S2-sofa-reading",
+  "credits": 7.74,
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "The woman in Reference 1, keep her exact face and features, dark hair in a loose low bun with a few strands falling out. A still from a casual iPhone video: the phone is propped up on the table in front of her, slightly below eye level. She wears an oversized soft grey hoodie. She sits cross-legged on a beige sofa with a laptop open on her knees, holding her phone and reading a message, eyebrows slightly raised, lips pressed together. Soft overcast daylight from a window, plain off-white walls, an ordinary lived-in room. Light everyday makeup, natural skin, nothing retouched. Ordinary home video look, slightly soft, not a photo shoot, no text.",
+    "image_urls": [
+     "https://cdn.tempfile.dev/files/20261205185310_77bdc5f23e02299fef879534bd186d2a.png"
+    ],
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "S3-desk-smirk",
+  "credits": 7.74,
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "The woman in Reference 1, keep her exact face and features, dark hair in a loose low bun with a few strands falling out. A still from a casual iPhone video: the phone is propped up on the table in front of her, slightly below eye level. She wears an oversized soft grey hoodie. She sits at a small wooden desk with an open laptop, one hand still on the trackpad, and looks straight into the lens with a small knowing smile. Soft overcast daylight from a window, plain off-white walls, an ordinary lived-in room. Light everyday makeup, natural skin, nothing retouched. Ordinary home video look, slightly soft, not a photo shoot, no text.",
+    "image_urls": [
+     "https://cdn.tempfile.dev/files/20261205185310_77bdc5f23e02299fef879534bd186d2a.png"
+    ],
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "S4-lean-back",
+  "credits": 7.74,
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "The woman in Reference 1, keep her exact face and features, dark hair in a loose low bun with a few strands falling out. A still from a casual iPhone video: the phone is propped up on the table in front of her, slightly below eye level. She wears an oversized soft grey hoodie. She leans back in her chair away from the open laptop on the desk, one hand on her chin, looking at the camera with an amused half-laugh. Soft overcast daylight from a window, plain off-white walls, an ordinary lived-in room. Light everyday makeup, natural skin, nothing retouched. Ordinary home video look, slightly soft, not a photo shoot, no text.",
+    "image_urls": [
+     "https://cdn.tempfile.dev/files/20261205185310_77bdc5f23e02299fef879534bd186d2a.png"
+    ],
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ }
+]
