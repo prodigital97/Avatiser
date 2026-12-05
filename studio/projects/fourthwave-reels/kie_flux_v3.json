@@ -1,0 +1,11 @@
+{
+ "model": "flux-2/pro-image-to-image",
+ "input": {
+  "prompt": "Image 1 is the person. Candid still from an iPhone front-camera video she is recording of herself for TikTok. The same woman as image 1 (same face, bone structure, eye colour, eyebrows, freckles, skin tone, sleek pulled-back dark hair, small gold hoops and two gold coin necklaces) in a black ribbed tank top, sitting at a messy desk in a small photo studio at about 5 pm. Plain, unflattering light: flat overcast daylight from a big window on her left and an overhead fluorescent tube, slightly mixed colour (cool window, warm-green fluorescent), no beauty light, no rim light. iPhone front camera at arm's length, slightly below eye level, wide 23 mm look with mild barrel distortion; auto-exposure a little bright on her forehead and nose with a faint oily shine, muddy shadows, visible sensor noise in the darker background, Smart HDR look, slight oversharpening, a little motion blur on her hand. Real untouched skin: visible pores, some oil on the T-zone, faint redness around the nose and chin, a couple of small blemishes, uneven tone, fine lines under the eyes, peach fuzz catching the light, a few flyaway baby hairs at the hairline, slightly dry lips. She glances down at a phone in her hand, one eyebrow raised, mouth closed in a half-smirk. Behind her: a softbox on a stand, a clothes rail, a laptop and cables, a coffee cup, unglamorous clutter. Framed from mid-chest up, face in the upper half of the frame. Not retouched, not a photo shoot, no smoothing, no portrait-mode blur, no microphone, no text.",
+  "input_urls": [
+   "https://cdn.tempfile.dev/files/20261205185310_77bdc5f23e02299fef879534bd186d2a.png"
+  ],
+  "aspect_ratio": "9:16",
+  "resolution": "2K"
+ }
+}
