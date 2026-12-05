@@ -1,0 +1,23 @@
+label,task,model,state,credits,usd,seconds
+C1-flatlay,MQFC0EZHZCUD8QX0,poyo:kling-4.0-image,finished,14.0,0.07,63
+H0-laptop,G12X61P6F8L1W3H2,poyo:seedream-5.5,finished,7.0,0.035,47
+C4-swoosh,IQLDK7RMSIMQQFYC,poyo:kling-4.0-image,finished,14.0,0.07,55
+C6a-swirl,ZJS06HST48ZYIGOT,poyo:seedream-5.5,finished,7.0,0.035,60
+C6b-hold,6PCNY10FACCFFQGU,poyo:kling-4.0-image,finished,14.0,0.07,63
+C6c-swatch,PTKVS5TTP0WJO5XP,poyo:seedream-5.5,finished,7.0,0.035,66
+C7-sandwich,186HN4AGMCUMS4CW,poyo:kling-4.0-image,finished,14.0,0.07,69
+C8-drizzle,RZMEISTDAKHRHSOU,poyo:kling-4.0-image,finished,14.0,0.07,72
+C9-stack,SCGCMHWHNSM0TESO,poyo:kling-4.0-image,finished,14.0,0.07,74
+C2-wink,BGXLY3QQPFG75SF4,poyo:kling-4.0-image,finished,14.0,0.07,88
+C3-float,ZMS9OWKZHRM9P873,poyo:kling-4.0-image,finished,14.0,0.07,91
+C5-nozzle,PBAD6HRT01TMGAFZ,poyo:kling-4.0-image,finished,14.0,0.07,93
+probe seedream-5.5 (unintended submit),IAF0RIBY95PTMP6Z,poyo:seedream-5.5,finished,7.0,0.035,0
+probe nano-banana-pro (unintended submit),03EG84DGXJOCK3HT,poyo:nano-banana-pro,finished,18.0,0.09,0
+probe nano-banana-pro (unintended submit),DPSIFDGE3EFU0OGV,poyo:nano-banana-pro,finished,18.0,0.09,0
+probe nano-banana-pro (unintended submit),DF5F765AWSXCUSIG,poyo:nano-banana-pro,finished,18.0,0.09,0
+C6c-swatch,N9DLOMBRN0ISTG32,poyo:seedream-5.5,finished,7.0,0.035,35
+C9-stack,FGX3KZ6S6IBSDLCH,poyo:kling-4.0-image,finished,14.0,0.07,60
+C2-wink-lock,BJFRARW5CCWUK18M,poyo:nano-banana-pro,finished,18.0,0.09,63
+C6b-hold-lock,FOQMW6H1YOOT0WVW,poyo:nano-banana-pro,finished,18.0,0.09,66
+C3-float,XNSN0PIALU17E7N9,poyo:kling-4.0-image,finished,14.0,0.07,79
+C7-sandwich,0UCX20JH4JV3F7EC,poyo:kling-4.0-image,finished,14.0,0.07,82
