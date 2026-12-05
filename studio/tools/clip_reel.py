@@ -166,15 +166,14 @@ def build_audio(spec, clips_dir, total, out_wav):
     items = spec.get("audio", [])
     if not items:
         return None
-    files = sorted({a["clip"] for a in items})
     args = ["ffmpeg", "-v", "error", "-y"]
-    for k in files:
-        args += ["-i", os.path.join(clips_dir, spec["clips"][k])]
+    for a in items:   # one input per item, seeked near its start: sharing an input between filters can stall the graph
+        args += ["-ss", f"{max(a['in'] - 1, 0):.3f}", "-i", os.path.join(clips_dir, spec["clips"][a["clip"]])]
     parts = []
     for i, a in enumerate(items):
-        k = files.index(a["clip"]); d = a["dur"]; fi = a.get("fade_in", 0.02); fo = a.get("fade_out", 0.04)
+        k = i; d = a["dur"]; fi = a.get("fade_in", 0.02); fo = a.get("fade_out", 0.04)
         ms = int(round(a["t"] * 1000))
-        parts.append(f"[{k}:a]atrim={a['in']:.3f}:{a['in'] + d:.3f},asetpts=PTS-STARTPTS,aresample=48000,"
+        parts.append(f"[{k}:a]atrim={a['in'] - max(a['in'] - 1, 0):.3f}:{a['in'] - max(a['in'] - 1, 0) + d:.3f},asetpts=PTS-STARTPTS,aresample=48000,"
                      f"aformat=channel_layouts=stereo,afade=t=in:d={fi},afade=t=out:st={max(d - fo, 0):.3f}:d={fo},"
                      f"volume={a.get('gain_db', 0)}dB,adelay={ms}|{ms}[a{i}]")
     mix = "".join(f"[a{i}]" for i in range(len(items)))
