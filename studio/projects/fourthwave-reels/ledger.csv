@@ -8,3 +8,7 @@ H-host-veo,I03PVTUCU7JR8WL3,poyo:veo3.1-fast,finished,36.0,0.18,322
 H2-host-frame,J01ZZ3W4OE4FJN0H,poyo:seedream-5.5,finished,10.2,0.051,31
 H3-seedream-real,HG2WJN987ERVUJ24,poyo:seedream-5.5,finished,8.6,0.043,41
 H3-flux-real,8f88b592fb31a05ff117084e29fffe9d,kie:flux-2/pro-image-to-image,finished,7,0.035,60
+F1-desk-reading,59229a3e73b236b2898bbb5cd71f094b,kie:flux-2/pro-image-to-image,success,7,0.035,34
+F2-lamp-night,9aa4e9ee931c1dd114345e2a2fe1205c,kie:flux-2/pro-image-to-image,success,7,0.035,41
+F3-window-laugh,d5c8d5a8f204e3956d366679eb580d80,kie:flux-2/pro-image-to-image,success,7,0.035,93
+F4-propped-close,9502655439f9bf14ee44916ab6a242ac,kie:flux-2/pro-image-to-image,success,7,0.035,131
