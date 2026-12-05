@@ -1,0 +1,207 @@
+{
+ "name": "fw-series-wan-4-dryer-launch",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "bg": [
+  12,
+  12,
+  14
+ ],
+ "cover_t": 0.9,
+ "clips": {
+  "host": "host_wan.mp4",
+  "sun_ugc": "v1.mp4",
+  "dryer_ugc": "v2.mp4",
+  "iron_film": "v3.mp4",
+  "dryer_film": "v4.mp4",
+  "dryer_film2": "v5.mp4",
+  "p_tube": "p_tube.png",
+  "p_ugcdryer": "p_ugcdryer.png",
+  "p_ikdryer": "p_ikdryer.png",
+  "p_iron": "p_iron.png"
+ },
+ "video": [
+  {
+   "t": 0.0,
+   "dur": 2.4,
+   "clip": "host",
+   "in": 0.0
+  },
+  {
+   "t": 0.0,
+   "dur": 2.4,
+   "clip": "p_ikdryer",
+   "in": 0.0,
+   "still": true,
+   "region": [
+    350,
+    1105,
+    730,
+    1485
+   ],
+   "radius": 28,
+   "shadow": true,
+   "zoom": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "t": 2.4,
+   "dur": 1.7000000000000002,
+   "clip": "host",
+   "in": 3.3,
+   "zoom": [
+    1.04,
+    1.08
+   ]
+  },
+  {
+   "t": 4.1,
+   "dur": 10.0,
+   "clip": "dryer_film",
+   "in": 0.0,
+   "x": [
+    [
+     0,
+     0.47
+    ],
+    [
+     1.53,
+     0.47
+    ],
+    [
+     1.55,
+     0.55
+    ],
+    [
+     2.74,
+     0.55
+    ],
+    [
+     2.76,
+     0.5
+    ],
+    [
+     3.6100000000000003,
+     0.5
+    ],
+    [
+     3.63,
+     0.6
+    ],
+    [
+     4.61,
+     0.6
+    ],
+    [
+     4.63,
+     0.35
+    ],
+    [
+     5.37,
+     0.35
+    ],
+    [
+     5.39,
+     0.5
+    ],
+    [
+     5.99,
+     0.5
+    ],
+    [
+     6.01,
+     0.62
+    ],
+    [
+     6.82,
+     0.62
+    ],
+    [
+     6.84,
+     0.42
+    ],
+    [
+     7.99,
+     0.42
+    ],
+    [
+     8.01,
+     0.5
+    ],
+    [
+     8.74,
+     0.5
+    ],
+    [
+     8.76,
+     0.33
+    ],
+    [
+     10.1,
+     0.45
+    ]
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "t": 0.0,
+   "dur": 2.4,
+   "lines": [
+    "Client: one packshot of",
+    "our new dryer. Can it be",
+    "a launch film?"
+   ],
+   "style": "shadow",
+   "y": 0.505,
+   "size": 54
+  },
+  {
+   "t": 2.4,
+   "dur": 1.7000000000000002,
+   "lines": [
+    "Me: easy."
+   ],
+   "style": "shadow",
+   "y": 0.5,
+   "size": 64
+  },
+  {
+   "t": 4.1,
+   "dur": 1.5,
+   "lines": [
+    "Made from that one photo."
+   ],
+   "style": "box",
+   "y": 0.13,
+   "size": 46
+  }
+ ],
+ "audio": [
+  {
+   "clip": "host",
+   "in": 0.0,
+   "t": 0.0,
+   "dur": 2.4
+  },
+  {
+   "clip": "host",
+   "in": 3.3,
+   "t": 2.4,
+   "dur": 1.7000000000000002
+  },
+  {
+   "clip": "dryer_film",
+   "in": 0.0,
+   "t": 4.1,
+   "dur": 10.0,
+   "gain_db": 0,
+   "fade_out": 0.3
+  }
+ ]
+}

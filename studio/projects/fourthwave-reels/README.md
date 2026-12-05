@@ -49,3 +49,5 @@ On `p_iron`, Kling scrambled the lettering. It was painted out, so the straighte
 ## Earlier cut-and-mix versions (superseded)
 
 `r1-can-you-tell`, `r2-heres-a-photo` and `r3-a-or-b` mixed several clips into one reel. They are kept for reference only.
+
+**Wan version of the hook:** `host_wan.mp4` is Wan 3.0 on Kie (`jobs_hook_video_wan.json`, 5 s at 1080p, 160 credits), from the same `H2-host-start.png`. Run `python3 build_series.py wan` to write `series-wan-*.json`: the same five reels with the hook slices re-timed for this clip. `jobs_hook_video_magi.json` (MAGI-2) was refused with "model currently unavailable" and never ran.

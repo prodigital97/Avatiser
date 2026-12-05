@@ -1,0 +1,15 @@
+[
+ {
+  "label": "H4-host-magi",
+  "credits": 140.8,
+  "body": {
+   "model": "magi-2/image-to-video",
+   "input": {
+    "prompt": "Casual iPhone video, the phone propped up on the desk in front of her, with a tiny natural wobble; the camera stays where it is. For the first four seconds she keeps reading something on the phone in her hands, raises one eyebrow, lets out a small amused breath through her nose and glances up at the lens with a 'seriously?' look. Then she sets her phone down on the desk, looks straight into the lens, gives a slow, confident smirk and one small nod, and leans a little toward the camera. She does not speak and her lips stay closed. Audio: quiet studio room tone, faint street noise through the window, a soft rustle of her tank top; no music, no speech, no voice. Real phone footage, natural skin texture, natural unedited colour, no text or captions on screen.",
+    "first_frame_url": "https://cdn.tempfile.dev/files/20261205185412_e519341ecd79114505c4417c9583a1ee.png",
+    "duration": 8,
+    "generate_audio": true
+   }
+  }
+ }
+]

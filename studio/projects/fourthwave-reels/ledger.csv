@@ -23,3 +23,4 @@ S1-laptop-glance,3c952a087b90552bd2758efc1da71bec,kie:seedream/5-5-image-to-imag
 S1-laptop-glance-v2,ce2fcf698dc122eee2cd8c6a8dbacd24,kie:seedream/5-5-image-to-image,success,7.74,0.0387,19
 S3-desk-smirk-v2,8d2ea36df9b0f698f720f1d7f4b42215,kie:seedream/5-5-image-to-image,success,7.74,0.0387,20
 H4-host-veo (host2.mp4),53e0b630613ce53f48fa239cbe286110,kie:veo3_fast,success,65,0.325,90
+H5-host-wan,0bf41e02bd5c59a40b2c18bef2aad298,kie:wan/3-0-video,success,160,0.8,124

@@ -85,8 +85,23 @@ def reel(r):
     }
 
 
+# The Wan 3.0 host clip (host_wan.mp4, 5 s): reads 0-1.2 s, laughs into her hand 1.5-2.5 s, looks into the lens
+# from 3.0 s, slow smirk and nod to 5.0 s. Same reels, hook slices re-timed for it.
+WAN_AB = {"1-sunscreen-ugc": ((0.0, 2.6), (3.1, 4.9)), "2-dryer-ugc": ((0.3, 2.8), (3.0, 4.7)),
+          "3-straightener-film": ((0.6, 2.9), (3.2, 5.0)), "4-dryer-launch": ((0.0, 2.4), (3.3, 5.0)),
+          "5-dryer-specs": ((0.4, 2.9), (3.0, 4.8))}
+
+
 if __name__ == "__main__":
+    import sys
+    wan = "wan" in sys.argv[1:]
     for r in REELS:
-        p = os.path.join(HERE, f"series-{r['id']}.json")
-        json.dump(reel(r), open(p, "w"), indent=1)
+        if wan:
+            r = dict(r, a=WAN_AB[r["id"]][0], b=WAN_AB[r["id"]][1])
+        spec = reel(r)
+        if wan:
+            spec["clips"] = dict(spec["clips"], host="host_wan.mp4")
+            spec["name"] = spec["name"].replace("fw-series-", "fw-series-wan-")
+        p = os.path.join(HERE, f"series-{'wan-' if wan else ''}{r['id']}.json")
+        json.dump(spec, open(p, "w"), indent=1)
         print(p)

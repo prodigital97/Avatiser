@@ -1,0 +1,17 @@
+[
+ {
+  "label": "H5-host-wan",
+  "credits": 120,
+  "body": {
+   "model": "wan/3-0-video",
+   "input": {
+    "prompt": "Casual iPhone video, the phone propped up on the desk in front of her, with a tiny natural wobble; the camera stays where it is. For the first two and a half seconds she reads something on the phone in her hands, raises one eyebrow and laughs quietly into her other hand. Then she lowers the phone, looks straight into the lens, gives a slow, confident smirk and one small nod. She does not speak and her lips stay closed. Quiet studio room tone only, no music, no voice. Real phone footage, natural skin texture, natural unedited colour, no text or captions on screen.",
+    "first_frame_url": "https://cdn.tempfile.dev/files/20261205185412_e519341ecd79114505c4417c9583a1ee.png",
+    "resolution": "1080P",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "audio": true
+   }
+  }
+ }
+]
