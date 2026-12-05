@@ -1,0 +1,62 @@
+[
+ {
+  "label": "F1-desk-reading",
+  "credits": 7,
+  "body": {
+   "model": "flux-2/pro-image-to-image",
+   "input": {
+    "prompt": "Image 1 is the person: keep exactly her face, bone structure, hazel eyes, eyebrows, freckles, skin tone, sleek pulled-back dark hair, small gold hoops and two gold coin necklaces; black ribbed tank top. Candid still from an iPhone front-camera video, phone held at arm's length with her arm visible at the frame edge. She sits at a cluttered studio desk (laptop, cables, coffee cup, a softbox and clothes rail behind her), flat window light from her left plus an overhead fluorescent tube, slightly green-cool mixed colour. She looks down at a second phone in her other hand, one eyebrow raised, mouth closed in a sceptical half-smile. Mid-chest up, face in the upper half of the frame. Real untouched skin: visible pores, oily T-zone shine, faint redness around the nose and chin, a couple of small blemishes, uneven tone, fine lines under the eyes, peach fuzz, flyaway baby hairs, slightly dry lips. Sensor noise in the shadows, slight oversharpening, Smart HDR look. Not retouched, not a photo shoot, no smoothing, no portrait-mode blur, no microphone, no text.",
+    "input_urls": [
+     "https://cdn.tempfile.dev/files/20261205185310_77bdc5f23e02299fef879534bd186d2a.png"
+    ],
+    "aspect_ratio": "9:16",
+    "resolution": "2K"
+   }
+  }
+ },
+ {
+  "label": "F2-lamp-night",
+  "credits": 7,
+  "body": {
+   "model": "flux-2/pro-image-to-image",
+   "input": {
+    "prompt": "Image 1 is the person: keep exactly her face, bone structure, hazel eyes, eyebrows, freckles, skin tone, sleek pulled-back dark hair, small gold hoops and two gold coin necklaces; black ribbed tank top. Candid still from an iPhone front-camera video at night in the studio, phone held at arm's length. Only a warm desk lamp to one side and the cool glow of a laptop screen on her face, background falling into grainy darkness with a softbox silhouette. She looks into the lens with a slow knowing smirk, chin slightly down. Exposure a bit underexposed and noisy, slight motion blur. Mid-chest up, face in the upper half of the frame. Real untouched skin: visible pores, oily T-zone shine, faint redness around the nose and chin, a couple of small blemishes, uneven tone, fine lines under the eyes, peach fuzz, flyaway baby hairs, slightly dry lips. Sensor noise in the shadows, slight oversharpening, Smart HDR look. Not retouched, not a photo shoot, no smoothing, no portrait-mode blur, no microphone, no text.",
+    "input_urls": [
+     "https://cdn.tempfile.dev/files/20261205185310_77bdc5f23e02299fef879534bd186d2a.png"
+    ],
+    "aspect_ratio": "9:16",
+    "resolution": "2K"
+   }
+  }
+ },
+ {
+  "label": "F3-window-laugh",
+  "credits": 7,
+  "body": {
+   "model": "flux-2/pro-image-to-image",
+   "input": {
+    "prompt": "Image 1 is the person: keep exactly her face, bone structure, hazel eyes, eyebrows, freckles, skin tone, sleek pulled-back dark hair, small gold hoops and two gold coin necklaces; black ribbed tank top. Candid still from an iPhone front-camera video, phone held a little above eye level. She sits by a big studio window in soft overcast daylight, a clothes rail and white wall behind her. She is mid-laugh, eyes squeezed, hand half covering her mouth, head tilted, a few hairs out of place. Slight motion blur on the hand, highlights on the window side a little blown. Mid-chest up, face in the upper half of the frame. Real untouched skin: visible pores, oily T-zone shine, faint redness around the nose and chin, a couple of small blemishes, uneven tone, fine lines under the eyes, peach fuzz, flyaway baby hairs, slightly dry lips. Sensor noise in the shadows, slight oversharpening, Smart HDR look. Not retouched, not a photo shoot, no smoothing, no portrait-mode blur, no microphone, no text.",
+    "input_urls": [
+     "https://cdn.tempfile.dev/files/20261205185310_77bdc5f23e02299fef879534bd186d2a.png"
+    ],
+    "aspect_ratio": "9:16",
+    "resolution": "2K"
+   }
+  }
+ },
+ {
+  "label": "F4-propped-close",
+  "credits": 7,
+  "body": {
+   "model": "flux-2/pro-image-to-image",
+   "input": {
+    "prompt": "Image 1 is the person: keep exactly her face, bone structure, hazel eyes, eyebrows, freckles, skin tone, sleek pulled-back dark hair, small gold hoops and two gold coin necklaces; black ribbed tank top. Candid still from an iPhone front camera propped on the desk, not handheld, slightly below eye level. She leans in close toward the lens, face larger in frame, looking straight into the camera with raised eyebrows as if to say 'seriously?'. Mixed light: daylight from the side and a warm lamp, studio clutter soft behind her. Slight wide-angle distortion on her nose and chin. Shoulders and face fill the frame, eyes in the upper third. Real untouched skin: visible pores, oily T-zone shine, faint redness around the nose and chin, a couple of small blemishes, uneven tone, fine lines under the eyes, peach fuzz, flyaway baby hairs, slightly dry lips. Sensor noise in the shadows, slight oversharpening, Smart HDR look. Not retouched, not a photo shoot, no smoothing, no portrait-mode blur, no microphone, no text.",
+    "input_urls": [
+     "https://cdn.tempfile.dev/files/20261205185310_77bdc5f23e02299fef879534bd186d2a.png"
+    ],
+    "aspect_ratio": "9:16",
+    "resolution": "2K"
+   }
+  }
+ }
+]
