@@ -293,7 +293,7 @@ def pop_in(o, t0, t1):
 
 def materials():
     return {
-        "black": mat("soft_black", (0.004, 0.004, 0.0045), rough=0.34, coat=0.35),
+        "black": mat("soft_black", (0.004, 0.004, 0.0045), rough=0.4, coat=0.1),
         "black2": mat("black_gloss", (0.003, 0.003, 0.0035), rough=0.2),
         "graphite": mat("graphite", (0.03, 0.03, 0.032), rough=0.5),
         "copper": mat("rose_gold", (0.80, 0.40, 0.26), rough=0.3, metal=1.0),
@@ -513,9 +513,9 @@ def stage(s, M, root):
     clay.location = (0.62, -1.22, 0.50)
     aim(clay, (0.02, 0, -0.05))
     for name, loc, size, energy, shape, rot in (
-            ("key", (-0.75, -0.55, 0.85), (0.35, 1.5), 140, "RECTANGLE", None),
-            ("rim", (0.85, 0.75, 0.35), (0.4, 1.6), 380, "RECTANGLE", None),
-            ("top", (0.0, -0.1, 1.0), (1.8, 0.12), 110, "RECTANGLE", None),
+            ("key", (-0.75, -0.55, 0.85), (0.2, 1.5), 70, "RECTANGLE", None),
+            ("rim", (0.85, 0.75, 0.05), (0.15, 1.6), 220, "RECTANGLE", None),
+            ("top", (0.0, -0.1, 1.0), (1.8, 0.05), 35, "RECTANGLE", None),
             ("fill", (0.2, -1.3, -0.3), (1.5, 1.5), 8, "SQUARE", None)):
         L = bpy.data.lights.new(name, "AREA")
         L.shape = shape
@@ -529,7 +529,7 @@ def stage(s, M, root):
     w.use_nodes = True
     bg = w.node_tree.nodes["Background"]
     bg.inputs["Color"].default_value = (0.06, 0.063, 0.07, 1)
-    bg.inputs["Strength"].default_value = 0.3
+    bg.inputs["Strength"].default_value = 0.18
     w.color = (0.040, 0.040, 0.042)         # Workbench background: Blender's viewport grey
     # viewport-only props: grid floor, axes, rig gizmo rings and the long control line
     clay_only = []

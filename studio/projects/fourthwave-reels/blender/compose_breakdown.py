@@ -45,10 +45,10 @@ def gradient():
 def bloom(img):
     """img float32 0-255: add a soft glow from the brightest areas (the beam, plate heat, highlights)."""
     lum = img.mean(-1, keepdims=True)
-    bright = np.clip((img - 200) * (lum > 190), 0, 255).astype(np.uint8)
+    bright = np.clip((img - 236) * 6 * (lum > 236), 0, 255).astype(np.uint8)
     small = Image.fromarray(bright).resize((W // 4, PH // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(7))
     glow = np.asarray(small.resize((W, PH), Image.BILINEAR), np.float32)
-    return np.clip(img + glow * 1.6, 0, 255)
+    return np.clip(img + glow * 0.7, 0, 255)
 
 
 def final_panel(path, bg):
