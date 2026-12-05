@@ -1,0 +1,22 @@
+{
+ "name": "summer-scoop",
+ "shots": [
+  {"id": "C1-flatlay", "file": "C1-flatlay.png"},
+  {"id": "C2-wink", "file": "C2-wink.png"},
+  {"id": "C3-float", "file": "C3-float.png"},
+  {"id": "C4-swoosh", "file": "C4-swoosh.png"},
+  {"id": "C5-nozzle", "file": "C5-nozzle.png"},
+  {"id": "C6-triptych", "triptych": [
+    {"file": "C6a-swirl.png", "box": [0, 0, 2816, 1584]},
+    {"file": "C6b-hold.png", "box": [0, 0, 2720, 1536]},
+    {"file": "C6c-swatch.png", "box": [0, 0, 2816, 1584]}]},
+  {"id": "C7-sandwich", "file": "C7-sandwich.png"},
+  {"id": "C8-drizzle", "file": "C8-drizzle.png"},
+  {"id": "C9-stack", "file": "C9-stack.png"}
+ ],
+ "hook": {
+  "laptop": "H0-laptop.png", "screen": "white", "clean": [[758, 1692, 862, 1723]],
+  "caption": ["Making sunscreen look", "good enough to eat (don't)"], "title": "Summer Scoop",
+  "shadow": [40, 5, 0], "screen_tint": [30, 10, 6, 0.08]
+ }
+}

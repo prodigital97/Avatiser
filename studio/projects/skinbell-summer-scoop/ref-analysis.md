@@ -70,4 +70,4 @@ The white lotion plays the reference's butter and balm: swooshed, poured, oozing
   - C3, C7 and C9 were re-shot with the bottle on a diagonal.
   - For C2 (the face is the keeper) and C6b, Nano Banana Pro was asked to re-letter only the label. It replaced the whole bottle with an upright one instead, so neither result was usable.
   - What worked instead is `labels.sh`, using `studio/tools/label_transplant.py`: C8's correct front-on label is rotated 90°, fitted, and relit with the target's own cylinder shading. It is free and exact.
-- `compose.py`: the triptych, the 3:4 feed set, the 9:16 story set, the 3×3 grid, the hook (screen composite plus scroll) and the reel at the reference's cut times.
+- `reel.json` with `studio/tools/spec_reel.py`: the triptych, the 3:4 feed set, the 9:16 story set, the 3×3 grid, the hook (screen composite plus scroll) and the reel at the reference's cut times.

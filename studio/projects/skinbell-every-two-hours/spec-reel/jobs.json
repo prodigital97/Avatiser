@@ -1,0 +1,13 @@
+[
+ {
+  "label": "H0-laptop",
+  "body": {
+   "model": "seedream-5.5",
+   "input": {
+    "prompt": "A real 35 mm film photograph, Kodak Portra 400, of an open silver laptop standing on a thick whitewashed lime-plaster ledge on a sunlit Greek-island rooftop at midday. Hard, direct Mediterranean sun from the upper left casts a crisp, dark shadow of the laptop on the rough white plaster; behind it, a whitewashed wall ends in a clean horizontal edge against a deep, cloudless cobalt-blue sky in the upper half of the frame. Low camera, front-on: the screen faces the camera straight on, parallel to the lens, in the middle third of the frame, the keyboard in the lower third. The screen is switched on and shows a single flat, evenly lit, pure chroma-key green colour (#00FF00) filling the whole display, nothing else on it. The laptop has no logos or text anywhere. Natural film grain, slight lens softness at the edges, real plaster texture with cracks and chips. No people, no added text, no watermark.",
+    "size": "9:16",
+    "resolution": "2K"
+   }
+  }
+ }
+]
