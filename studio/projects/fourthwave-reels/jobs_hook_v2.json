@@ -1,0 +1,17 @@
+[
+ {
+  "label": "H2-host-frame",
+  "body": {
+   "model": "seedream-5.5",
+   "input": {
+    "prompt": "Image 1 shows the person; image 2 shows the scene and framing. Make a new vertical frame grabbed from an iPhone front-camera selfie video: the woman from image 1, with exactly her face, features, skin tone, freckles, eyebrows, eye colour and sleek pulled-back dark hair, small gold hoops and layered gold coin necklaces, wearing a black ribbed tank top, sits at the cluttered studio desk from image 2 in the early evening: open laptop beside her, softbox and light stand blurred behind her, clothes rail and mood board on the white wall, warm desk lamp plus cool window light. The phone recording her is held at arm's length just out of frame, so no raised hand or arm is visible at the top of the frame. She holds a second phone low in her other hand and glances down at it, one eyebrow slightly raised, half-amused, lips closed. Framed from mid-chest up with a little headroom, face in the upper half of the frame, slight wide-angle front-camera distortion, a touch of noise, natural unedited colour, real skin texture with pores. No microphone. Real phone footage, not a photo shoot. No text, no logos, no captions.",
+    "image_urls": [
+     "https://cdn.tempfile.dev/files/20261205185310_77bdc5f23e02299fef879534bd186d2a.png",
+     "https://cdn.tempfile.dev/files/20261205183032_e0386ee0d1b2358fd7283596adbf3cb6.png"
+    ],
+    "size": "9:16",
+    "resolution": "2K"
+   }
+  }
+ }
+]
