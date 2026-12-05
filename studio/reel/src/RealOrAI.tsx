@@ -118,24 +118,25 @@ export const skinbellRealOrAI: RealOrAIProps = {
 };
 
 const R = (n: string) => `skinbell-ritual/${n}.jpg`;
+const C = (n: string) => `skinbell-ritual/clips/${n}.mp4`;
 
 /* "Sun Ritual": the styling flow of a 5.8 s macro skincare spec ad on UltraSmart. Ten hard cuts (0.17-1.2 s),
    clean high-key product beats alternating with warm macro textures, a round "pearl" motif carried from shot to
-   shot, sound-designed only (studio/tools/sfx_design.py), static white end card. Stills stand in for the MAGI clips. */
+   shot, sound-designed only (studio/tools/sfx_design.py), static white end card. MAGI-2 clips (Poyo, cropped 16:9 -> 9:16) plus three flash stills. */
 export const skinbellSunRitual: RealOrAIProps = {
   caption: [],
-  audio: 'skinbell-ritual-sfx.wav',
+  audio: 'skinbell-ritual-refaudio.wav',   // the reference reel's own soundtrack; same frame counts, so cues land on our cuts
   shots: [
-    { frames: 23, still: R('A1-hero'), push: [1.0, 1.32], rotate: [0, -5] },          // push-in + dutch on the hero
-    { frames: 18, still: R('A2-pump'), push: [1.0, 1.03] },                             // pearl swells at the nozzle
-    { frames: 7, still: R('A3-skin'), push: [1.04, 1.08], drift: [-2, 0] },             // fingertip sweep
-    { frames: 9, still: R('A4-face'), push: [1.02, 1.05] },                             // eyes closed, it vanishes
-    { frames: 16, still: R('A5-beads'), push: [1.04, 1.1], drift: [-3, -3] },           // beads drift on the diagonal
-    { frames: 20, still: R('A6-veil'), push: [1.02, 1.06], drift: [2, -1] },            // airy texture
-    { frames: 14, still: R('A7-press'), push: [1.0, 1.05] },                            // fingertip press
-    { frames: 11, still: R('A8-cap'), push: [1.0, 1.03], drift: [0, 1] },               // cap descends
-    { frames: 5, still: R('A9-touch'), push: [1.06, 1.1] },                             // pearl meets fingertip
-    { frames: 36, still: R('A10-hands'), push: [1.0, 1.06], rotate: [1.5, 0] },         // hands, falling pearls
-    { frames: 16, card: { title: 'SkinBell', sub: 'ULTRASMART SPF 50+ PA+++' } },       // static card, sound tails out
+    { frames: 23, clip: C('A1-hero'), from: 0.0, speed: 3.0, volume: 0 },              // accelerating push-in + dutch roll
+    { frames: 18, clip: C('A2-pump'), from: 1.0, speed: 1.6, volume: 0 },              // pearl swells at the nozzle
+    { frames: 7, still: R('A3-skin'), push: [1.04, 1.08], drift: [-2, 0] },            // fingertip sweep
+    { frames: 9, still: R('A4-face'), push: [1.02, 1.05] },                            // eyes closed, it vanishes
+    { frames: 16, clip: C('A5-beads'), from: 0.4, speed: 1.4, volume: 0 },             // beads drift on the diagonal
+    { frames: 20, clip: C('A6-veil'), from: 1.0, speed: 1.2, volume: 0 },              // airy texture
+    { frames: 14, clip: C('A7-press'), from: 0.2, speed: 3.0, volume: 0 },             // fingertip press
+    { frames: 11, clip: C('A8-cap'), from: 0.3, speed: 4.5, volume: 0 },               // cap glides down onto the bottle
+    { frames: 5, still: R('A9-touch'), push: [1.06, 1.1] },                            // pearl meets fingertip
+    { frames: 36, clip: C('A10-hands'), from: 0.6, speed: 1.3, volume: 0 },            // hands, falling pearls
+    { frames: 16, card: { title: 'SkinBell', sub: 'ULTRASMART SPF 50+ PA+++' } },      // static card, sound tails out
   ],
 };
