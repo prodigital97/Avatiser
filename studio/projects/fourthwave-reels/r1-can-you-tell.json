@@ -1,0 +1,188 @@
+{
+ "name": "fw-r1-can-you-tell",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "bg": [
+  12,
+  12,
+  14
+ ],
+ "cover_t": 0.6,
+ "clips": {
+  "sun_ugc": "v1.mp4",
+  "dryer_ugc": "v2.mp4",
+  "iron_film": "v3.mp4",
+  "dryer_film": "v4.mp4",
+  "dryer_film2": "v5.mp4"
+ },
+ "video": [
+  {
+   "t": 0.0,
+   "dur": 3.12,
+   "clip": "sun_ugc",
+   "in": 0.0
+  },
+  {
+   "t": 3.12,
+   "dur": 1.88,
+   "clip": "sun_ugc",
+   "in": 3.12
+  },
+  {
+   "t": 5.0,
+   "dur": 2.4,
+   "clip": "dryer_ugc",
+   "in": 3.5,
+   "y": 0.45
+  },
+  {
+   "t": 7.4,
+   "dur": 0.65,
+   "clip": "dryer_film",
+   "in": 3.65,
+   "x": 0.6,
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "t": 8.05,
+   "dur": 0.65,
+   "clip": "iron_film",
+   "in": 4.3,
+   "x": 0.55
+  },
+  {
+   "t": 8.7,
+   "dur": 0.55,
+   "clip": "dryer_film2",
+   "in": 8.95,
+   "x": 0.62
+  },
+  {
+   "t": 9.25,
+   "dur": 1.9,
+   "clip": "dryer_film2",
+   "in": 12.5,
+   "x": 0.53,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "dim": [
+    [
+     9.9,
+     1
+    ],
+    [
+     10.3,
+     0.5
+    ]
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "t": 0.0,
+   "dur": 3.12,
+   "lines": [
+    "Can you tell this ad is AI?"
+   ],
+   "style": "box",
+   "y": 0.2,
+   "size": 54
+  },
+  {
+   "t": 3.12,
+   "dur": 1.88,
+   "lines": [
+    "The creator. The terrace.",
+    "The tube in her hand."
+   ],
+   "style": "box",
+   "y": 0.17,
+   "size": 50
+  },
+  {
+   "t": 5.0,
+   "dur": 2.4,
+   "lines": [
+    "Not one frame was filmed."
+   ],
+   "style": "box",
+   "y": 0.2,
+   "size": 54
+  },
+  {
+   "t": 7.4,
+   "dur": 1.85,
+   "lines": [
+    "From talking-head UGC",
+    "to cinematic product films"
+   ],
+   "style": "box",
+   "y": 0.2,
+   "size": 50
+  },
+  {
+   "t": 10.0,
+   "dur": 1.15,
+   "lines": [
+    "Fourthwave Studio",
+    "AI product films & UGC"
+   ],
+   "style": "brand",
+   "y": 0.5,
+   "size": 58
+  }
+ ],
+ "audio": [
+  {
+   "clip": "sun_ugc",
+   "in": 0.0,
+   "t": 0.0,
+   "dur": 5.0,
+   "gain_db": 5
+  },
+  {
+   "clip": "dryer_ugc",
+   "in": 3.5,
+   "t": 5.0,
+   "dur": 2.4,
+   "gain_db": 3
+  },
+  {
+   "clip": "dryer_film",
+   "in": 3.65,
+   "t": 7.4,
+   "dur": 0.65,
+   "gain_db": -3
+  },
+  {
+   "clip": "iron_film",
+   "in": 4.3,
+   "t": 8.05,
+   "dur": 0.65,
+   "gain_db": -3
+  },
+  {
+   "clip": "dryer_film2",
+   "in": 8.95,
+   "t": 8.7,
+   "dur": 0.55,
+   "gain_db": -3
+  },
+  {
+   "clip": "dryer_film2",
+   "in": 12.5,
+   "t": 9.25,
+   "dur": 1.9,
+   "gain_db": -3,
+   "fade_out": 0.8
+  }
+ ]
+}

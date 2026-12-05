@@ -1,0 +1,162 @@
+{
+ "name": "fw-r3-a-or-b",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "bg": [
+  10,
+  10,
+  12
+ ],
+ "cover_t": 1.0,
+ "clips": {
+  "sun_ugc": "v1.mp4",
+  "dryer_ugc": "v2.mp4",
+  "iron_film": "v3.mp4",
+  "dryer_film": "v4.mp4",
+  "dryer_film2": "v5.mp4"
+ },
+ "video": [
+  {
+   "t": 0.0,
+   "dur": 9.7,
+   "clip": "dryer_ugc",
+   "in": 3.5,
+   "region": [
+    0,
+    0,
+    1080,
+    956
+   ],
+   "y": 0.33,
+   "dim": [
+    [
+     0,
+     1
+    ],
+    [
+     4.0,
+     1
+    ],
+    [
+     4.25,
+     0.42
+    ],
+    [
+     8.4,
+     0.42
+    ],
+    [
+     8.6,
+     1
+    ]
+   ]
+  },
+  {
+   "t": 0.0,
+   "dur": 9.7,
+   "clip": "dryer_film",
+   "in": 0.3,
+   "region": [
+    0,
+    964,
+    1080,
+    1920
+   ],
+   "x": [
+    [
+     0,
+     0.5
+    ],
+    [
+     8.74,
+     0.55
+    ],
+    [
+     8.76,
+     0.42
+    ]
+   ],
+   "dim": [
+    [
+     0,
+     0.42
+    ],
+    [
+     3.9,
+     0.42
+    ],
+    [
+     4.15,
+     1
+    ]
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "t": 0.0,
+   "dur": 9.7,
+   "lines": [
+    "A  \u00b7  UGC"
+   ],
+   "style": "box",
+   "x": 0.17,
+   "y": 0.105,
+   "size": 38
+  },
+  {
+   "t": 0.0,
+   "dur": 9.7,
+   "lines": [
+    "B  \u00b7  Cinematic"
+   ],
+   "style": "box",
+   "x": 0.22,
+   "y": 0.555,
+   "size": 38
+  },
+  {
+   "t": 0.0,
+   "dur": 3.6,
+   "lines": [
+    "Which ad makes you",
+    "want the hair dryer?"
+   ],
+   "style": "box",
+   "y": 0.5,
+   "size": 50
+  },
+  {
+   "t": 8.5,
+   "dur": 1.2,
+   "lines": [
+    "Comment A or B"
+   ],
+   "style": "box",
+   "y": 0.5,
+   "size": 58
+  }
+ ],
+ "audio": [
+  {
+   "clip": "dryer_ugc",
+   "in": 3.5,
+   "t": 0.0,
+   "dur": 4.15,
+   "gain_db": 5,
+   "fade_out": 0.25
+  },
+  {
+   "clip": "dryer_film",
+   "in": 4.25,
+   "t": 3.95,
+   "dur": 5.75,
+   "gain_db": -2,
+   "fade_in": 0.25,
+   "fade_out": 0.6
+  }
+ ]
+}

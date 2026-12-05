@@ -1,0 +1,36 @@
+{
+ "name": "fw-r2-heres-a-photo", "size": [1080, 1920], "fps": 24, "bg": [20, 21, 24], "cover_t": 0.9,
+ "clips": {"sun_ugc": "v1.mp4", "dryer_ugc": "v2.mp4", "iron_film": "v3.mp4", "dryer_film": "v4.mp4", "dryer_film2": "v5.mp4"},
+ "video": [
+  {"t": 0.0,  "dur": 2.6,  "clip": "dryer_film2", "in": 14.3, "still": true, "region": [130, 600, 950, 1625],
+   "radius": 34, "shadow": true, "x": 0.54, "zoom": [1.0, 1.06]},
+  {"t": 2.6,  "dur": 0.8,  "clip": "dryer_film2", "in": 1.75, "x": 0.52, "zoom": [1.08, 1.0]},
+  {"t": 3.4,  "dur": 0.7,  "clip": "dryer_film", "in": 1.9, "x": 0.55},
+  {"t": 4.1,  "dur": 0.8,  "clip": "dryer_film", "in": 3.65, "x": 0.6},
+  {"t": 4.9,  "dur": 1.0,  "clip": "iron_film", "in": 4.2, "x": 0.55},
+  {"t": 5.9,  "dur": 0.65, "clip": "dryer_film2", "in": 8.95, "x": 0.62},
+  {"t": 6.55, "dur": 0.55, "clip": "dryer_film", "in": 8.0, "x": 0.45},
+  {"t": 7.1,  "dur": 0.8,  "clip": "dryer_film2", "in": 7.7, "x": 0.45},
+  {"t": 7.9,  "dur": 1.0,  "clip": "iron_film", "in": 11.2, "x": 0.45},
+  {"t": 8.9,  "dur": 0.6,  "clip": "dryer_film2", "in": 10.7, "x": 0.62},
+  {"t": 9.5,  "dur": 2.2,  "clip": "dryer_film2", "in": 12.3, "x": 0.53, "dim": [[10.3, 1], [10.7, 0.5]]}
+ ],
+ "texts": [
+  {"t": 0.0,  "dur": 1.9,  "lines": ["Brand: here's a product photo.", "Need a launch film by Friday."], "style": "box", "y": 0.22, "size": 48},
+  {"t": 1.9,  "dur": 0.7,  "lines": ["Fourthwave: say less."], "style": "box", "y": 0.22, "size": 56},
+  {"t": 10.6, "dur": 1.1,  "lines": ["Fourthwave Studio", "Product films, start to finish"], "style": "brand", "y": 0.5, "size": 58}
+ ],
+ "audio": [
+  {"clip": "dryer_film2", "in": 0.0, "t": 0.0, "dur": 2.6, "gain_db": 0},
+  {"clip": "dryer_film2", "in": 1.75, "t": 2.6, "dur": 0.8},
+  {"clip": "dryer_film", "in": 1.9, "t": 3.4, "dur": 0.7},
+  {"clip": "dryer_film", "in": 3.65, "t": 4.1, "dur": 0.8},
+  {"clip": "iron_film", "in": 4.2, "t": 4.9, "dur": 1.0},
+  {"clip": "dryer_film2", "in": 8.95, "t": 5.9, "dur": 0.65},
+  {"clip": "dryer_film", "in": 8.0, "t": 6.55, "dur": 0.55},
+  {"clip": "dryer_film2", "in": 7.7, "t": 7.1, "dur": 0.8},
+  {"clip": "iron_film", "in": 11.2, "t": 7.9, "dur": 1.0},
+  {"clip": "dryer_film2", "in": 10.7, "t": 8.9, "dur": 0.6},
+  {"clip": "dryer_film2", "in": 12.3, "t": 9.5, "dur": 2.2, "fade_out": 0.8}
+ ]
+}
