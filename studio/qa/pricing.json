@@ -3,6 +3,7 @@
   "usd_per_credit": 0.005,
   "image": {
     "seedream/5-5-image-to-image": { "per_image": { "1K": 3.6, "1.5K": 3.6, "2K": 6.3 }, "per_ref": 1.44, "size_field": "size" },
+    "seedream/5-5-text-to-image":  { "per_image": { "1K": 3.6, "1.5K": 3.6, "2K": 6.3 }, "per_ref": 0, "size_field": "size" },
     "nano-banana-pro":             { "per_image": { "1K": 18, "2K": 18, "4K": 24 }, "per_ref": 0, "size_field": "resolution" },
     "kling-4-0/image":             { "per_image": { "2k": 11.3, "4k": 17, "8k": 28.3 }, "per_ref": 0.5, "size_field": "resolution" }
   },

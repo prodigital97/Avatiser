@@ -1,11 +1,16 @@
 import { useEffect, useState } from 'react';
-import { AbsoluteFill, Img, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, staticFile, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, staticFile, useCurrentFrame } from 'remotion';
 import '@fontsource/montserrat/400.css';
+import '@fontsource/instrument-serif/400.css';
+import '@fontsource/inter/500.css';
 import { Grain } from './components/Grain';
 
 const useFont = () => {
   const [handle] = useState(() => delayRender('fonts'));
-  useEffect(() => { document.fonts.load('400 60px Montserrat').then(() => continueRender(handle)); }, [handle]);
+  useEffect(() => {
+    Promise.all([document.fonts.load('400 60px Montserrat'), document.fonts.load('96px "Instrument Serif"'), document.fonts.load('500 28px Inter')])
+      .then(() => continueRender(handle));
+  }, [handle]);
 };
 
 /* "Real or AI?" format, taken from a 7.7 s viral product reel: four hard cuts, no logo, no end card.
@@ -24,15 +29,25 @@ export type RoaShot = {
   drift?: [number, number];        // x, y drift in % of the frame over the shot
   rotate?: [number, number];       // degrees over the shot (slow orbit feel)
   volume?: number;
+  card?: { title: string; sub?: string }; // plain white end card (static, like the reference's logo card)
 };
 
-export type RealOrAIProps = { caption: string[]; shots: RoaShot[] };
+export type RealOrAIProps = { caption: string[]; shots: RoaShot[]; audio?: string; grain?: boolean };
 
 export const ROA_FPS = 30;
 export const roaDuration = (p: RealOrAIProps) => p.shots.reduce((a, s) => a + s.frames, 0);
 
+/* Placeholder wordmark until the brand's own logo file is supplied. */
+const Card: React.FC<{ title: string; sub?: string }> = ({ title, sub }) => (
+  <AbsoluteFill style={{ backgroundColor: '#fff', alignItems: 'center', justifyContent: 'center' }}>
+    <div style={{ fontFamily: 'Instrument Serif', fontSize: 132, color: '#161616', letterSpacing: -1 }}>{title}</div>
+    {sub && <div style={{ fontFamily: 'Inter', fontWeight: 500, fontSize: 30, letterSpacing: 6, color: '#161616', marginTop: 8 }}>{sub}</div>}
+  </AbsoluteFill>
+);
+
 const ShotLayer: React.FC<{ s: RoaShot }> = ({ s }) => {
   const f = useCurrentFrame();
+  if (s.card) return <Card {...s.card} />;
   const t = interpolate(f, [0, s.frames], [0, 1], { extrapolateRight: 'clamp' });
   const ease = t * t * (3 - 2 * t);
   const sc = s.push ? s.push[0] + (s.push[1] - s.push[0]) * ease : 1;
@@ -68,7 +83,7 @@ const Question: React.FC<{ lines: string[] }> = ({ lines }) => (
   </div>
 );
 
-export const RealOrAI: React.FC<RealOrAIProps> = ({ caption, shots }) => {
+export const RealOrAI: React.FC<RealOrAIProps> = ({ caption, shots, audio, grain = true }) => {
   useFont();
   let at = 0;
   return (
@@ -78,11 +93,12 @@ export const RealOrAI: React.FC<RealOrAIProps> = ({ caption, shots }) => {
         return (
           <Sequence key={i} from={start} durationInFrames={s.frames} name={`shot-${i + 1}`}>
             <ShotLayer s={s} />
-            {i === 0 && <Question lines={caption} />}
+            {i === 0 && caption.length > 0 && <Question lines={caption} />}
           </Sequence>
         );
       })}
-      <Grain />
+      {audio && <Audio src={staticFile(audio)} />}
+      {grain && <Grain />}
     </AbsoluteFill>
   );
 };
@@ -98,5 +114,28 @@ export const skinbellRealOrAI: RealOrAIProps = {
     { frames: 81, still: P('S2-before.jpg'), toStill: P('S2-after.jpg'), push: [1.0, 1.06] },       // sand pours around the bottle
     { frames: 62, still: P('S3-ice.jpg'), push: [1.02, 1.06], drift: [0, 1.2] },                    // ice, condensation, cold mist
     { frames: 59, still: P('S4-peg.jpg'), push: [1.04, 1.0], rotate: [-0.6, 0.6] },                 // hung out in the sun
+  ],
+};
+
+const R = (n: string) => `skinbell-ritual/${n}.jpg`;
+
+/* "Sun Ritual": the styling flow of a 5.8 s macro skincare spec ad on UltraSmart. Ten hard cuts (0.17-1.2 s),
+   clean high-key product beats alternating with warm macro textures, a round "pearl" motif carried from shot to
+   shot, sound-designed only (studio/tools/sfx_design.py), static white end card. Stills stand in for the MAGI clips. */
+export const skinbellSunRitual: RealOrAIProps = {
+  caption: [],
+  audio: 'skinbell-ritual-sfx.wav',
+  shots: [
+    { frames: 23, still: R('A1-hero'), push: [1.0, 1.32], rotate: [0, -5] },          // push-in + dutch on the hero
+    { frames: 18, still: R('A2-pump'), push: [1.0, 1.03] },                             // pearl swells at the nozzle
+    { frames: 7, still: R('A3-skin'), push: [1.04, 1.08], drift: [-2, 0] },             // fingertip sweep
+    { frames: 9, still: R('A4-face'), push: [1.02, 1.05] },                             // eyes closed, it vanishes
+    { frames: 16, still: R('A5-beads'), push: [1.04, 1.1], drift: [-3, -3] },           // beads drift on the diagonal
+    { frames: 20, still: R('A6-veil'), push: [1.02, 1.06], drift: [2, -1] },            // airy texture
+    { frames: 14, still: R('A7-press'), push: [1.0, 1.05] },                            // fingertip press
+    { frames: 11, still: R('A8-cap'), push: [1.0, 1.03], drift: [0, 1] },               // cap descends
+    { frames: 5, still: R('A9-touch'), push: [1.06, 1.1] },                             // pearl meets fingertip
+    { frames: 36, still: R('A10-hands'), push: [1.0, 1.06], rotate: [1.5, 0] },         // hands, falling pearls
+    { frames: 16, card: { title: 'SkinBell', sub: 'ULTRASMART SPF 50+ PA+++' } },       // static card, sound tails out
   ],
 };

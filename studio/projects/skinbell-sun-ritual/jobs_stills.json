@@ -1,0 +1,150 @@
+[
+ {
+  "label": "A1-hero still",
+  "stage": "final",
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "Reference 1 is the real product, the SkinBell UltraSmart SPF 50+ PA+++ sunscreen: a translucent orange airless pump bottle with a translucent orange overcap and a yellow label; copy its shape, colours and every word and mark of the label exactly from reference 1, never invent or change any text. Look: a high-key, minimal skincare commercial. Seamless pale sky-blue backdrop fading to near-white at the bottom, a glossy white surface with a soft mirror reflection, soft diffused daylight from upper left plus a gentle warm rim light, airy and crisp. Shot: a low camera just above the table. The bottle stands upright in the centre with its overcap on, turned a few degrees to the left but with the label facing the camera and fully readable. The bottle fills about 40% of the frame height; lots of calm pale-blue space above it. STRICT PRODUCT SCALE LOCK: the bottle is about 13 cm tall and 3.5 cm wide; it never grows or shrinks. Shot on a real camera on a real set, not CGI: true translucency, real liquid and cream physics, natural depth of field, fine film grain, true colour. No added text, no logos other than the product label, no watermark.",
+    "image_urls": [
+     "https://d2ol7oe51mr4n9.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/910551f6-1b0b-47cd-8d83-d8721bbfb06e.png"
+    ],
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "A2-pump still",
+  "stage": "final",
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "Reference 1 is the real product, the SkinBell UltraSmart SPF 50+ PA+++ sunscreen: a translucent orange airless pump bottle with a translucent orange overcap and a yellow label; copy its shape, colours and every word and mark of the label exactly from reference 1, never invent or change any text. Look: a high-key, minimal skincare commercial on a pure white background, soft diffused light. Shot: an extreme macro side view of the top of the bottle with its overcap off: the orange airless pump head fills the upper half of the frame and a single glossy, perfectly round pearl of white sunscreen lotion swells from the nozzle, about to fall. Only the orange shoulder of the bottle is visible at the bottom edge; the label is out of frame. STRICT PRODUCT SCALE LOCK: the bottle is about 13 cm tall and 3.5 cm wide; it never grows or shrinks. Shot on a real camera on a real set, not CGI: true translucency, real liquid and cream physics, natural depth of field, fine film grain, true colour. No added text, no logos other than the product label, no watermark.",
+    "image_urls": [
+     "https://d2ol7oe51mr4n9.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/910551f6-1b0b-47cd-8d83-d8721bbfb06e.png"
+    ],
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "A3-skin still",
+  "stage": "final",
+  "product": false,
+  "body": {
+   "model": "seedream/5-5-text-to-image",
+   "input": {
+    "prompt": "Look: an extreme macro skincare commercial, 100 mm macro lens, razor-thin focus, a warm sun palette of tangerine, amber, peach and ivory, backlit by low warm sun. Real skin: golden wheatish South Asian skin with a warm golden undertone, visible pores, fine peach fuzz, natural texture, never smoothed, never waxy. Shot: an extreme macro of a fingertip sweeping a stroke of white sunscreen lotion across the skin of a cheek; warm sun rakes across from the side, the lotion is glossy where it is thick and thins to a sheer, invisible film at its trailing edge. Only the fingertip and the skin fill the frame. Shot on a real camera on a real set, not CGI: true translucency, real liquid and cream physics, natural depth of field, fine film grain, true colour. No added text, no logos other than the product label, no watermark.",
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "A4-face still",
+  "stage": "final",
+  "product": false,
+  "body": {
+   "model": "seedream/5-5-text-to-image",
+   "input": {
+    "prompt": "Look: an extreme macro skincare commercial, 100 mm macro lens, razor-thin focus, a warm sun palette of tangerine, amber, peach and ivory, backlit by low warm sun. Real skin: golden wheatish South Asian skin with a warm golden undertone, visible pores, fine peach fuzz, natural texture, never smoothed, never waxy. Shot: a tight side profile of a young woman's face, eyes closed, chin lifted toward warm sun, relaxed. Two fingertips gently blend a thin streak of white lotion along her cheekbone; where it is blended it has already vanished into the skin with no white cast. Hard warm sun, soft shadow under the jaw, dark hair pulled back. Shot on a real camera on a real set, not CGI: true translucency, real liquid and cream physics, natural depth of field, fine film grain, true colour. No added text, no logos other than the product label, no watermark.",
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "A5-beads still",
+  "stage": "final",
+  "product": false,
+  "body": {
+   "model": "seedream/5-5-text-to-image",
+   "input": {
+    "prompt": "Look: an extreme macro skincare commercial, 100 mm macro lens, razor-thin focus, a warm sun palette of tangerine, amber, peach and ivory, backlit by low warm sun. Shot: an extreme macro on a diagonal: glossy pearls of white lotion and small clear droplets of different sizes are scattered across a smooth satin surface that runs from deep amber at the lower left to pale peach at the upper right; backlit by low sun, every pearl glows at its rim and throws a tiny warm caustic. Strong diagonal composition, beads in sharp focus on one plane, the rest melting into soft bokeh. Shot on a real camera on a real set, not CGI: true translucency, real liquid and cream physics, natural depth of field, fine film grain, true colour. No added text, no logos other than the product label, no watermark.",
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "A6-veil still",
+  "stage": "final",
+  "product": false,
+  "body": {
+   "model": "seedream/5-5-text-to-image",
+   "input": {
+    "prompt": "Look: an extreme macro skincare commercial, 100 mm macro lens, razor-thin focus, a warm sun palette of tangerine, amber, peach and ivory, backlit by low warm sun. Shot: an extreme macro of an airy, whipped lotion texture: a fine lattice of thin, glossy lotion walls around tiny round air cells, like delicate foam, backlit by warm orange sun against a pale peach background so the thin walls glow translucent amber and ivory. Shallow focus across the lattice on a slight diagonal. Shot on a real camera on a real set, not CGI: true translucency, real liquid and cream physics, natural depth of field, fine film grain, true colour. No added text, no logos other than the product label, no watermark.",
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "A7-press still",
+  "stage": "final",
+  "product": false,
+  "body": {
+   "model": "seedream/5-5-text-to-image",
+   "input": {
+    "prompt": "Look: an extreme macro skincare commercial, 100 mm macro lens, razor-thin focus, a warm sun palette of tangerine, amber, peach and ivory, backlit by low warm sun. Real skin: golden wheatish South Asian skin with a warm golden undertone, visible pores, fine peach fuzz, natural texture, never smoothed, never waxy. Shot: a macro of an index fingertip with a short natural nail pressing straight down into a glossy, round dollop of white sunscreen lotion resting on sunlit skin of a forearm; the lotion squashes and spreads outward in a soft ring around the fingertip, showing its light, creamy texture. Shot on a real camera on a real set, not CGI: true translucency, real liquid and cream physics, natural depth of field, fine film grain, true colour. No added text, no logos other than the product label, no watermark.",
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "A8-cap still",
+  "stage": "final",
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "Reference 1 is the real product, the SkinBell UltraSmart SPF 50+ PA+++ sunscreen: a translucent orange airless pump bottle with a translucent orange overcap and a yellow label; copy its shape, colours and every word and mark of the label exactly from reference 1, never invent or change any text. Look: a high-key, minimal skincare commercial. Seamless pale sky-blue backdrop fading to near-white at the bottom, a glossy white surface with a soft mirror reflection, soft diffused daylight from upper left plus a gentle warm rim light, airy and crisp. Shot: a wide, calm frame. The bottle stands upright in the centre with its overcap off and the orange pump head visible, label facing the camera and readable, filling about 30% of the frame height. The translucent orange overcap floats into the frame from the top right corner on a diagonal, upside down, descending toward the bottle. STRICT PRODUCT SCALE LOCK: the bottle is about 13 cm tall and 3.5 cm wide; it never grows or shrinks. Shot on a real camera on a real set, not CGI: true translucency, real liquid and cream physics, natural depth of field, fine film grain, true colour. No added text, no logos other than the product label, no watermark.",
+    "image_urls": [
+     "https://d2ol7oe51mr4n9.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/910551f6-1b0b-47cd-8d83-d8721bbfb06e.png"
+    ],
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "A9-touch still",
+  "stage": "final",
+  "product": false,
+  "body": {
+   "model": "seedream/5-5-text-to-image",
+   "input": {
+    "prompt": "Look: a high-key, minimal skincare commercial on a pure white background, soft diffused light, 100 mm macro lens. Real skin: golden wheatish South Asian skin with a warm golden undertone, visible pores, fine peach fuzz, natural texture, never smoothed, never waxy. Shot: an extreme macro: the tip of an orange airless pump nozzle at the top of the frame releases a single round pearl of white lotion that has just touched a fingertip held below it; the skin of the fingertip dimples softly under the pearl. Shot on a real camera on a real set, not CGI: true translucency, real liquid and cream physics, natural depth of field, fine film grain, true colour. No added text, no logos other than the product label, no watermark.",
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "A10-hands still",
+  "stage": "final",
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "Reference 1 is the real product, the SkinBell UltraSmart SPF 50+ PA+++ sunscreen: a translucent orange airless pump bottle with a translucent orange overcap and a yellow label; copy its shape, colours and every word and mark of the label exactly from reference 1, never invent or change any text. Look: a bright, sunlit skincare commercial. Real skin: golden wheatish South Asian skin with a warm golden undertone, visible pores, fine peach fuzz, natural texture, never smoothed, never waxy. Shot: a close shot of two hands holding the bottle tilted toward the camera on a diagonal, overcap on, label facing the camera and readable. Behind it, filling the background, an out-of-focus macro of glossy swirled white lotion lit by bright sun, full of sparkling glints. Three small pearls of lotion fall from the top edge of the frame. The bottle fills about 55% of the frame height. STRICT PRODUCT SCALE LOCK: the bottle is about 13 cm tall and 3.5 cm wide; it never grows or shrinks. Shot on a real camera on a real set, not CGI: true translucency, real liquid and cream physics, natural depth of field, fine film grain, true colour. No added text, no logos other than the product label, no watermark.",
+    "image_urls": [
+     "https://d2ol7oe51mr4n9.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/910551f6-1b0b-47cd-8d83-d8721bbfb06e.png"
+    ],
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ }
+]

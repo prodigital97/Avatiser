@@ -1,0 +1,11 @@
+label,task,model,state,credits,usd,seconds
+A1-hero still,9fa8689cbfe74724d88e2f4ebb0152d8,seedream/5-5-image-to-image,success,7.74,0.0387,19
+A2-pump still,1b7ddfa7ea060fddf302a28dbccf6550,seedream/5-5-image-to-image,success,7.74,0.0387,19
+A6-veil still,826a3ab5554b07403f5a614602ad32e6,seedream/5-5-text-to-image,success,6.3,0.0315,15
+A8-cap still,b88f6b6ef815e8f6e1b1aa6384df29d5,seedream/5-5-image-to-image,success,7.74,0.0387,21
+A3-skin still,fd434b9336731123b14d14990a076b25,seedream/5-5-text-to-image,success,6.3,0.0315,21
+A4-face still,0a005530ffaec317587098bad93fac69,seedream/5-5-text-to-image,success,6.3,0.0315,23
+A5-beads still,31cd194ca56df58b01629b087ba8eed7,seedream/5-5-text-to-image,success,6.3,0.0315,25
+A7-press still,422186ef754815f9d77bee73a6fef3b7,seedream/5-5-text-to-image,success,6.3,0.0315,22
+A9-touch still,0a2feeefb62a10f4f5312feec83e7159,seedream/5-5-text-to-image,success,6.3,0.0315,23
+A10-hands still,605fad25ed3ad08cef2204e9154a4877,seedream/5-5-image-to-image,success,7.74,0.0387,22

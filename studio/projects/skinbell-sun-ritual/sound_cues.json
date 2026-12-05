@@ -1,0 +1,32 @@
+{
+ "_note": "Cue map follows the reference's sound (ref-analysis.md): riser under the push-in, a pre-lap tick 3 frames before each big cut, droplet bloops on the pump, a sub swell under the warm macros, a suck-out before the fingertip touch, a chime 2 frames before the logo, then a reverb tail to silence.",
+ "duration": 5.833, "reverb_s": 1.2, "reverb_mix": 0.24, "fade_out": 5.45,
+ "cues": [
+  {"t": 0.00, "type": "riser",   "len": 0.70, "gain": -13},
+  {"t": 0.66, "type": "tick",    "len": 0.25, "gain": -12, "pan": -0.2},
+  {"t": 0.82, "type": "click",   "len": 0.06, "gain": -16},
+  {"t": 0.90, "type": "bloop",   "len": 0.09, "gain": -14, "f0": 1800, "f1": 600},
+  {"t": 1.10, "type": "bloop",   "len": 0.08, "gain": -15, "f0": 2200, "f1": 800, "pan": 0.2},
+  {"t": 1.37, "type": "squish",  "len": 0.30, "gain": -20},
+  {"t": 1.60, "type": "squish",  "len": 0.25, "gain": -22},
+  {"t": 1.70, "type": "sub",     "len": 1.40, "gain": -11},
+  {"t": 2.04, "type": "bloop",   "len": 0.12, "gain": -15, "f0": 700, "f1": 250},
+  {"t": 2.18, "type": "bloop",   "len": 0.10, "gain": -17, "f0": 900, "f1": 300, "pan": 0.3},
+  {"t": 2.34, "type": "bloop",   "len": 0.12, "gain": -14, "f0": 600, "f1": 200, "pan": -0.3},
+  {"t": 2.57, "type": "pop",     "len": 0.05, "gain": -18},
+  {"t": 2.67, "type": "pop",     "len": 0.05, "gain": -17, "pan": 0.3},
+  {"t": 2.74, "type": "pop",     "len": 0.05, "gain": -19, "pan": -0.3},
+  {"t": 3.03, "type": "squish",  "len": 0.42, "gain": -16},
+  {"t": 3.43, "type": "click",   "len": 0.05, "gain": -15},
+  {"t": 3.50, "type": "whoosh",  "len": 0.18, "gain": -20},
+  {"t": 3.76, "type": "tick",    "len": 0.30, "gain": -11, "pan": 0.3},
+  {"t": 4.12, "type": "click",   "len": 0.05, "gain": -15},
+  {"t": 4.19, "type": "duck",    "len": 0.09},
+  {"t": 4.29, "type": "bloop",   "len": 0.10, "gain": -11, "f0": 2600, "f1": 700},
+  {"t": 4.32, "type": "rumble",  "len": 1.00, "gain": -17},
+  {"t": 4.35, "type": "shimmer", "len": 0.90, "gain": -20},
+  {"t": 4.55, "type": "tick",    "len": 0.20, "gain": -14, "pan": -0.3},
+  {"t": 4.90, "type": "whoosh",  "len": 0.40, "gain": -19},
+  {"t": 5.24, "type": "chime",   "len": 0.60, "gain": -12}
+ ]
+}

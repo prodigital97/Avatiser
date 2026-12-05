@@ -5,7 +5,7 @@ import { FPS, reelDuration, skinbellEveryTwoHours, ReelProps } from './reel';
 import { CINE_FPS, cineDuration, skinbellCinematic, CineProps } from './cinematic';
 import { FastCut } from './FastCut';
 import { FC_FPS, fastCutDuration, skinbellLiquidSun, FastCutProps } from './fastcut';
-import { RealOrAI, ROA_FPS, roaDuration, skinbellRealOrAI, RealOrAIProps } from './RealOrAI';
+import { RealOrAI, ROA_FPS, roaDuration, skinbellRealOrAI, skinbellSunRitual, RealOrAIProps } from './RealOrAI';
 
 export const Root: React.FC = () => (
   <>
@@ -47,6 +47,16 @@ export const Root: React.FC = () => (
       fps={ROA_FPS}
       durationInFrames={roaDuration(skinbellRealOrAI)}
       defaultProps={skinbellRealOrAI}
+      calculateMetadata={({ props }: { props: RealOrAIProps }) => ({ durationInFrames: roaDuration(props) })}
+    />
+    <Composition
+      id="SunRitual"
+      component={RealOrAI}
+      width={1080}
+      height={1920}
+      fps={ROA_FPS}
+      durationInFrames={roaDuration(skinbellSunRitual)}
+      defaultProps={skinbellSunRitual}
       calculateMetadata={({ props }: { props: RealOrAIProps }) => ({ durationInFrames: roaDuration(props) })}
     />
   </>

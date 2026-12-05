@@ -65,7 +65,7 @@ def preflight(jobs, b, cap):
             if typed:
                 errors.append(f"{lab}: label text typed into a generation prompt {typed}; reference the product photo instead "
                               "(typed copy is only for the label-lock pass)")
-        if not is_video and stage != "lock":
+        if not is_video and stage != "lock" and j.get("product", True):   # "product": false = no pack in frame
             if "scale lock" not in prompt.lower():
                 errors.append(f"{lab}: no STRICT PRODUCT SCALE LOCK sentence")
             if "exactly from" not in prompt.lower():

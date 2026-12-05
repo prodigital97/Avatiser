@@ -1,0 +1,114 @@
+[
+ {
+  "label": "A1-hero magi",
+  "body": {
+   "model": "magi-2",
+   "input": {
+    "prompt": "Smooth, accelerating push-in toward the bottle while the camera arcs a few degrees to the right and rolls into a gentle dutch tilt. The bottle stays still and upright on the table; its label stays sharp and unchanged. High-end skincare commercial, real-world physics, true colour, fine film grain. No new objects, no added text, no logos other than the label.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796465026544-635706txcoh.png"
+    ],
+    "duration": 4,
+    "resolution": "1080p",
+    "aspect_ratio": "auto",
+    "generate_audio": false
+   }
+  }
+ },
+ {
+  "label": "A2-pump magi",
+  "body": {
+   "model": "magi-2",
+   "input": {
+    "prompt": "Locked-off extreme macro. The pearl of white lotion at the nozzle slowly swells, trembles and stretches, about to fall, but never falls. Nothing else moves. High-end skincare commercial, real-world physics, true colour, fine film grain. No new objects, no added text, no logos other than the label.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796465028066-x96r27wpcq.png"
+    ],
+    "duration": 4,
+    "resolution": "1080p",
+    "aspect_ratio": "auto",
+    "generate_audio": false
+   }
+  }
+ },
+ {
+  "label": "A5-beads magi",
+  "body": {
+   "model": "magi-2",
+   "input": {
+    "prompt": "Slow diagonal camera glide toward the upper right across the warm satin surface; the pearls of lotion and droplets drift and roll gently on the diagonal, catching glints of sun. High-end skincare commercial, real-world physics, true colour, fine film grain. No new objects, no added text, no logos other than the label.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796465035060-uc2dm566ml.png"
+    ],
+    "duration": 4,
+    "resolution": "1080p",
+    "aspect_ratio": "auto",
+    "generate_audio": false
+   }
+  }
+ },
+ {
+  "label": "A6-veil magi",
+  "body": {
+   "model": "magi-2",
+   "input": {
+    "prompt": "Slow macro drift across the airy lotion texture; tiny air cells gently swell and a few pop, the glowing walls shift. High-end skincare commercial, real-world physics, true colour, fine film grain. No new objects, no added text, no logos other than the label.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796465023398-qclfrwa0kg.png"
+    ],
+    "duration": 4,
+    "resolution": "1080p",
+    "aspect_ratio": "auto",
+    "generate_audio": false
+   }
+  }
+ },
+ {
+  "label": "A7-press magi",
+  "body": {
+   "model": "magi-2",
+   "input": {
+    "prompt": "Locked-off macro. The fingertip presses slowly down into the dollop of lotion, which squashes and spreads outward in a soft ring, then the fingertip begins to lift. High-end skincare commercial, real-world physics, true colour, fine film grain. No new objects, no added text, no logos other than the label.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796465031477-fr6i3rdflnw.png"
+    ],
+    "duration": 4,
+    "resolution": "1080p",
+    "aspect_ratio": "auto",
+    "generate_audio": false
+   }
+  }
+ },
+ {
+  "label": "A8-cap magi",
+  "body": {
+   "model": "magi-2",
+   "input": {
+    "prompt": "Locked-off camera. The translucent orange overcap glides down on a diagonal from the top right toward the bottle, turning slowly in the air. The bottle never moves; its label stays sharp and unchanged. High-end skincare commercial, real-world physics, true colour, fine film grain. No new objects, no added text, no logos other than the label.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796465029936-8f2ajw4zwvd.png"
+    ],
+    "duration": 4,
+    "resolution": "1080p",
+    "aspect_ratio": "auto",
+    "generate_audio": false
+   }
+  }
+ },
+ {
+  "label": "A10-hands magi",
+  "body": {
+   "model": "magi-2",
+   "input": {
+    "prompt": "Very slow push-in. The hands hold the bottle steady while three pearls of white lotion fall slowly from the top of the frame past it and the sun glints sparkle on the lotion behind. The label stays sharp and unchanged. High-end skincare commercial, real-world physics, true colour, fine film grain. No new objects, no added text, no logos other than the label.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796465032010-2dtvbblgvun.png"
+    ],
+    "duration": 4,
+    "resolution": "1080p",
+    "aspect_ratio": "auto",
+    "generate_audio": false
+   }
+  }
+ }
+]
