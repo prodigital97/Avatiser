@@ -17,6 +17,8 @@ agents/        library of specialized AI agent personas (marketing, sales,
                both feed the studio engine (see studio/README.md) — never deployed.
 ```
 
+**Two studios:** beauty and cosmetics work is done as **Fourthwave Studio**; everything else is **Avatiser**. See `studio/BRANDS.md` for the rule and which project belongs where.
+
 **Why the split matters:** the deploy workflow publishes the contents of
 `site/` only. Nothing in `business/`, `studio/` or `agents/` is ever
 uploaded to GitHub Pages or served on the live domain — it stays private
