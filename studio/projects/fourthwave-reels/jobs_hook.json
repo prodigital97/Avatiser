@@ -1,0 +1,73 @@
+[
+ {
+  "label": "H-host-frame",
+  "body": {
+   "model": "seedream-5.5",
+   "input": {
+    "prompt": "Vertical frame grabbed from an iPhone front-camera selfie video, phone held at arm's length slightly above eye level. A woman in her late twenties, the creative lead of a small content studio, sits at a cluttered desk in the studio in the early evening: a laptop open beside her, a softbox and a light stand blurred behind her, a rolling clothes rail, a mood board pinned to the white wall, warm practical lamp plus cool window light. She wears an oversized black t-shirt, hair pulled back with a claw clip, small gold hoops, minimal makeup, real skin texture with pores and a few blemishes. She holds her phone low in her other hand and glances down at it, one eyebrow slightly raised, half-amused. Framed from mid-chest up with a little headroom, face in the upper half of the frame, slight wide-angle front camera distortion, a touch of noise, natural unedited colour. Real phone footage, not a photo shoot. No text, no logos, no captions.",
+    "size": "9:16",
+    "resolution": "2K"
+   }
+  }
+ },
+ {
+  "label": "P-tube",
+  "body": {
+   "model": "kling-4.0-image",
+   "input": {
+    "prompt": "The reference image shows the client's product. Make a plain, ordinary product photo of exactly this product, the kind a brand sends over as its only asset: the sunscreen tube standing upright on its orange cap, front label facing camera, alone, centred on a seamless pure white background, flat even daylight from a window, a soft grey contact shadow, shot straight on with a phone, slightly ordinary, no styling, no props, no hands, no people. Keep the product's exact shape, colours, materials and printed text as in the reference. Nothing else in frame, no added text or watermark.",
+    "image_urls": [
+     "https://cdn.tempfile.dev/files/20261205154339_5a34561205760a3b5d09c3217075dbec.png"
+    ],
+    "size": "1:1",
+    "resolution": "2K",
+    "n": 1
+   }
+  }
+ },
+ {
+  "label": "P-ugcdryer",
+  "body": {
+   "model": "kling-4.0-image",
+   "input": {
+    "prompt": "The reference image shows the client's product. Make a plain, ordinary product photo of exactly this product, the kind a brand sends over as its only asset: the black hair dryer standing upright on its handle, seen from the side with its printed name facing camera, alone, centred on a seamless pure white background, flat even daylight from a window, a soft grey contact shadow, shot straight on with a phone, slightly ordinary, no styling, no props, no hands, no people. Keep the product's exact shape, colours, materials and printed text as in the reference. Nothing else in frame, no added text or watermark.",
+    "image_urls": [
+     "https://cdn.tempfile.dev/files/20261205154340_00f574d1be200a571a91a50fb4254ecd.png"
+    ],
+    "size": "1:1",
+    "resolution": "2K",
+    "n": 1
+   }
+  }
+ },
+ {
+  "label": "P-ikdryer",
+  "body": {
+   "model": "kling-4.0-image",
+   "input": {
+    "prompt": "The reference image shows the client's product. Make a plain, ordinary product photo of exactly this product, the kind a brand sends over as its only asset: the black hair dryer with rose-gold trim standing upright on its handle, seen from the side, its printed names facing camera, alone, centred on a seamless pure white background, flat even daylight from a window, a soft grey contact shadow, shot straight on with a phone, slightly ordinary, no styling, no props, no hands, no people. Keep the product's exact shape, colours, materials and printed text as in the reference. Nothing else in frame, no added text or watermark.",
+    "image_urls": [
+     "https://cdn.tempfile.dev/files/20261205154341_2d20f525321c73ca050542b1a3ffcf4e.png"
+    ],
+    "size": "1:1",
+    "resolution": "2K",
+    "n": 1
+   }
+  }
+ },
+ {
+  "label": "P-iron",
+  "body": {
+   "model": "kling-4.0-image",
+   "input": {
+    "prompt": "The reference image shows the client's product. Make a plain, ordinary product photo of exactly this product, the kind a brand sends over as its only asset: the closed black hair straightener lying flat, seen from the side at a slight three-quarter angle, its printed name on top facing camera, alone, centred on a seamless pure white background, flat even daylight from a window, a soft grey contact shadow, shot straight on with a phone, slightly ordinary, no styling, no props, no hands, no people. Keep the product's exact shape, colours, materials and printed text as in the reference. Nothing else in frame, no added text or watermark.",
+    "image_urls": [
+     "https://cdn.tempfile.dev/files/20261205154341_10e42c5f307ace0fbb744b2515852890.png"
+    ],
+    "size": "1:1",
+    "resolution": "2K",
+    "n": 1
+   }
+  }
+ }
+]

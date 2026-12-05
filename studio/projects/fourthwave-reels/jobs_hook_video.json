@@ -1,0 +1,18 @@
+[
+ {
+  "label": "H-host-veo",
+  "body": {
+   "model": "veo3.1-fast",
+   "input": {
+    "prompt": "Handheld iPhone front-camera selfie video, the phone held up at arm's length with small natural hand shake. For the first four seconds she keeps reading something on the phone in her other hand, raises one eyebrow, lets out a small amused breath through her nose and glances up at the lens with a 'seriously?' look. Then she lowers the phone out of frame, looks straight into the lens, gives a slow, confident smirk and one small nod, and leans a little toward the camera. She does not speak and her lips stay closed. Audio: quiet studio room tone, faint street noise through the window, a soft rustle of her t-shirt; no music, no speech, no voice. Real phone footage, natural skin texture, natural unedited colour, no text or captions on screen.",
+    "image_urls": [
+     "https://cdn.tempfile.dev/files/20261205183032_e0386ee0d1b2358fd7283596adbf3cb6.png"
+    ],
+    "aspect_ratio": "9:16",
+    "resolution": "1080p",
+    "duration": 8,
+    "generate_audio": true
+   }
+  }
+ }
+]
