@@ -17,3 +17,18 @@ A7-press magi,JN28R9YEDLYBY63Y,poyo:magi-2,finished,64.0,0.32,
 A8-cap magi,4DYWNTXX1J0LL7CZ,poyo:magi-2,finished,64.0,0.32,
 A10-hands magi,YY86EW80WGS768AQ,poyo:magi-2,finished,64.0,0.32,
 A4-face magi (jpeg aspect test),VC4C7ALGDHZ9G8ZO,poyo:magi-2,finished,64.0,0.32,
+B1-hero v2,fc840932c46060252b1a634dda10c82e,kling-4-0/image,success,12.3,0.0615,57
+B2-pump v2,77e32163e69957850acff55399a761bc,kling-4-0/image,success,12.3,0.0615,57
+B10-hands v2,3944eb57f2f7b1432494122c5d205e79,kling-4-0/image,success,11.8,0.059,53
+B8-cap v2,186fe875091d38f5f43db26450631db8,kling-4-0/image,success,12.3,0.0615,65
+B9-touch v2,8fb0a7ddc52dc1bbb5f586488a56221a,kling-4-0/image,success,11.8,0.059,63
+B3-sweep v2,e9b48ad4a2347e3e4931258f55956de4,kling-4-0/image,success,11.3,0.0565,79
+B4-blend v2,2069e31552794eff92328d200f2e69e6,kling-4-0/image,success,11.3,0.0565,79
+B5-beads v2,d0a221a52b3951bec34110abd7287eae,kling-4-0/image,success,11.3,0.0565,79
+B6-ribbon v2,243134a58aec8d3cb175d3c9baeb37a3,kling-4-0/image,success,11.3,0.0565,80
+B7-press v2,896b3357e0b3ba4adc2a26f242397955,kling-4-0/image,success,11.3,0.0565,79
+B1-hero wan480P,9ca10ebcef92888d810145dcfb81acef,wan/3-0-video,success,16.0,0.08,61
+B2-pump wan480P,0f372c2807059bc90291c3d4be2fb59b,wan/3-0-video,success,16.0,0.08,62
+B5-beads wan480P,4660f5a0303326bd112a913a864d9ff8,wan/3-0-video,success,16.0,0.08,61
+B7-press wan480P,1483b3e074332f4fb13cdc7668101ec4,wan/3-0-video,success,16.0,0.08,62
+B10-hands wan480P,450cb7abbce26e8d4ab22f82b1f033f5,wan/3-0-video,success,16.0,0.08,61

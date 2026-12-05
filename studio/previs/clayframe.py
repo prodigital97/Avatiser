@@ -11,7 +11,7 @@ writes OUT_DIR/<shot>_clay.png, <shot>_depth.png and <shot>_shot.json (camera da
 import argparse, json, math, os, sys
 
 import bpy
-from mathutils import Vector
+from mathutils import Matrix, Vector
 
 
 def reset():
@@ -107,11 +107,17 @@ def look_at(obj, target):
     obj.rotation_euler = d.to_track_quat("-Z", "Y").to_euler()
 
 
-def camera(loc, target, lens_mm, sensor_mm=36.0):
+def camera(loc, target, lens_mm, sensor_mm=36.0, roll_deg=0.0):
     cd = bpy.data.cameras.new("cam"); cd.lens = lens_mm
     cd.sensor_fit = "VERTICAL"; cd.sensor_height = sensor_mm; cd.sensor_width = sensor_mm * 9 / 16   # 9:16 full-frame portrait
     c = bpy.data.objects.new("camera", cd); bpy.context.collection.objects.link(c)
-    c.location = loc; look_at(c, target)
+    cd.clip_start = 0.002             # macro shots sit a few cm from the product
+    c.location = loc
+    view = (Vector(target) - Vector(loc)).normalized()
+    q = view.to_track_quat("-Z", "Y")
+    if roll_deg:                      # dutch tilt: roll about the viewing axis
+        q = Matrix.Rotation(math.radians(roll_deg), 4, view).to_quaternion() @ q
+    c.rotation_euler = q.to_euler()
     bpy.context.scene.camera = c
     return c
 
@@ -124,6 +130,22 @@ def sun(name, elev_deg, azim_deg, strength, angle_deg=1.5):
     src = Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e)))
     l.rotation_euler = (-src).to_track_quat("-Z", "Y").to_euler()
     return l
+
+
+def area(name, loc, target, size, strength):
+    """Soft box (rectangular area light) aimed at a target: soft, wrapping studio light."""
+    ld = bpy.data.lights.new(name, "AREA"); ld.energy = strength; ld.shape = "RECTANGLE"
+    ld.size, ld.size_y = size[0], size[1]
+    l = bpy.data.objects.new(name, ld); bpy.context.collection.objects.link(l)
+    l.location = loc; look_at(l, target)
+    return l
+
+
+def loose_cap(x, y, z, rx=0.0, ry=0.0, rz=0.0):
+    """The overcap off the bottle (e.g. floating into frame): open end down unless rotated."""
+    o = cyl("loose_cap", 0.0180, 0.040, 0.0, clay("overcap", 0.80, 0.35))
+    o.location = (x, y, z); o.rotation_euler = (math.radians(rx), math.radians(ry), math.radians(rz))
+    return o
 
 
 def render(scene, out_png, w, h, samples):
@@ -169,10 +191,15 @@ def build(shot):
         airless_pump_bottle(prod.get("x", 0), prod.get("y", 0), z0, prod.get("overcap", True))
     for i, o in enumerate(shot.get("oranges", [])):
         orange_half(f"orange_{i}", o["x"], o["y"], z0 + o.get("z", 0.036), o.get("r", 0.038), o.get("yaw", 0), o.get("tilt", 70))
+    for k in shot.get("loose_caps", []):
+        loose_cap(k["x"], k["y"], k["z"], k.get("rx", 0), k.get("ry", 0), k.get("rz", 0))
     for L in shot["lights"]:
-        sun(L["name"], L["elev"], L["azim"], L["strength"], L.get("angle", 1.5))
+        if L.get("type") == "area":
+            area(L["name"], L["loc"], L.get("target", [0, 0, 0.06]), L.get("size", [0.6, 0.9]), L["strength"])
+        else:
+            sun(L["name"], L["elev"], L["azim"], L["strength"], L.get("angle", 1.5))
     c = shot["camera"]
-    camera(c["loc"], c["target"], c["lens"])
+    camera(c["loc"], c["target"], c["lens"], roll_deg=c.get("roll", 0.0))
     return s
 
 
@@ -189,7 +216,8 @@ def annotate(src, dst, meta):
     d.rectangle([x0, y0, x1, y1], outline=(255, 140, 0), width=3)
     d.text((x0 + 4, y0 + 4), "LABEL ZONE (real label composited here)", fill=(255, 140, 0))
     txt = [f"{meta['shot']}  |  {meta['lens_mm']:.0f} mm  |  cam {meta['camera_height_cm']} cm high, {meta['distance_to_product_cm']} cm away"]
-    txt += [f"light: {L['name']} (elev {L['elev']} deg, azim {L['azim']} deg)" for L in meta["lights"]]
+    txt += [f"light: {L['name']} " + (f"(softbox at {L['loc']})" if L.get("type") == "area" else f"(elev {L['elev']} deg, azim {L['azim']} deg)")
+            for L in meta["lights"]]
     for i, t in enumerate(txt):
         d.text((12, int(H * 0.79) + 8 + i * 16), t, fill=(30, 30, 30))
     im.save(dst)
@@ -218,6 +246,13 @@ def main():
     meta["product_height_frac"] = round((meta["label_zone_px"][3] - meta["label_zone_px"][1]) / h / (0.082 / 0.13), 3)
     json.dump(meta, open(os.path.join(a.out, f"{name}_shot.json"), "w"), indent=1)
     annotate(os.path.join(a.out, f"{name}_clay.png"), os.path.join(a.out, f"{name}_guide.png"), meta)
+    if "camera_end" in shot:          # end of the camera move: Wan's last frame is framed from this
+        ce = shot["camera_end"]; bpy.data.objects.remove(s.camera)
+        camera(ce["loc"], ce["target"], ce["lens"], roll_deg=ce.get("roll", 0.0))
+        for k, v in shot.get("end_changes", {}).items():     # e.g. the cap seated on the bottle at the end
+            o = bpy.data.objects.get(k)
+            if o: o.location = v["loc"]; o.rotation_euler = [math.radians(a) for a in v.get("rot", [0, 0, 0])]
+        render(s, os.path.join(a.out, f"{name}_end_clay.png"), w, h, a.samples)
     print("rendered", name, meta["lens_mm"], "mm, camera", meta["camera_height_cm"], "cm high,", meta["distance_to_product_cm"], "cm away")
 
 

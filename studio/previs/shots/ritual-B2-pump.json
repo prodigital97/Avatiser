@@ -1,0 +1,88 @@
+{
+ "notes": "Macro of the pump head, overcap off; the lotion pearl forms at the nozzle (not modelled). 100 mm, 9 cm away.",
+ "backdrop": {
+  "color": 0.86,
+  "y_back": 0.7,
+  "radius": 0.5
+ },
+ "products": [
+  {
+   "x": 0,
+   "y": 0,
+   "overcap": false
+  }
+ ],
+ "lights": [
+  {
+   "name": "key_softbox_left",
+   "type": "area",
+   "loc": [
+    -0.55,
+    -0.45,
+    0.45
+   ],
+   "target": [
+    0,
+    0,
+    0.07
+   ],
+   "size": [
+    0.9,
+    1.2
+   ],
+   "strength": 18
+  },
+  {
+   "name": "fill_card_right",
+   "type": "area",
+   "loc": [
+    0.6,
+    -0.35,
+    0.25
+   ],
+   "target": [
+    0,
+    0,
+    0.07
+   ],
+   "size": [
+    0.6,
+    0.9
+   ],
+   "strength": 5
+  },
+  {
+   "name": "rim_strip_back",
+   "type": "area",
+   "loc": [
+    0.25,
+    0.55,
+    0.35
+   ],
+   "target": [
+    0,
+    0,
+    0.08
+   ],
+   "size": [
+    0.2,
+    1.0
+   ],
+   "strength": 7
+  }
+ ],
+ "camera": {
+  "loc": [
+   0.03,
+   -0.17,
+   0.13
+  ],
+  "target": [
+   0,
+   0,
+   0.114
+  ],
+  "lens": 100
+ },
+ "name": "ritual-B2-pump"
+}

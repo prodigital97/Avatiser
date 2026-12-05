@@ -140,3 +140,25 @@ export const skinbellSunRitual: RealOrAIProps = {
     { frames: 16, card: { title: 'SkinBell', sub: 'ULTRASMART SPF 50+ PA+++' } },      // static card, sound tails out
   ],
 };
+
+const V2 = (n: string) => `skinbell-ritual-v2/${n}`;
+
+/* Sun Ritual v2 (after QA): Kling 4.0 Image stills framed from Blender clay frames, Wan 3.0 clips in native 9:16.
+   This preset is the motion preview: 480P Wan drafts where approved, stills elsewhere, until the 1080P finals land. */
+export const skinbellSunRitualV2: RealOrAIProps = {
+  caption: [],
+  audio: 'skinbell-ritual-refaudio.wav',
+  shots: [
+    { frames: 23, clip: V2('B1-hero_draft.mp4'), from: 0.0, speed: 2.6, volume: 0 },
+    { frames: 18, clip: V2('B2-pump_draft.mp4'), from: 0.5, speed: 1.4, volume: 0 },
+    { frames: 7, still: V2('B3-sweep.jpg'), push: [1.0, 1.04], drift: [-1.5, 0] },
+    { frames: 9, still: V2('B4-blend.jpg'), push: [1.02, 1.05] },
+    { frames: 16, clip: V2('B5-beads_draft.mp4'), from: 0.3, speed: 1.2, volume: 0 },
+    { frames: 20, still: V2('B6-ribbon.jpg'), push: [1.0, 1.05], drift: [1, -1] },
+    { frames: 14, clip: V2('B7-press_draft.mp4'), from: 0.2, speed: 2.2, volume: 0 },
+    { frames: 11, still: V2('B8-cap.jpg'), push: [1.0, 1.02], drift: [0, 1.5] },
+    { frames: 5, still: V2('B9-touch.jpg'), push: [1.04, 1.07] },
+    { frames: 36, still: V2('B10-hands.jpg'), push: [1.0, 1.05], rotate: [1, 0] },
+    { frames: 16, card: { title: 'SkinBell', sub: 'ULTRASMART SPF 50+ PA+++' } },
+  ],
+};

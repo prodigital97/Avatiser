@@ -1,0 +1,78 @@
+[
+ {
+  "label": "B1-hero wan480P",
+  "stage": "draft",
+  "body": {
+   "model": "wan/3-0-video",
+   "input": {
+    "prompt": "Smooth dolly push-in toward the bottle that accelerates, while the camera slowly rolls into a slight dutch tilt, ending on the last frame. The bottle itself never moves; its label stays sharp and unchanged. Real camera footage of a high-end skincare commercial, real-world physics, natural colour, fine film grain. No new objects, no added text, no logos other than the label.",
+    "first_frame_url": "https://tempfile.aiquickdraw.com/k/fc840932c46060252b1a634dda10c82e_1_1796467728_8344.png",
+    "resolution": "480P",
+    "aspect_ratio": "9:16",
+    "duration": 2,
+    "audio": false,
+    "last_frame_url": "https://cdn.tempfile.dev/files/20261205105003_868888cfca83832d1c979cb01a2904fd.jpg"
+   }
+  }
+ },
+ {
+  "label": "B2-pump wan480P",
+  "stage": "draft",
+  "body": {
+   "model": "wan/3-0-video",
+   "input": {
+    "prompt": "Locked-off macro. The pearl of white lotion on the nozzle slowly swells and trembles, its highlight sliding across it; it does not fall. Nothing else moves. Real camera footage of a high-end skincare commercial, real-world physics, natural colour, fine film grain. No new objects, no added text, no logos other than the label.",
+    "first_frame_url": "https://tempfile.aiquickdraw.com/k/77e32163e69957850acff55399a761bc_1_1796467731_2971.png",
+    "resolution": "480P",
+    "aspect_ratio": "9:16",
+    "duration": 2,
+    "audio": false
+   }
+  }
+ },
+ {
+  "label": "B5-beads wan480P",
+  "stage": "draft",
+  "body": {
+   "model": "wan/3-0-video",
+   "input": {
+    "prompt": "Slow, smooth macro camera glide along the diagonal toward the upper right over the droplets; the droplets stay still, their highlights shift as the camera moves. Real camera footage of a high-end skincare commercial, real-world physics, natural colour, fine film grain. No new objects, no added text, no logos other than the label.",
+    "first_frame_url": "https://tempfile.aiquickdraw.com/k/d0a221a52b3951bec34110abd7287eae_1_1796467753_2073.png",
+    "resolution": "480P",
+    "aspect_ratio": "9:16",
+    "duration": 2,
+    "audio": false
+   }
+  }
+ },
+ {
+  "label": "B7-press wan480P",
+  "stage": "draft",
+  "body": {
+   "model": "wan/3-0-video",
+   "input": {
+    "prompt": "Locked-off macro. The fingertip presses slowly down into the dollop of lotion, which squashes and spreads outward in a soft ring around it. Real camera footage of a high-end skincare commercial, real-world physics, natural colour, fine film grain. No new objects, no added text, no logos other than the label.",
+    "first_frame_url": "https://tempfile.aiquickdraw.com/k/896b3357e0b3ba4adc2a26f242397955_1_1796467754_7119.png",
+    "resolution": "480P",
+    "aspect_ratio": "9:16",
+    "duration": 2,
+    "audio": false
+   }
+  }
+ },
+ {
+  "label": "B10-hands wan480P",
+  "stage": "draft",
+  "body": {
+   "model": "wan/3-0-video",
+   "input": {
+    "prompt": "Very slow push-in. The hands hold the bottle steady with tiny natural movements while pearls of lotion fall slowly in the soft background behind the bottle. The label stays sharp and unchanged. Real camera footage of a high-end skincare commercial, real-world physics, natural colour, fine film grain. No new objects, no added text, no logos other than the label.",
+    "first_frame_url": "https://tempfile.aiquickdraw.com/k/3944eb57f2f7b1432494122c5d205e79_1_1796467728_6650.png",
+    "resolution": "480P",
+    "aspect_ratio": "9:16",
+    "duration": 2,
+    "audio": false
+   }
+  }
+ }
+]

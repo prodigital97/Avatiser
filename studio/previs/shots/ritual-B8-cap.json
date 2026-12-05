@@ -1,0 +1,124 @@
+{
+ "notes": "Locked-off wide hero. Start: the overcap floats in at top right, tipped. End: seated on the bottle (Wan last frame).",
+ "backdrop": {
+  "color": 0.86,
+  "y_back": 0.7,
+  "radius": 0.5
+ },
+ "products": [
+  {
+   "x": 0,
+   "y": 0,
+   "overcap": false
+  }
+ ],
+ "lights": [
+  {
+   "name": "key_softbox_left",
+   "type": "area",
+   "loc": [
+    -0.55,
+    -0.45,
+    0.45
+   ],
+   "target": [
+    0,
+    0,
+    0.07
+   ],
+   "size": [
+    0.9,
+    1.2
+   ],
+   "strength": 18
+  },
+  {
+   "name": "fill_card_right",
+   "type": "area",
+   "loc": [
+    0.6,
+    -0.35,
+    0.25
+   ],
+   "target": [
+    0,
+    0,
+    0.07
+   ],
+   "size": [
+    0.6,
+    0.9
+   ],
+   "strength": 5
+  },
+  {
+   "name": "rim_strip_back",
+   "type": "area",
+   "loc": [
+    0.25,
+    0.55,
+    0.35
+   ],
+   "target": [
+    0,
+    0,
+    0.08
+   ],
+   "size": [
+    0.2,
+    1.0
+   ],
+   "strength": 7
+  }
+ ],
+ "loose_caps": [
+  {
+   "x": 0.055,
+   "y": 0.0,
+   "z": 0.215,
+   "rx": 0,
+   "ry": -35
+  }
+ ],
+ "camera": {
+  "loc": [
+   0.0,
+   -1.0,
+   0.09
+  ],
+  "target": [
+   0,
+   0,
+   0.1
+  ],
+  "lens": 85
+ },
+ "camera_end": {
+  "loc": [
+   0.0,
+   -1.0,
+   0.09
+  ],
+  "target": [
+   0,
+   0,
+   0.1
+  ],
+  "lens": 85
+ },
+ "end_changes": {
+  "loose_cap": {
+   "loc": [
+    0,
+    0,
+    0.09
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "name": "ritual-B8-cap"
+}

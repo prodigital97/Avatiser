@@ -1,0 +1,160 @@
+[
+ {
+  "label": "B1-hero v2",
+  "stage": "final",
+  "body": {
+   "model": "kling-4-0/image",
+   "input": {
+    "prompt": "@image_1 is a matte grey clay previs of this exact shot: match its camera position, lens, framing, product size and position, and the direction and softness of its light exactly; replace the clay with real materials. @image_2 is the real product, the SkinBell UltraSmart SPF 50+ PA+++ sunscreen: a translucent orange airless pump bottle with a translucent orange overcap and a yellow label; copy its shape, colours and every word and mark of the label exactly from @image_2, never invent or change any text. A real high-end skincare commercial photograph, not CGI, not an illustration. Soft light from one very large softbox at camera left plus a white fill card at right and a thin rim strip behind; seamless pale cool grey-blue paper backdrop, almost white, gently graded darker at the top; a glossy white acrylic floor with a soft, slightly blurred reflection. Neutral, true colour: clean cool whites, the product's orange natural and not oversaturated. Shot: the bottle stands upright on the glossy floor, overcap on, label facing the camera, turned a few degrees, seen from a low camera with an 85 mm lens; it fills about 45% of the frame height with calm space above. STRICT PRODUCT SCALE LOCK: the bottle is about 13 cm tall and 3.5 cm wide; it never grows or shrinks. Real lens behaviour: slight softness toward the frame edges, gentle chromatic fringing on hard highlights, fine natural sensor grain. Real-world imperfections: micro scratches and faint fingerprints on the plastic where visible. No added text, no logos other than the product label, no watermark.",
+    "image_urls": [
+     "https://cdn.tempfile.dev/files/20261205104704_d87bc8c727805cb3ac2a0fb1d5e30adf.png",
+     "https://d2ol7oe51mr4n9.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/910551f6-1b0b-47cd-8d83-d8721bbfb06e.png"
+    ],
+    "aspect_ratio": "9:16",
+    "resolution": "2k",
+    "count": 1
+   }
+  }
+ },
+ {
+  "label": "B2-pump v2",
+  "stage": "final",
+  "body": {
+   "model": "kling-4-0/image",
+   "input": {
+    "prompt": "@image_1 is a matte grey clay previs of this exact shot: match its camera position, lens, framing, product size and position, and the direction and softness of its light exactly; replace the clay with real materials. @image_2 is the real product, the SkinBell UltraSmart SPF 50+ PA+++ sunscreen: a translucent orange airless pump bottle with a translucent orange overcap and a yellow label; copy its shape, colours and every word and mark of the label exactly from @image_2, never invent or change any text. A real high-end skincare macro photograph on a near-white seamless background, soft large-source light. A real macro photograph shot on a 100 mm macro lens at f/4, razor-thin plane of focus with a natural fall-off into creamy blur, a real studio light source, true deep shadows and clean highlights, restrained natural colour, no haze, no glow. Shot: the top of the bottle with its overcap off: the orange airless pump head and collar, and a single glossy, round pearl of white lotion swelling at the nozzle opening, catching a soft highlight, about to fall. The label is out of frame. STRICT PRODUCT SCALE LOCK: the bottle is about 13 cm tall and 3.5 cm wide; it never grows or shrinks. Real lens behaviour: slight softness toward the frame edges, gentle chromatic fringing on hard highlights, fine natural sensor grain. Real-world imperfections: micro scratches and faint fingerprints on the plastic where visible. No added text, no logos other than the product label, no watermark.",
+    "image_urls": [
+     "https://cdn.tempfile.dev/files/20261205104705_324c66f3809ef1633cedc89299b50179.png",
+     "https://d2ol7oe51mr4n9.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/910551f6-1b0b-47cd-8d83-d8721bbfb06e.png"
+    ],
+    "aspect_ratio": "9:16",
+    "resolution": "2k",
+    "count": 1
+   }
+  }
+ },
+ {
+  "label": "B3-sweep v2",
+  "stage": "final",
+  "body": {
+   "model": "kling-4-0/image",
+   "input": {
+    "prompt": "A real macro photograph shot on a 100 mm macro lens at f/4, razor-thin plane of focus with a natural fall-off into creamy blur, a real studio light source, true deep shadows and clean highlights, restrained natural colour, no haze, no glow. Real, unretouched skin of a South Asian woman with a medium wheatish complexion and a warm undertone: visible pores, fine peach fuzz catching the light, tiny natural irregularities and faint redness, a natural sheen; never smoothed, never waxy, never airbrushed. Shot: an extreme close crop of the lower cheek and the corner of the lips only, the eyes and nose out of frame. A fingertip with a short natural nail sweeps a stroke of white sunscreen lotion across the cheek; the lotion is thick and creamy at the fingertip and thins to a sheer, almost invisible film behind it, with a few tiny air bubbles in it. Real lens behaviour: slight softness toward the frame edges, gentle chromatic fringing on hard highlights, fine natural sensor grain. Real-world imperfections: micro scratches and faint fingerprints on the plastic where visible. No added text, no logos other than the product label, no watermark.",
+    "image_urls": [],
+    "aspect_ratio": "9:16",
+    "resolution": "2k",
+    "count": 1
+   }
+  },
+  "product": false
+ },
+ {
+  "label": "B4-blend v2",
+  "stage": "final",
+  "body": {
+   "model": "kling-4-0/image",
+   "input": {
+    "prompt": "A real macro photograph shot on a 100 mm macro lens at f/4, razor-thin plane of focus with a natural fall-off into creamy blur, a real studio light source, true deep shadows and clean highlights, restrained natural colour, no haze, no glow. Real, unretouched skin of a South Asian woman with a medium wheatish complexion and a warm undertone: visible pores, fine peach fuzz catching the light, tiny natural irregularities and faint redness, a natural sheen; never smoothed, never waxy, never airbrushed. Shot: an extreme close crop of the cheekbone and jaw from the side, a closed eyelid and lashes just at the top edge, no full face. Two fingertips press and blend lotion into the skin; most of it has already vanished into the skin with no white cast, leaving only a soft dewy sheen and a last thin trace at the fingertips. Real lens behaviour: slight softness toward the frame edges, gentle chromatic fringing on hard highlights, fine natural sensor grain. Real-world imperfections: micro scratches and faint fingerprints on the plastic where visible. No added text, no logos other than the product label, no watermark.",
+    "image_urls": [],
+    "aspect_ratio": "9:16",
+    "resolution": "2k",
+    "count": 1
+   }
+  },
+  "product": false
+ },
+ {
+  "label": "B5-beads v2",
+  "stage": "final",
+  "body": {
+   "model": "kling-4-0/image",
+   "input": {
+    "prompt": "A real macro photograph shot on a 100 mm macro lens at f/4, razor-thin plane of focus with a natural fall-off into creamy blur, a real studio light source, true deep shadows and clean highlights, restrained natural colour, no haze, no glow. Shot: pearls of white lotion and small perfectly clear droplets of different sizes resting on a glossy amber acrylic surface on a strong diagonal from lower left to upper right; the surface falls from deep burnt amber in the foreground to soft peach in the out-of-focus distance. Backlit, every pearl and droplet has a crisp bright rim, a real refraction and a small caustic. Real lens behaviour: slight softness toward the frame edges, gentle chromatic fringing on hard highlights, fine natural sensor grain. Real-world imperfections: micro scratches and faint fingerprints on the plastic where visible. No added text, no logos other than the product label, no watermark.",
+    "image_urls": [],
+    "aspect_ratio": "9:16",
+    "resolution": "2k",
+    "count": 1
+   }
+  },
+  "product": false
+ },
+ {
+  "label": "B6-ribbon v2",
+  "stage": "final",
+  "body": {
+   "model": "kling-4-0/image",
+   "input": {
+    "prompt": "A real macro photograph shot on a 100 mm macro lens at f/4, razor-thin plane of focus with a natural fall-off into creamy blur, a real studio light source, true deep shadows and clean highlights, restrained natural colour, no haze, no glow. Shot: a thick glossy ribbon of white lotion folding over itself in soft loops on a dark burnt-amber surface, lit from behind and one side so its folds have bright specular edges and deep shadows between them; dramatic contrast, the background falls to near black-amber. Real lens behaviour: slight softness toward the frame edges, gentle chromatic fringing on hard highlights, fine natural sensor grain. Real-world imperfections: micro scratches and faint fingerprints on the plastic where visible. No added text, no logos other than the product label, no watermark.",
+    "image_urls": [],
+    "aspect_ratio": "9:16",
+    "resolution": "2k",
+    "count": 1
+   }
+  },
+  "product": false
+ },
+ {
+  "label": "B7-press v2",
+  "stage": "final",
+  "body": {
+   "model": "kling-4-0/image",
+   "input": {
+    "prompt": "A real macro photograph shot on a 100 mm macro lens at f/4, razor-thin plane of focus with a natural fall-off into creamy blur, a real studio light source, true deep shadows and clean highlights, restrained natural colour, no haze, no glow. Real, unretouched skin of a South Asian woman with a medium wheatish complexion and a warm undertone: visible pores, fine peach fuzz catching the light, tiny natural irregularities and faint redness, a natural sheen; never smoothed, never waxy, never airbrushed. Shot: an extreme close crop of an index fingertip with a short natural nail pressing straight down into a glossy dollop of white lotion on the inner forearm; the lotion squashes and spreads outward in a soft, thick ring around the fingertip. Only the fingertip, the lotion and the skin are in frame. Real lens behaviour: slight softness toward the frame edges, gentle chromatic fringing on hard highlights, fine natural sensor grain. Real-world imperfections: micro scratches and faint fingerprints on the plastic where visible. No added text, no logos other than the product label, no watermark.",
+    "image_urls": [],
+    "aspect_ratio": "9:16",
+    "resolution": "2k",
+    "count": 1
+   }
+  },
+  "product": false
+ },
+ {
+  "label": "B8-cap v2",
+  "stage": "final",
+  "body": {
+   "model": "kling-4-0/image",
+   "input": {
+    "prompt": "@image_1 is a matte grey clay previs of this exact shot: match its camera position, lens, framing, product size and position, and the direction and softness of its light exactly; replace the clay with real materials. @image_2 is the real product, the SkinBell UltraSmart SPF 50+ PA+++ sunscreen: a translucent orange airless pump bottle with a translucent orange overcap and a yellow label; copy its shape, colours and every word and mark of the label exactly from @image_2, never invent or change any text. A real high-end skincare commercial photograph, not CGI, not an illustration. Soft light from one very large softbox at camera left plus a white fill card at right and a thin rim strip behind; seamless pale cool grey-blue paper backdrop, almost white, gently graded darker at the top; a glossy white acrylic floor with a soft, slightly blurred reflection. Neutral, true colour: clean cool whites, the product's orange natural and not oversaturated. Shot: a wide, calm frame from a locked-off camera: the bottle stands upright in the centre, overcap off so the orange pump head shows, label facing the camera, small in the frame. The translucent orange overcap is caught in mid-air at the top right, tipped, falling toward the bottle, with a faint motion blur. STRICT PRODUCT SCALE LOCK: the bottle is about 13 cm tall and 3.5 cm wide; it never grows or shrinks. Real lens behaviour: slight softness toward the frame edges, gentle chromatic fringing on hard highlights, fine natural sensor grain. Real-world imperfections: micro scratches and faint fingerprints on the plastic where visible. No added text, no logos other than the product label, no watermark.",
+    "image_urls": [
+     "https://cdn.tempfile.dev/files/20261205104706_bf85852c3602a215d803d35d1d2cfaee.png",
+     "https://d2ol7oe51mr4n9.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/910551f6-1b0b-47cd-8d83-d8721bbfb06e.png"
+    ],
+    "aspect_ratio": "9:16",
+    "resolution": "2k",
+    "count": 1
+   }
+  }
+ },
+ {
+  "label": "B9-touch v2",
+  "stage": "final",
+  "body": {
+   "model": "kling-4-0/image",
+   "input": {
+    "prompt": "@image_1 is the real product, the SkinBell UltraSmart SPF 50+ PA+++ sunscreen: a translucent orange airless pump bottle with a translucent orange overcap and a yellow label; copy its shape, colours and every word and mark of the label exactly from @image_1, never invent or change any text. A real high-end skincare macro photograph on a near-white seamless background, soft large-source light. A real macro photograph shot on a 100 mm macro lens at f/4, razor-thin plane of focus with a natural fall-off into creamy blur, a real studio light source, true deep shadows and clean highlights, restrained natural colour, no haze, no glow. Real, unretouched skin of a South Asian woman with a medium wheatish complexion and a warm undertone: visible pores, fine peach fuzz catching the light, tiny natural irregularities and faint redness, a natural sheen; never smoothed, never waxy, never airbrushed. Shot: the orange pump head of the bottle from the reference, overcap off, at the top of the frame; a single round pearl of white lotion has just left the nozzle and touches a fingertip held just below it, the skin dimpling softly. STRICT PRODUCT SCALE LOCK: the bottle is about 13 cm tall and 3.5 cm wide; it never grows or shrinks. Real lens behaviour: slight softness toward the frame edges, gentle chromatic fringing on hard highlights, fine natural sensor grain. Real-world imperfections: micro scratches and faint fingerprints on the plastic where visible. No added text, no logos other than the product label, no watermark.",
+    "image_urls": [
+     "https://d2ol7oe51mr4n9.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/910551f6-1b0b-47cd-8d83-d8721bbfb06e.png"
+    ],
+    "aspect_ratio": "9:16",
+    "resolution": "2k",
+    "count": 1
+   }
+  }
+ },
+ {
+  "label": "B10-hands v2",
+  "stage": "final",
+  "body": {
+   "model": "kling-4-0/image",
+   "input": {
+    "prompt": "@image_1 is the real product, the SkinBell UltraSmart SPF 50+ PA+++ sunscreen: a translucent orange airless pump bottle with a translucent orange overcap and a yellow label; copy its shape, colours and every word and mark of the label exactly from @image_1, never invent or change any text. A real high-end skincare commercial photograph, soft daylight from a large window, natural colour. Real, unretouched skin of a South Asian woman with a medium wheatish complexion and a warm undertone: visible pores, fine peach fuzz catching the light, tiny natural irregularities and faint redness, a natural sheen; never smoothed, never waxy, never airbrushed. Shot: a close shot of two hands holding the bottle tilted toward the camera on a diagonal, overcap on, label facing the camera and readable, fingers natural and relaxed with short natural nails. Behind it, out of focus, a glossy swirl of white lotion; a few pearls of lotion fall in the background behind the bottle, never in front of the hands. The bottle fills about 55% of the frame height. STRICT PRODUCT SCALE LOCK: the bottle is about 13 cm tall and 3.5 cm wide; it never grows or shrinks. Real lens behaviour: slight softness toward the frame edges, gentle chromatic fringing on hard highlights, fine natural sensor grain. Real-world imperfections: micro scratches and faint fingerprints on the plastic where visible. No added text, no logos other than the product label, no watermark.",
+    "image_urls": [
+     "https://d2ol7oe51mr4n9.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/910551f6-1b0b-47cd-8d83-d8721bbfb06e.png"
+    ],
+    "aspect_ratio": "9:16",
+    "resolution": "2k",
+    "count": 1
+   }
+  }
+ }
+]
