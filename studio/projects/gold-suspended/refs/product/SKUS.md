@@ -58,7 +58,7 @@ Pack notes, taken from the real photos:
 
 | Shot | Soul style frame | Final (Seedream) | Product lock (Nano Banana) | Motion (Seedance) |
 |---|---|---|---|---|
-| Hero: Morning Gold | casting headshot only (stand-in bottle) | approved anchor, Serum photo 2 | approved final, Serum photo 2 | locked hero still |
+| Hero: Morning Gold | text only (a headshot made Soul copy the headshot framing) | approved anchor, Serum photo 2, casting headshot (face) | approved final, Serum photo 2 | locked hero still |
 | Supporting 1: Suspended | — | approved anchor, Gel, Toner | approved final, Gel, Toner | — |
 | Supporting 2: Four Steps | — | approved anchor, Gel, Toner, Serum, Day Cream | 4 crops (one per pack): crop + that pack's photo; composite back | — |
 | Supporting 3: Upward | — | approved anchor, Day Cream, casting headshot | approved final, Day Cream | — |
