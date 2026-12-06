@@ -23,7 +23,7 @@ ARM = [(-0.2850, 0.010, 0.0035), (-0.2838, 0.016, 0.0058), (-0.2810, 0.0205, 0.0
 
 ANCHORS = {
     "root": (0, 0, 0), "origin": (0, 0, 0), "tip": (TIP, 0, 0), "mid": (-0.14, 0, 0),
-    "plate": (-0.2155, 0, 0), "plate_near": (-0.2155, -0.019, 0), "logo": (-0.232, 0, 0.018),
+    "plate": (-0.2155, 0, 0), "plate_near": (-0.2155, -0.019, 0), "logo": (-0.227, 0, 0.019),
     "button": (-0.031, -0.018, -0.004), "slider": (-0.083, -0.017, -0.0055), "swivel": (0.012, 0, 0),
     "stripe_up": (-0.086, -0.022, 0.012), "stripe_low": (-0.105, -0.019, -0.0055),
 }
@@ -69,8 +69,8 @@ def build(font_bold, font_reg, parent=None):
     R.curve("stripe_up", [(-0.139 - hx, -0.0215, 0.0125 - hz), (-0.033 - hx, -0.0158, 0.0135 - hz)], 0.0022,
             trim, up)
     top = 2 * 0.0088 + 0.0012 + 0.0002 - hz
-    R.text("logo", "IKONIC", 0.0115, ink, up, (-0.236 - hx, 0.0035, top), (0, 0, 0), font_bold, spacing=1.05)
-    R.text("logo_sub", "Pro Titanium Shine 3.0", 0.0042, ink, up, (-0.229 - hx, -0.0062, top), (0, 0, 0), font_reg)
+    R.text("logo", "IKONIC", 0.019, ink, up, (-0.227 - hx, 0.0045, top), (0, 0, 0), font_bold, spacing=1.05)
+    R.text("logo_sub", "Pro Titanium Shine 3.0", 0.0063, ink, up, (-0.225 - hx, -0.0078, top), (0, 0, 0), font_reg)
     return {"root": root, "upper": up}
 
 

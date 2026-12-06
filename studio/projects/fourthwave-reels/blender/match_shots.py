@@ -128,10 +128,12 @@ def apply(spec, s, cam, objs):
             set_hidden(o, name not in sh["show"], f0)
         keys = sorted(sh["keys"].items(), key=lambda kv: int(kv[0]))
         for i, (fr, poses) in enumerate(keys):
+            if "upper" in poses and not isinstance(poses["upper"], dict):
+                UPPER_STATE[:] = poses["upper"]
             for name, p in poses.items():
                 o = objs[name]
                 if isinstance(p, dict):
-                    p = place(p, sh["lens"])
+                    p = place(hinged(p), sh["lens"])
                     sh["keys"][fr][name] = p           # resolved, so --fit starts from it
                 o.location = p[:3]
                 o.rotation_euler = [math.radians(a) for a in p[3:6]]
@@ -167,6 +169,23 @@ ANCHORS = {   # recognisable points on the dryer, in the root's frame (root = ba
     "nozzle_hump": (-0.221, 0, 0.040), "origin": (0, 0, 0)}
 
 
+UPPER_STATE = [-0.02, 0, 0.002, 0, 0, 0]
+UPPER_ANCHORS = ("logo", "stripe_up")
+
+
+def hinged(k):
+    """Anchors on the straightener's top arm move when it opens: swing them about the hinge by the current angle."""
+    a = k.get("anchor")
+    if not isinstance(a, str) or a not in UPPER_ANCHORS or a not in ANCHORS:
+        return k
+    from mathutils import Euler, Vector
+    h = Vector(UPPER_STATE[:3])
+    R = Euler([math.radians(v) for v in UPPER_STATE[3:6]], "ZYX").to_matrix()
+    k = dict(k)
+    k["anchor"] = list(h + R @ (Vector(ANCHORS[a]) - h))
+    return k
+
+
 def place(k, lens):
     """{"anchor": name or [x,y,z], "uv": [u, v] (0-1 from top-left), "d": depth, "rot": [rx, ry, rz]} ->
     [x, y, z, rx, ry, rz]: the root position that puts that point of the object at that spot in frame."""
@@ -175,6 +194,9 @@ def place(k, lens):
     a = Vector(ANCHORS[a] if isinstance(a, str) else a)
     rot = k.get("rot", [0, 0, 0])
     R = Euler([math.radians(v) for v in rot], "ZYX").to_matrix()
+    if k.get("roll"):                               # extra clockwise turn about the view axis, applied last
+        R = Euler((0, math.radians(k["roll"]), 0), "XYZ").to_matrix() @ R
+        rot = [math.degrees(v) for v in R.to_euler("ZYX")]
     u, v = k["uv"]
     d = k["d"]
     wdt = d * 36.0 / lens
