@@ -1,0 +1,34 @@
+[
+ {
+  "label": "charsheet1",
+  "credits": 7.74,
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "Character reference sheet of the woman in Reference 1: keep her exact face, bone structure, eyes, thick arched black brows, nose and tiny gold nose stud in the left nostril, lips, light wheatish skin with a warm golden undertone, hairline and thick black hair in a low loose centre-parted bun, small gold stud earrings. One clean sheet on a plain warm ivory paper backdrop, the same woman shown eight times at the same scale and the same even soft studio light, neutral white balance, in two rows of four, each view separated by a little empty space. Top row, chest-up in an ivory cotton-satin robe open at the collarbones, neutral calm expression, lips closed: front view facing camera; three-quarter view turned to her left; full left profile; three-quarter view turned to her right. Bottom row: front close-up with eyes softly closed and chin lifted a few degrees, lips softly parted; back of the head showing the low loose bun and the nape; a close-up of her hands held loosely in front of her collarbone, natural short unpainted nails, knuckle creases; an extreme close-up of her cheek and jaw showing real skin texture, pores and fine vellus hair. Bare skincare-only face, groomed brows, clear lip balm, no makeup. Real person, unretouched, natural asymmetry kept, never airbrushed. Crisp medium-format digital, true colour. No text, labels, numbers, logos or watermarks anywhere.",
+    "image_urls": [
+     "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261206_101940_4c9004c3-ee4b-475a-9f4b-8557acd63002.png"
+    ],
+    "aspect_ratio": "3:2",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "charsheet2",
+  "credits": 7.74,
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "Character reference sheet of the woman in Reference 1: keep her exact face, bone structure, eyes, thick arched black brows, nose and tiny gold nose stud in the left nostril, lips, light wheatish skin with a warm golden undertone, hairline and thick black hair in a low loose centre-parted bun, small gold stud earrings. One clean sheet on a plain warm ivory paper backdrop, the same woman shown eight times at the same scale and the same even soft studio light, neutral white balance, in two rows of four, each view separated by a little empty space. Top row, chest-up in an ivory cotton-satin robe open at the collarbones, neutral calm expression, lips closed: front view facing camera; three-quarter view turned to her left; full left profile; three-quarter view turned to her right. Bottom row: front close-up with eyes softly closed and chin lifted a few degrees, lips softly parted; back of the head showing the low loose bun and the nape; a close-up of her hands held loosely in front of her collarbone, natural short unpainted nails, knuckle creases; an extreme close-up of her cheek and jaw showing real skin texture, pores and fine vellus hair. Bare skincare-only face, groomed brows, clear lip balm, no makeup. Real person, unretouched, natural asymmetry kept, never airbrushed. Crisp medium-format digital, true colour. No text, labels, numbers, logos or watermarks anywhere.",
+    "image_urls": [
+     "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261206_101940_4c9004c3-ee4b-475a-9f4b-8557acd63002.png"
+    ],
+    "aspect_ratio": "3:2",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ }
+]
