@@ -39,6 +39,36 @@ def scene(spec):
     cam.rotation_euler = (math.pi / 2, 0, 0)
     s.camera = cam
     objs = {}
+    if spec.get("rig") == "straightener":
+        build_straightener(objs)
+    else:
+        build_dryer(objs)
+    for o in objs.values():
+        o.rotation_mode = "ZYX"      # heading (Z) first, then screen roll (Y), then tilt toward camera (X)
+    w = bpy.data.worlds.new("w")
+    s.world = w
+    w.color = (0.040, 0.040, 0.042)
+    return s, cam, objs
+
+
+def build_straightener(objs):
+    import straightener_rig as sr
+    ANCHORS.clear()
+    ANCHORS.update(sr.ANCHORS)
+    R = sr.build(FONT_B, FONT_M)
+    objs["iron"] = R["root"]
+    objs["upper"] = R["upper"]
+    objs["heat_disc"] = sr.heat_disc("heat_disc")
+    objs["ripples"] = sr.ripples("ripples")
+    objs["hair"] = rig.hair("hair", 80, 0.5, 0.07, bend=-0.05)
+    objs["hair_curl"] = sr.hair_curl("hair_curl")
+    objs["hair_wrap"] = sr.hair_wrap("hair_wrap")
+    objs["laser"] = sr.laser("laser")
+    objs["light_pool"] = rig.wire_cone("light_pool", 0.01, 0.5, 3.0)
+    objs["smoke_L"] = rig.wire_box("smoke_L", (1.6, 0.6, 0.9))
+
+
+def build_dryer(objs):
     R = rig.build(FONT_B, FONT_M)
     objs["dryer"] = R["root"]
     objs["concentrator"] = R["concentrator"]
@@ -51,12 +81,6 @@ def scene(spec):
     objs["hair_loop"] = hair_loop()
     objs["smoke_L"] = rig.wire_box("smoke_L", (0.5, 0.25, 0.25))
     objs["light_shaft"] = rig.wire_cone("light_shaft", 0.01, 0.16, 2.6)
-    for o in objs.values():
-        o.rotation_mode = "ZYX"      # heading (Z) first, then screen roll (Y), then tilt toward camera (X)
-    w = bpy.data.worlds.new("w")
-    s.world = w
-    w.color = (0.040, 0.040, 0.042)
-    return s, cam, objs
 
 
 def hair_loop():
@@ -113,6 +137,9 @@ def apply(spec, s, cam, objs):
                 o.rotation_euler = [math.radians(a) for a in p[3:6]]
                 o.keyframe_insert("location", frame=int(fr) + 1)
                 o.keyframe_insert("rotation_euler", frame=int(fr) + 1)
+                if len(p) > 6:                          # optional uniform scale (heat bloom, ripples)
+                    o.scale = (p[6],) * 3
+                    o.keyframe_insert("scale", frame=int(fr) + 1)
     # interpolation: constant on visibility/lens, and on the last key of each shot so cuts are hard
     last_keys = set()
     for sh in spec["shots"]:
@@ -153,7 +180,7 @@ def place(k, lens):
     wdt = d * 36.0 / lens
     P = Vector(((u - 0.5) * wdt, d, (0.5 - v) * wdt * 9 / 16))
     L = P - R @ a
-    return [L.x, L.y, L.z] + list(rot)
+    return [L.x, L.y, L.z] + list(rot) + ([k["scale"]] if "scale" in k else [])
 
 
 def clay_settings(s, w, h, silhouette=False):
@@ -227,8 +254,9 @@ def fit(spec, s, cam, objs, film, out, sel):
     fe = cv2.Canny(g, 25, 70)
     dt = cv2.distanceTransform(255 - fe, cv2.DIST_L2, 3)
     clay_settings(s, W, H, silhouette=True)
-    hide = {n: (n not in sh["show"]) for n in objs}
     o = objs[obj]
+    mine = {o} | set(o.children_recursive)          # fit against the object alone, not smoke boxes or proxies
+    hide = {n: (x not in mine) for n, x in objs.items()}
     s.frame_set(frame + 1)
     for n, x in objs.items():
         for y in [x] + list(x.children_recursive):
