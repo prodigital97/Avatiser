@@ -1,0 +1,42 @@
+[
+ {
+  "label": "cut-pk-gel",
+  "credits": 1,
+  "body": {
+   "model": "recraft/remove-background",
+   "input": {
+    "image": "https://tempfile.aiquickdraw.com/seedream55/1796557566602-8y4xniaww4n.png"
+   }
+  }
+ },
+ {
+  "label": "cut-pk-toner",
+  "credits": 1,
+  "body": {
+   "model": "recraft/remove-background",
+   "input": {
+    "image": "https://tempfile.aiquickdraw.com/seedream55/1796557572892-rmlkg7usuhd.png"
+   }
+  }
+ },
+ {
+  "label": "cut-pk-cream",
+  "credits": 1,
+  "body": {
+   "model": "recraft/remove-background",
+   "input": {
+    "image": "https://tempfile.aiquickdraw.com/seedream55/1796557572006-20wzaac020xj.png"
+   }
+  }
+ },
+ {
+  "label": "cut-kit-up2x",
+  "credits": 1,
+  "body": {
+   "model": "recraft/remove-background",
+   "input": {
+    "image": "https://tempfile.aiquickdraw.com/models/upscale-image/1796557566045-avas5tik2ck.jpg"
+   }
+  }
+ }
+]

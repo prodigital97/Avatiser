@@ -1,0 +1,18 @@
+[
+ {
+  "label": "loop-suspended",
+  "credits": 80,
+  "body": {
+   "model": "wan/3-0-video",
+   "input": {
+    "prompt": "Seamless product hero loop that starts and ends on exactly this frame. Locked-off camera: no zoom, no pan, no camera movement at all. The low morning sunlight and its shadow bands on the ivory stone stay fixed in place. 0-2 s: a faint warm steam drifts slowly across the background. 2-4 s: inside the clear gel windows of the two gold-capped bottles, the suspended gold leaf flakes drift very slowly and turn, catching and releasing the sun in small glints; the gold flecks in the clear gel pooled on the glass slab glint once. 4-5 s: everything settles back to the opening frame, the steam thins. The bottles, caps, labels and printed lettering stay perfectly still, sharp and unchanged: no resizing, no label drift, no new text, no new objects, no hands, no people, no jitter, no flicker, no colour shift. Silent.",
+    "first_frame_url": "https://tempfile.aiquickdraw.com/workers/images/image_1bb70c34adf2af6cf1a67e8b91eeddad.png",
+    "last_frame_url": "https://tempfile.aiquickdraw.com/workers/images/image_1bb70c34adf2af6cf1a67e8b91eeddad.png",
+    "resolution": "720P",
+    "aspect_ratio": "3:4",
+    "duration": 5,
+    "audio": false
+   }
+  }
+ }
+]

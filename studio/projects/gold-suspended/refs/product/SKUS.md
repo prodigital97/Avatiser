@@ -37,8 +37,9 @@ Pack notes, taken from the real photos:
 - **Pure Gold Serum 30ml** · ₹1,840 (₹2,300) · used in: Hero, Supporting 2
   - page: https://www.skin-miracle.com/products/pure-gold-serum
   - photo 1: https://cdn.shopify.com/s/files/1/0670/7619/4585/files/20.png?v=1753179799
-  - photo 2 (**use**, a real photo on white): https://cdn.shopify.com/s/files/1/0670/7619/4585/files/72.png?v=1753179799
-  - photo 3 (real photo): https://cdn.shopify.com/s/files/1/0670/7619/4585/files/71.png?v=1753179799
+  - photo 2 (real photo on white, **BACK** of the bottle: ingredients and address): https://cdn.shopify.com/s/files/1/0670/7619/4585/files/72.png?v=1753179799
+  - photo 3 (**use**, real photo on white, **FRONT**, 3375×4219): https://cdn.shopify.com/s/files/1/0670/7619/4585/files/71.png?v=1753179799
+  - Checked 2026-12-06 by checksum. The campaign renders attached 72.png (the back) and typed the front copy into the re-letter prompt; use 71.png from now on.
   - photo 4: https://cdn.shopify.com/s/files/1/0670/7619/4585/products/1.jpg?v=1753179799
 - **Pure Gold Day Cream 20g** · ₹899 (₹1,120) · used in: Supporting 2, Supporting 3
   - page: https://www.skin-miracle.com/products/pure-gold-day-cream

@@ -29,17 +29,27 @@ def call(path, body=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("jobs"); ap.add_argument("out"); ap.add_argument("--ledger"); ap.add_argument("--only", nargs="*")
+    ap.add_argument("--resume", nargs="*", metavar="LABEL=TASKID",
+                    help="poll tasks already submitted (no new spend), e.g. after a crash")
     a = ap.parse_args()
     jobs = [j for j in json.load(open(a.jobs)) if not a.only or j["label"] in a.only]
+    if a.resume:
+        jobs = []
     need = sum(j.get("credits", 0) for j in jobs)
     bal = call("/chat/credit")["data"]
     print(f"balance {bal}, this run needs about {need}", flush=True)
-    if need > bal:
+    if need > bal and not a.resume:
         raise SystemExit("not enough Kie credits; nothing submitted")
     os.makedirs(a.out, exist_ok=True)
     rpath = os.path.join(a.out, "results.json")
     results = json.load(open(rpath)) if os.path.exists(rpath) else {}
     tasks = {}
+    if a.resume:
+        byl = {j["label"]: j for j in json.load(open(a.jobs))}
+        for kv in a.resume:
+            lab, tid = kv.split("=", 1)
+            tasks[lab] = (tid, byl[lab], time.time())
+        jobs = []
     for j in jobs:
         r = call("/jobs/createTask", j["body"])
         if r.get("code") != 200:
@@ -57,8 +67,11 @@ def main():
             urls = json.loads(d.get("resultJson") or "{}").get("resultUrls") or []
             if urls:
                 path = os.path.join(a.out, lab + os.path.splitext(urls[0].split("?")[0])[1])
-                subprocess.run(["curl", "-sf", "-o", path, urls[0]], check=True)
-                e.update(url=urls[0], file=path)
+                ok = subprocess.run(["curl", "-sf", "--retry", "5", "--retry-all-errors", "--retry-delay", "3",
+                                     "-o", path, urls[0]]).returncode == 0
+                e.update(url=urls[0], file=path if ok else None)
+                if not ok:
+                    print("DOWNLOAD FAILED (url kept in results.json)", lab, flush=True)
             else:
                 e["error"] = d.get("failMsg") or d
             results[lab] = e

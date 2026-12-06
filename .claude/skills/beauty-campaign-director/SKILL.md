@@ -155,6 +155,16 @@ Campaigns run as `beauty-editorial` (`node studio/studio.js new <slug> beauty`).
 
 **Product references** are packshots on white, with ratios between 0.4 and 2.5. For each product, also assemble a **3-panel reference sheet** from the real photos, never generated: front square to camera, side, and a sharp crop of the label. A generated sheet would invent the label. Multi-product boards stay inside the same ratio range.
 
+**Full service package (after the campaign is approved).** Tested on Gold, Suspended, Dec 2026: about 227 Kie credits for 84 images and a loop.
+- **Marketplace main images.** Use the brand's real photo when one exists, cut out and placed with `python3 studio/tools/white_main.py`. It mattes plain-background photos for free; add `--hull` for clear gel windows and white boxes.
+- **Background removal.** Kie's `recraft/remove-background` costs 1 credit, but it drops clear windows and white box faces, so always pass its output through `--hull`.
+- **Check the reference photo first.** Confirm a "front" reference really shows the front before attaching it: one brand's `72.png` was the back of the serum.
+- **Generated packshots.** Render a single pack on white with Seedream at 1:1, using the high-res real packshot plus a range photo, and type the large label lines. Fine print still garbles. Erase it and retype the brand's own copy in a matching sans (free), rather than running a lock.
+- **Wrong logo on a smaller pack in a lifestyle render.** One Seedream re-letter per render (about 9 credits) fixes names and volumes. The logo mark comes back close, not exact.
+- **Layouts.** Statics, infographics, ads, carousels, A+ modules, web, email and retail are HTML pages rendered with Playwright (`layouts/build.py` and `layouts/render.js` in the project). They're free, and every word is typed from brand copy. Marketplace images carry no prices.
+- **Aspect ratios.** Seedream has no 4:5. Render 3:4 and crop.
+- **Hero loop on Kie.** Seedance 2 Fast image-to-video costs 24.8 credits/s at 720p. Wan 3.0 at 720P is 16/s; with `first_frame_url` and `last_frame_url` both set to the label-locked still and a locked-off camera, it gave a seamless 5 s loop with labels held. Cut the GIF and crops with ffmpeg.
+
 **Edits:**
 - **At most one clean-up edit before the lock**, then the lock.
 - **If a render needs more fixing,** fold the fix into the prompt and re-roll from the original references. Chained edits degrade faces and labels.

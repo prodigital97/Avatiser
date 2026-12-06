@@ -1,0 +1,70 @@
+[
+ {
+  "label": "fix-mac-serum",
+  "credits": 9.18,
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "Edit image 1. Keep the whole photograph exactly as it is: the serum bead on the glass slab, the travertine, the sunlight and shadows, the colour grade, and the bottle's shape, size, angle, cap, collar, gold leaf and base. Change only the printing on the clear part of the serum bottle so it matches the real serum in image 2 exactly: at the top, the black lightning-bolt S mark made of short horizontal lines inside a bracket, beside it the handwritten-style script wordmark SkinMiracle with three small stars above and a swoosh underline, and FRANCE in small spaced capitals underneath; lower down, PURE GOLD over SERUM in bold geometric sans-serif capitals; near the bottom, 30ml. Dark ink, printed straight on the clear gel, the gold leaf glowing behind it. No serif lettering, no round S monogram, no lotus or leaf emblem, no other text.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796557579132-3ak10npo8m6.png",
+     "https://cdn.shopify.com/s/files/1/0670/7619/4585/files/72.png?v=1753179799"
+    ],
+    "aspect_ratio": "1:1",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "fix-scale-hand",
+  "credits": 9.18,
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "Edit image 1. Keep the whole photograph exactly as it is: the hand, fingers, nails and grip, the robe cuff, the wall and its shadow, the light and colour grade, and the bottle's shape, size, angle, cap, collar, gold leaf and base. Change only the printing on the clear part of the serum bottle so it matches the real serum in image 2 exactly: at the top, the black lightning-bolt S mark made of short horizontal lines inside a bracket, beside it the handwritten-style script wordmark SkinMiracle with three small stars above and a swoosh underline, and FRANCE in small spaced capitals underneath; lower down, PURE GOLD over SERUM in bold geometric sans-serif capitals; near the bottom, 30ml. Dark ink, printed straight on the clear gel, the gold leaf glowing behind it. No serif lettering, no round S monogram, no lotus or leaf emblem, no other text.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796557574740-48s12r8cf5d.png",
+     "https://cdn.shopify.com/s/files/1/0670/7619/4585/files/72.png?v=1753179799"
+    ],
+    "aspect_ratio": "1:1",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "fix-ugc-selfie",
+  "credits": 9.18,
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "Edit image 1. Keep the whole photograph exactly as it is: the woman, her face, eyes, smile, skin texture, hair, t-shirt, hand and grip, the bed and wall, the phone-camera look, and the bottle's shape, size, angle, cap, collar, gold leaf and base. Change only the printing on the clear part of the serum bottle so it matches the real serum in image 2 exactly: at the top, the black lightning-bolt S mark made of short horizontal lines inside a bracket, beside it the handwritten-style script wordmark SkinMiracle with three small stars above and a swoosh underline, and FRANCE in small spaced capitals underneath; lower down, PURE GOLD over SERUM in bold geometric sans-serif capitals; near the bottom, 30ml. Dark ink, printed straight on the clear gel, the gold leaf glowing behind it. No serif lettering, no round S monogram, no lotus or leaf emblem, no other text.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796557575016-73zx44asjnm.png",
+     "https://cdn.shopify.com/s/files/1/0670/7619/4585/files/72.png?v=1753179799"
+    ],
+    "aspect_ratio": "9:16",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "fix-web-banner",
+  "credits": 9.18,
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "Edit image 1. Keep the whole photograph exactly as it is: the woman, her face, closed eyes, skin texture, robe, hand and grip, the wall, steam, sunlight and colour grade, and the bottle's shape, size, angle, cap, collar, gold leaf and base. Change only the printing on the clear part of the serum bottle so it matches the real serum in image 2 exactly: at the top, the black lightning-bolt S mark made of short horizontal lines inside a bracket, beside it the handwritten-style script wordmark SkinMiracle with three small stars above and a swoosh underline, and FRANCE in small spaced capitals underneath; lower down, PURE GOLD over SERUM in bold geometric sans-serif capitals; near the bottom, 30ml. Dark ink, printed straight on the clear gel, the gold leaf glowing behind it. No serif lettering, no round S monogram, no lotus or leaf emblem, no other text.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796557582758-3l2ugye68po.png",
+     "https://cdn.shopify.com/s/files/1/0670/7619/4585/files/72.png?v=1753179799"
+    ],
+    "aspect_ratio": "16:9",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ }
+]
