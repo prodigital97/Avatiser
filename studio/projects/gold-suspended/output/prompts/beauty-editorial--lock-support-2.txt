@@ -1,0 +1,14 @@
+# PRODUCT LOCK (Nano Banana edit) — Gold, Suspended / Four Steps (4:5)
+
+PURPOSE: replace the generated product(s) in the approved final render with the
+exact product photos, so label, logo and packaging text are copied pixel-true
+from the reference and never generated. Realism core §4.
+
+REFERENCES: @image_1 the approved final render, then the real product photo or reference sheet for each product in frame (refs/product/), in the order the shot's Product lock prompt names them.
+
+PROMPT (send verbatim):
+
+Edit @image_1: make the product in this crop exactly the product in @image_2, at the same size, position and angle. Copy its front label exactly, line by line, as photographed. The bottles carry the black lightning-bolt S mark built from short horizontal lines inside a bracket; the script wordmark "SkinMiracle" (S-k-i-n-M-i-r-a-c-l-e, one word, capital S and M) with three small stars above and a swoosh underline; and "FRANCE" in small spaced capitals. Below that: "PURE GOLD" over "CLEANSING" over "GEL" with "50ml"; or "PURE GOLD" over "TONER" with "50ml"; or "PURE GOLD" over "SERUM" with "30ml". The day-cream jar's satin label band carries the same S mark, wordmark and "FRANCE", then "PURE GOLD" over "DAY CREAM" and a small two-line descriptor exactly as in @image_2. Keep caps, collars, bases and the smooth gold lid exactly as photographed: plain metal, no embossing. Keep back-label fine print soft and as photographed through the clear contents. Relight to match: low sun from behind, warm glow through the gold leaf, soft contact shadow on the travertine. Keep everything else in @image_1 exactly as it is. No other text.
+
+QC: zoom to 100% on every label. Any letter that differs from the product photo
+is a hard fail; re-run the lock, never ship it.

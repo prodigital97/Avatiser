@@ -1,0 +1,30 @@
+{
+  "_howto": "Skin Miracle Pure Gold line (Golden Glow Ritual). Anchor-first flow: casting headshot -> Soul 2.0 anchor with a stand-in bottle -> Seedream swap -> Nano Banana label lock (composite back with studio/tools/pack_composite.py) -> optional Seedance motion. Product photos are not committed: see refs/product/SKUS.md. Then: node studio/studio.js compile gold-suspended",
+  "client": "Skin Miracle (skin-miracle.com) for Fourthwave Studio",
+  "brief": "Brand: Skin Miracle (https://www.skin-miracle.com/). Analyse the brand and its real products from the site, then build a multi-product image campaign. Studio: Fourthwave Studio.",
+  "location": "a sunlit home vanity at early morning: honed ivory travertine ledge, warm ivory limewash wall, folded linen towel, faint warm steam; low sun from behind camera right through the bottles",
+  "models": [
+    "Indian woman, late thirties, medium-deep brown skin with a warm golden undertone, oval face, high cheekbones, small mole above the right corner of her lip, low loose bun, gold studs, ivory cotton-satin robe — the campaign's one face (casting option A pending client pick)"
+  ],
+  "vibe": "global luxury prestige, a quiet morning ritual; sun through suspended gold leaf; skin unretouched and dewy; product-led, close crops",
+  "campaigns": [
+    "beauty-editorial"
+  ],
+  "target_tool": "Higgsfield: Soul 2.0, Seedream, Nano Banana, Seedance",
+  "deadline": "",
+  "products": [
+    "Pure Gold Cleansing Gel 50ml (₹896)",
+    "Pure Gold Toner 50ml (₹920)",
+    "Pure Gold Serum 30ml (₹1,840)",
+    "Pure Gold Day Cream 20g (₹899)",
+    "Golden Glow Ritual 4-step kit (₹3,445)"
+  ],
+  "banned": [
+    "fairness, whitening, lightening, brightening-of-tone, pigmentation or before/after framing (ASCI)",
+    "the brand's Bio Whitening, Fairogenics and Skin Brightening lines",
+    "collagen, DNA or molecule visuals and any anti-ageing result claims beyond the brand's own copy",
+    "typed label text outside the product-lock pass",
+    "glitter dust, gold body paint or invented gold particles beyond the real suspended flakes",
+    "application near the eye; product on wet skin"
+  ]
+}
