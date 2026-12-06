@@ -54,12 +54,14 @@ Pack notes, taken from the real photos:
 
 **Left out under the claims guardrail (ASCI):** the Bio Whitening, Fairogenics and Skin Brightening Ampoules lines.
 
-## What to attach per shot
+## What was attached per shot (as rendered, 2026-12-06)
 
-| Shot | Soul style frame | Final (Seedream) | Product lock (Nano Banana) | Motion (Seedance) |
+The renders couldn't upload local files to Kie: its upload host is blocked here. Every reference therefore went in as a public URL. The real kit photo (Golden Glow Ritual photo 2) stood in for the gel, toner and jar.
+
+| Shot | Soul 2.0 anchor | Final (Seedream 5.5, Kie) | Label fix | Result |
 |---|---|---|---|---|
-| Hero: Morning Gold | text only (a headshot made Soul copy the headshot framing) | approved anchor, Serum photo 2, casting headshot (face) | approved final, Serum photo 2 | locked hero still |
-| Supporting 1: Suspended | — | approved anchor, Gel, Toner | approved final, Gel, Toner | — |
-| Supporting 2: Four Steps | — | approved anchor, Gel, Toner, Serum, Day Cream | 4 crops (one per pack): crop + that pack's photo; composite back | — |
-| Supporting 3: Upward | — | approved anchor, Day Cream, casting headshot | approved final, Day Cream | — |
-| Supporting 4: Glow | shot prompt + casting headshot | style frame, casting headshot | — (no packaging) | — |
+| Hero: Morning Gold | text only → H2 | H2, Serum photo 2, character sheet → hero-v2; then a Seedream re-letter with Serum photo 2 → hero-v3 | Nano Banana tried and rejected (invented logo) | `delivery/01-hero-morning-gold.jpg` |
+| Supporting 1: Suspended | — | H2, kit photo | Nano Banana for "50ml" only, pasted back | `delivery/02-suspended.jpg` |
+| Supporting 2: Four Steps | — | H2, kit photo | jar small print erased (inpaint) | `delivery/03-four-steps.jpg` |
+| Supporting 3: Upward | — | H2, kit photo, character sheet (re-roll: v1 had three hands) | Nano Banana tried and rejected; jar small print erased | `delivery/04-upward.jpg` |
+| Supporting 4: Glow | — | character sheet, H2 (re-roll: v1 kept the H2 face) | none needed | `delivery/05-glow.jpg` |

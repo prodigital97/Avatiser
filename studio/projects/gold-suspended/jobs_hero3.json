@@ -1,0 +1,19 @@
+[
+ {
+  "label": "hero-v3",
+  "credits": 9.18,
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "Edit image 1. Keep the whole photograph exactly as it is: the woman, her face, eyes, skin texture, hands and grip, robe, set, sunlight and colour grade, and the bottle's shape, size, tilt, cap, collar, gold leaf and base. Change only the printing on the clear part of the bottle so it matches the real serum in image 2 exactly: at the top, the black lightning-bolt S mark made of short horizontal lines inside a bracket, beside it the handwritten-style script wordmark SkinMiracle with three small stars above and a swoosh underline, and FRANCE in small spaced capitals underneath; lower down, PURE GOLD over SERUM in bold geometric sans-serif capitals; near the bottom, 30ml. Dark ink, printed straight on the clear gel, the gold leaf glowing behind it. No serif lettering, no round S monogram, no other text.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796553100488-mr9hqkirm3.png",
+     "https://cdn.shopify.com/s/files/1/0670/7619/4585/files/72.png?v=1753179799"
+    ],
+    "aspect_ratio": "3:4",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ }
+]

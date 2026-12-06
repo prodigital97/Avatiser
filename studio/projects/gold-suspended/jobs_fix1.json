@@ -1,0 +1,72 @@
+[
+ {
+  "label": "hero-v2",
+  "credits": 10.62,
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "Edit image 1. Replace the bottle in her hand with the exact product in image 2, the Pure Gold Serum 30ml, turned so its FRONT label faces the camera squarely: the lightning-bolt S logo, the SkinMiracle script wordmark, PURE GOLD, SERUM and 30ml readable, exactly as in image 2. The back label, fine print and barcode are not visible. Same size, height and grip as the bottle in image 1, the satin yellow-gold cap with polished gold collar and the gold base with thin white rings exactly as photographed. STRICT PRODUCT SCALE LOCK: the serum bottle is about 11 cm tall and 3.5 cm across, held upright beside her chin with her fingers around its gold base and the label uncovered, about half her face height; it never grows or shrinks. Her face must be exactly the woman in image 3: thick, fairly straight heavy black brows, almond-shaped dark-brown eyes, a soft oval face with a gently rounded jaw, a straight nose, full lips, light wheatish skin with a warm golden undertone, black hair in a low loose bun with a few loose strands. Do not keep the face of the woman in image 1. Eyes softly closed, chin lifted to the sun. Only one small clear bead of serum on her cheekbone well below the eye; no other drops, lips clean. Keep everything else in image 1: pose, hand, ivory robe, set, steam, the low sun from behind rimming her jaw and shoulder, the colour grade, unretouched skin with visible pores. Sun from behind makes the gold leaf glow. No text, logos or watermarks other than the product's own label.",
+    "image_urls": [
+     "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261206_102241_75080e21-9db3-4e1b-9ee1-4dcd710f0bd6.png",
+     "https://cdn.shopify.com/s/files/1/0670/7619/4585/files/72.png?v=1753179799",
+     "https://tempfile.aiquickdraw.com/seedream55/1796552766509-4cfixq4nq1l.png"
+    ],
+    "aspect_ratio": "3:4",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "support-3-v2",
+  "credits": 10.62,
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "Editorial beauty photograph, chin-to-collarbone crop, her face cut at the lips, camera slightly below her jaw, 120mm macro lens. Same set as image 1: the pale stone ledge and wall, the folded towel, the faint warm steam; same light: low sun from behind camera right with a soft white bounce from front-left. No new locations, windows, views or water. The same woman as image 3: light wheatish skin with a warm golden undertone, a softly tapered jaw, ivory cotton-satin robe open at the collarbones, chin tilted up and slightly to camera left. She has exactly two hands in frame. Her left hand, at collarbone height, cups the open Pure Gold Day Cream jar in its palm, exactly the jar in image 2 (the small frosted-glass jar with the taupe label band), its label to camera, a soft ivory cream inside; the lid is not in frame. Her right hand is the only other hand: with the flat pads of two fingertips she sweeps a thin veil of cream upward along the side of her neck toward her jaw, a faint satin trace on the skin. STRICT PRODUCT SCALE LOCK: the jar is about 5.5 cm across and 3.5 cm tall, sitting in the centre of her palm with her fingertips curled around its side, smaller than her palm; it never grows or shrinks. This one jar and its lid are the only products in frame. No signs or lettering anywhere. The sun from behind rims her jaw, neck and the edge of the jar with warm light. Low early-morning sun from behind camera right shines through the clear gel so the gold leaf glows; a soft white bounce from front-left. Palette: satin yellow gold, suspended gold leaf, clear gel, warm ivory stone and limewash, warm light skin; nothing else saturated. Crisp medium-format digital, clean neutral grade. Keep the unretouched skin texture of image 1: visible pores, fine vellus hair, dewy, never oily, plastic or airbrushed. Natural short unpainted nails, knuckle creases, a tiny smudge of cream on the jar rim. No text, logos or watermarks other than the products' own labels.",
+    "image_urls": [
+     "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261206_102241_75080e21-9db3-4e1b-9ee1-4dcd710f0bd6.png",
+     "https://cdn.shopify.com/s/files/1/0670/7619/4585/files/6.png?v=1753789352",
+     "https://tempfile.aiquickdraw.com/seedream55/1796552766509-4cfixq4nq1l.png"
+    ],
+    "aspect_ratio": "3:4",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "support-4-v2",
+  "credits": 9.18,
+  "body": {
+   "model": "seedream/5-5-image-to-image",
+   "input": {
+    "prompt": "Editorial beauty portrait, strict profile close-up from collarbone to crown, camera at cheek height, 120mm lens. The woman is exactly the woman in image 1: her face, thick fairly straight black brows, eyes, nose, full lips, soft jaw, light wheatish skin with a warm golden undertone and black hair in a low loose bun. Set and light exactly as image 2: the pale stone ledge and wall, the folded towel, the faint warm steam, low early-morning sun from behind camera right, a soft white bounce from front-left, the same colour grade. No new locations, windows or views. Ivory cotton-satin robe open at the collarbones, small gold stud earrings. She turns in strict profile to camera right, into the sun, eyes closed, chin raised a few degrees, lips softly sealed. The sun rims her brow, nose, lips and jaw in a thin warm line; her cheekbone carries a soft dewy sheen. No products in frame. Skin unretouched and dewy with visible pores and fine vellus hair glowing along the jaw, never oily or airbrushed; a single loose strand across the temple. Crisp medium-format digital, neutral grade. No text, logos or watermarks.",
+    "image_urls": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796552766509-4cfixq4nq1l.png",
+     "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261206_102241_75080e21-9db3-4e1b-9ee1-4dcd710f0bd6.png"
+    ],
+    "aspect_ratio": "3:4",
+    "size": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "lock-support-1",
+  "credits": 18,
+  "body": {
+   "model": "nano-banana-pro",
+   "input": {
+    "prompt": "Edit image 1. Change only the small volume line near the bottom of each of the two bottles' labels so that each reads exactly \"50ml\" (five, zero, m, l), in the same small dark sans-serif type, size and position as the existing volume line, matching the real packs in image 2. Keep everything else in image 1 exactly as it is: the SkinMiracle logo and wordmark, PURE GOLD CLEANSING GEL and PURE GOLD TONER, the gold leaf, caps, bases, glass slab, light, colours and texture. No other changes and no other text.",
+    "image_input": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796552980178-ttb1pmvqm1a.png",
+     "https://cdn.shopify.com/s/files/1/0670/7619/4585/files/6.png?v=1753789352"
+    ],
+    "aspect_ratio": "3:4",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ }
+]

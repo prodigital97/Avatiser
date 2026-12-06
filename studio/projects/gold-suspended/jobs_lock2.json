@@ -1,0 +1,36 @@
+[
+ {
+  "label": "lock-hero",
+  "credits": 18,
+  "body": {
+   "model": "nano-banana-pro",
+   "input": {
+    "prompt": "Edit image 1: make the bottle in the woman's hand exactly the product in image 2, at the same size, tilt, position and grip. Copy its front label exactly, in this order: the black lightning-bolt S mark built from short horizontal lines inside a bracket; the script wordmark \"SkinMiracle\" (S-k-i-n-M-i-r-a-c-l-e, one word, capital S and M) with three small stars above it and a swoosh underline; \"FRANCE\" in small spaced capitals beneath; then \"PURE GOLD\" over \"SERUM\" in bold sans-serif capitals; then \"30ml\". Keep the gold leaf flakes, the satin yellow-gold cap with its polished gold collar and the satin gold base with thin white rings exactly as photographed: plain metal, no embossing. Relight it to match the scene: low sun from behind making the gold leaf glow. Keep everything else in image 1 exactly as it is: her face, skin texture, hands, robe, the serum bead on her cheek, light and colour grade. No other text.",
+    "image_input": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796553100488-mr9hqkirm3.png",
+     "https://cdn.shopify.com/s/files/1/0670/7619/4585/files/72.png?v=1753179799"
+    ],
+    "aspect_ratio": "3:4",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ },
+ {
+  "label": "lock-support-3",
+  "credits": 18,
+  "body": {
+   "model": "nano-banana-pro",
+   "input": {
+    "prompt": "Edit image 1: make the small jar in her left hand exactly the Pure Gold Day Cream jar in image 2 (the small frosted-glass jar with the taupe label band, second from left at the bottom), at the same size, angle and position. Copy its label band exactly, in this order: the black lightning-bolt S mark built from short horizontal lines inside a bracket; the script wordmark \"SkinMiracle\" (S-k-i-n-M-i-r-a-c-l-e, one word, capital S and M) with three small stars above it and a swoosh underline; \"FRANCE\" in small spaced capitals beneath; then \"PURE GOLD\" over \"DAY CREAM\"; then the small two-line descriptor \"Nourishes and\" over \"moisturises skin\". Keep the frosted glass and the cream inside. Keep everything else in image 1 exactly as it is: skin, fingers, the cream on her neck, robe, light and colour grade. No other text.",
+    "image_input": [
+     "https://tempfile.aiquickdraw.com/seedream55/1796553098530-6ovzi2aax4w.png",
+     "https://cdn.shopify.com/s/files/1/0670/7619/4585/files/6.png?v=1753789352"
+    ],
+    "aspect_ratio": "3:4",
+    "resolution": "2K",
+    "output_format": "png"
+   }
+  }
+ }
+]
