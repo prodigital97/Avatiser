@@ -124,7 +124,7 @@ Rules:
 - **Aspect ratio:** on its own line after the prompt (`Aspect ratio: 4:5`). Use 4:5 and 9:16 for social, 1:1 for e-commerce, 3:2 or 16:9 for web banners.
 
 ### 7. Passes and references (Avatiser studio): anchor first
-Campaigns run as `beauty-editorial` (`node studio/studio.js new <slug> beauty`). The flow, proven on the Sea Miracle Seaweed Gel test (Nov 2026):
+Campaigns run as `beauty-editorial` (`node studio/studio.js new <slug> beauty`). **Provider rule (strict):** Soul 2.0 renders on Higgsfield and nothing else does; Seedream, Nano Banana and Seedance all run on Kie (`studio/tools/kie_run.py`). The flow, proven on the Sea Miracle Seaweed Gel test (Nov 2026):
 
 1. **Soul 2.0 anchor (the hero's `*Style frame:*` block).** One photograph that locks the model, the set, the light, the grade and the hand pose. Attach only the approved casting headshot (Soul takes one image); never a product photo, which flattens the light.
    - **Stand-in pack:** the model holds a stand-in described physically, with the real pack's silhouette, size, colours, material and lid, and no label or text. The hand, scale and light then fit the real product before it exists in the frame.

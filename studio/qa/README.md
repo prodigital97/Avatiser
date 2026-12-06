@@ -69,6 +69,8 @@ Check each item against the review sheet:
 
 ## Model routing and price (Kie, Nov 2026; `pricing.json`)
 
+**Strict provider rule (see the root `CLAUDE.md`):** Higgsfield is used only for Soul 2.0 stills. Every other model in this table, and Seedance, runs on Kie.
+
 | Shot type | Model | Cost |
 |---|---|---|
 | Lifestyle / story stills, identity matters most | Seedream 5.5 (2K) | 6.3 + 1.44 per reference ≈ 9.2 credits |

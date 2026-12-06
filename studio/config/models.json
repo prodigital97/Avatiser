@@ -9,7 +9,7 @@
       "type": "image",
       "strengths": ["character identity", "photoreal faces", "fashion/beauty portraits"],
       "supports_reference": true,
-      "notes": "Create identity once per character, store identity id in character-sheet.json, reference it everywhere after."
+      "notes": "STRICT: the only model that runs on Higgsfield; every other model runs on Kie (see root CLAUDE.md). Create identity once per character, store identity id in character-sheet.json, reference it everywhere after."
     },
     "nano-banana-pro": {
       "provider": "google",
