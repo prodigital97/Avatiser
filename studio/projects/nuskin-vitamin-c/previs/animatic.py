@@ -7,7 +7,7 @@ rosette, serum pearls, water), sets the camera move for every frame and renders 
 `build_animatic.py` cuts to picture with SFX.
 
   VK_ICD_FILENAMES=/opt/lavapipe/lvp_icd.json python3 animatic.py LABEL.png OUT_DIR [--shots 1,2] [--res 720x1280]
-      [--engine eevee|cycles] [--samples 16] [--step 1]
+      [--engine eevee|cycles] [--samples 16] [--step 1] [--skip-existing]
 """
 import argparse, math, os, random, sys
 
@@ -570,6 +570,8 @@ def main():
     ap.add_argument("--engine", default="eevee")
     ap.add_argument("--samples", type=int, default=16)
     ap.add_argument("--step", type=int, default=1, help="render every Nth frame (drafts)")
+    ap.add_argument("--skip-existing", action="store_true",
+                    help="skip frames already rendered (bpy can segfault after ~30 renders in one process; rerun to resume)")
     a = ap.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:])
     w, h = map(int, a.res.split("x"))
     want = {int(x) for x in a.shots.split(",") if x} or set(BUILDERS)
@@ -583,7 +585,10 @@ def main():
         for i in range(0, n, a.step):
             u = i / max(n - 1, 1)
             frame(u, i)
-            s.render.filepath = os.path.join(os.path.abspath(a.out), f"f{f0 + i:04d}.png")
+            fp = os.path.join(os.path.abspath(a.out), f"f{f0 + i:04d}.png")
+            if a.skip_existing and os.path.exists(fp) and os.path.getsize(fp) > 0:
+                continue
+            s.render.filepath = fp
             bpy.ops.render.render(write_still=True)
         print(f"S{sid} {name}: {n} frames", flush=True)
 
