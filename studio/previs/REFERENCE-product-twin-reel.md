@@ -2,7 +2,7 @@
 
 Source: https://www.instagram.com/reel/DgpLQv2h9Nu/ (55 s, 1080×1920). A creative director's own test on a skincare tube; the caption says it isn't affiliated with the brand. The video isn't committed.
 
-## What he says (burned-in captions, verbatim)
+## What Marco says (burned-in captions, verbatim)
 
 > I just figured out a way to keep product proportions and sizes consistent by connecting Claude to Blender. Here's how I did it. Hi, I'm Marco. I'm a creative director with over 12 years of experience. And in my early days with AI, I kept running into the same problem with proportions and sizes. But today, I figured out a way to keep everything consistent while saving time and tokens. Connect Claude to Blender. Don't worry, you don't need to know any 3D modeling for this. Send it your product photos, references, and measurements, and ask it to create a 3D version of them with props in the exact scene you want. Once you get the rough render, send it to Nano Banana along with the prompt to get the final look. I went a step further and connected it to my Brand OS with 12 predefined campaign concepts so you don't have to worry about the light, the props, the scenes, and all the boring details.
 
