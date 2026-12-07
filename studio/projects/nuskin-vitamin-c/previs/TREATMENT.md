@@ -76,6 +76,21 @@ What stays: the cut rhythm, the move vocabulary, and the SFX-only score with J-c
 - **Audio:** `generate_audio` off. We lay our own SFX track, which is already cut to the frame.
 - **End card:** composited in post with the official logo file. Never generated, so the logo stays exact.
 
+**Key stills (Seedream 5.5 on Argo, made with the previs frames as composition guides; in `refs/keys/` locally, not in git):**
+
+| Still | Shot | Notes |
+|---|---|---|
+| K1b-pack-cube-sun | S1, S9 | Pack on the teal acrylic cube in the sun slit |
+| K2-pump-pearl | S3 | A milky pearl at the nozzle, finger on the pump |
+| K3-dry-rosette | S4 | Curled resurrection plant, the pearl about to land |
+| K4-unfurled-rosette | S5 | Open green rosette, a serum pool at its centre |
+| K5-emulsion-macro | S6 | Gold beads rising diagonally |
+| K6-hand-swipe | S7 | Milky stroke across the back of the hand |
+| K7-cheek-press | S8 | Face-locked, eyes closed, below the eye |
+| K8b-hero-low-v2 | S11 | Face-locked hero, sun through the cap |
+
+MAGI-2 takes up to 10 reference images. Plan A sends the clean animatic plus 8 images: the packshot, the A1 face, and K1b, K2, K3, K4, K7 and K8b. If MAGI drifts, Plan B slices them per pass.
+
 **Plan B, if one pass smears the fast cuts (about $0.82):** three passes of 4 s each, cut together locally.
 - **Pass 1:** S1–S5.
 - **Pass 2:** S6–S9.
