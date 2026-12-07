@@ -1,0 +1,156 @@
+#!/usr/bin/env python3
+"""Run image and video jobs on ArgoLink (argolink.io). The session proxy injects the key.
+
+  python3 studio/tools/argo_run.py JOBS.json OUT_DIR [--ledger studio/projects/<slug>/ledger.csv]
+  python3 studio/tools/argo_run.py --balance
+  python3 studio/tools/argo_run.py --upload FILE [--model magi-2]   # prints a media_url (free, 7 days)
+
+JOBS.json is a list of {"label": ..., "kind": "image"|"video", "body": {...}}.
+- image: POST /v1/images/edits. body has model, prompt, aspect_ratio, resolution and
+  "files": [local paths] (sent as multipart image[]) or "images": [{"image_url": ...}].
+  Without files/images it goes to /v1/images/generations. Saves OUT_DIR/<label>.png.
+- video: POST /v1/videos/generations with body as JSON. Any reference_images entry given as
+  {"file": path} is uploaded first. Polls until done, saves OUT_DIR/<label>.mp4.
+Pricing (Dec 2026): seedream-5.5 2K $0.0175 + $0.004 per reference; magi-2 $0.068 per second.
+"""
+import base64, csv, json, mimetypes, os, sys, time, urllib.request, urllib.error, uuid
+from concurrent.futures import ThreadPoolExecutor
+
+BASE = "https://argolink.io/v1"
+HDR = {"Authorization": "Bearer proxy-injected"}
+PRICE = {"seedream-5.5": {"1k": 0.01, "2k": 0.0175, "ref": 0.004}, "magi-2": {"sec": 0.068}}
+
+
+def req(method, url, data=None, headers=None, timeout=600):
+    h = dict(HDR, **(headers or {}))
+    r = urllib.request.Request(url, data=data, headers=h, method=method)
+    try:
+        with urllib.request.urlopen(r, timeout=timeout) as resp:
+            return resp.status, resp.read()
+    except urllib.error.HTTPError as e:
+        return e.code, e.read()
+
+
+def jreq(method, path, body=None, timeout=600):
+    data = json.dumps(body).encode() if body is not None else None
+    s, b = req(method, BASE + path, data, {"Content-Type": "application/json"} if data else None, timeout)
+    try:
+        return s, json.loads(b)
+    except Exception:
+        return s, {"raw": b[:500].decode(errors="replace")}
+
+
+def balance():
+    return jreq("GET", "/account/balance")[1]
+
+
+def upload(path, model="magi-2"):
+    ct = mimetypes.guess_type(path)[0] or "image/png"
+    kind = ct.split("/")[0]
+    s, t = jreq("POST", "/media/uploads", {"model": model, "type": kind, "content_type": ct,
+                                            "size_bytes": os.path.getsize(path)})
+    if s >= 300 or "upload_url" not in t:
+        raise RuntimeError(f"upload ticket failed {s}: {t}")
+    r = urllib.request.Request(t["upload_url"], data=open(path, "rb").read(), method="PUT",
+                               headers={"Content-Type": ct})
+    with urllib.request.urlopen(r, timeout=300) as resp:
+        if resp.status >= 300:
+            raise RuntimeError(f"PUT failed {resp.status}")
+    return t["media_url"]
+
+
+def multipart(fields, files):
+    bnd = uuid.uuid4().hex
+    out = []
+    for k, v in fields.items():
+        out += [f"--{bnd}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode()]
+    for p in files:
+        ct = mimetypes.guess_type(p)[0] or "application/octet-stream"
+        out += [f"--{bnd}\r\nContent-Disposition: form-data; name=\"image[]\"; filename=\"{os.path.basename(p)}\"\r\n"
+                f"Content-Type: {ct}\r\n\r\n".encode(), open(p, "rb").read(), b"\r\n"]
+    out.append(f"--{bnd}--\r\n".encode())
+    return b"".join(out), f"multipart/form-data; boundary={bnd}"
+
+
+def run_image(job, out):
+    b = dict(job["body"]); files = b.pop("files", None)
+    t0 = time.time()
+    if files:
+        fields = {k: (json.dumps(v) if isinstance(v, (dict, list)) else v) for k, v in b.items()}
+        fields.setdefault("response_format", "b64_json")
+        data, ct = multipart(fields, files)
+        s, raw = req("POST", BASE + "/images/edits", data, {"Content-Type": ct}, 900)
+        try: r = json.loads(raw)
+        except Exception: r = {"raw": raw[:300].decode(errors="replace")}
+        nref = len(files)
+    else:
+        b.setdefault("response_format", "b64_json")
+        s, r = jreq("POST", "/images/edits" if b.get("images") else "/images/generations", b, 900)
+        nref = len(b.get("images") or [])
+    if s >= 300 or not r.get("data"):
+        return job["label"], "failed", 0, f"{s} {str(r)[:300]}", time.time() - t0
+    d = r["data"][0]
+    path = os.path.join(out, job["label"] + ".png")
+    if d.get("b64_json"):
+        open(path, "wb").write(base64.b64decode(d["b64_json"]))
+    else:
+        urllib.request.urlretrieve(d["url"], path)
+    p = PRICE.get(b.get("model"), {})
+    usd = p.get(b.get("resolution", "2k"), 0) + nref * p.get("ref", 0)
+    return job["label"], "done", usd, path, time.time() - t0
+
+
+def run_video(job, out):
+    b = json.loads(json.dumps(job["body"]))
+    for key in ("reference_images", "reference_videos", "reference_audios"):
+        for e in b.get(key, []):
+            if "file" in e:
+                e["url"] = upload(e.pop("file"), b["model"])
+    t0 = time.time()
+    s, r = jreq("POST", "/videos/generations", b)
+    rid = r.get("request_id")
+    if not rid:
+        return job["label"], "failed", 0, f"{s} {str(r)[:300]}", 0
+    print(f"  {job['label']}: submitted {rid}", flush=True)
+    while True:
+        time.sleep(10)
+        s, st = jreq("GET", f"/videos/{rid}", timeout=60)
+        if st.get("status") in ("done", "failed", "expired"):
+            break
+    if st["status"] != "done":
+        return job["label"], st["status"], 0, f"{rid} {str(st)[:300]}", time.time() - t0
+    path = os.path.join(out, job["label"] + ".mp4")
+    s, raw = req("GET", f"{BASE}/videos/{rid}/content", timeout=600)
+    open(path, "wb").write(raw)
+    secs = (st.get("usage") or {}).get("billed_seconds") or b.get("duration", 5)
+    return job["label"], "done", secs * PRICE["magi-2"]["sec"], path + f" ({rid})", time.time() - t0
+
+
+def main():
+    a = sys.argv[1:]
+    if "--balance" in a:
+        print(json.dumps(balance())); return
+    if "--upload" in a:
+        f = a[a.index("--upload") + 1]; m = a[a.index("--model") + 1] if "--model" in a else "magi-2"
+        print(upload(f, m)); return
+    jobs = json.load(open(a[0])); out = a[1]; os.makedirs(out, exist_ok=True)
+    led = a[a.index("--ledger") + 1] if "--ledger" in a else None
+    only = a[a.index("--only") + 1].split(",") if "--only" in a else None
+    if only: jobs = [j for j in jobs if j["label"] in only]
+    print("balance before:", balance().get("available"))
+    with ThreadPoolExecutor(6) as ex:
+        res = list(ex.map(lambda j: (run_video if j["kind"] == "video" else run_image)(j, out), jobs))
+    for lab, st, usd, info, dt in res:
+        print(f"{lab}: {st} ${usd:.4f} {int(dt)}s {info}")
+        if led:
+            new = not os.path.exists(led)
+            with open(led, "a", newline="") as f:
+                w = csv.writer(f)
+                if new: w.writerow(["label", "provider", "model", "status", "usd", "seconds", "info"])
+                m = next(j["body"]["model"] for j in jobs if j["label"] == lab)
+                w.writerow([lab, "argo", m, st, round(usd, 4), int(dt), info])
+    print("balance after:", balance().get("available"))
+
+
+if __name__ == "__main__":
+    main()
