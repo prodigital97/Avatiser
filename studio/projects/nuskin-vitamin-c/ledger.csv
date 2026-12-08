@@ -26,3 +26,12 @@ V04-awakening,argo,magi-2,done,0.272,133,/tmp/claude-0/-home-user-Avatiser/0142f
 V05-gold-inside,argo,magi-2,done,0.272,174,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/nu/v2/clips/V05-gold-inside.mp4 (e603801f-644d-4287-847b-d2afc043944e)
 V06-ritual,argo,magi-2,done,0.272,174,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/nu/v2/clips/V06-ritual.mp4 (2c92740d-0d33-4e70-b2a0-a98493dd5406)
 V07-awake,argo,magi-2,done,0.272,227,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/nu/v2/clips/V07-awake.mp4 (50088bdf-034a-402f-bac1-5cfcb636a363)
+C1-ingredient-hero,argo,seedream-5.5,failed,0,2,"403 {'error': {'message': 'insufficient balance', 'type': 'billing_error'}}"
+C2-model-kv,argo,seedream-5.5,failed,0,1,"400 {'error': {'code': 'request_unsupported', 'message': 'seedream-5.5 accepts aspect ratio 16:9, 1:1, 1:2, 21:9, 2:1, 2:3, 3:2, 3:4, 4:3, 9:16 or 9:21.', 'param': 'aspect_ratio', 'type': 'invalid_request_error'}}"
+C3-texture-swatch,argo,seedream-5.5,failed,0,2,"400 {'error': {'code': 'request_unsupported', 'message': 'seedream-5.5 accepts aspect ratio 16:9, 1:1, 1:2, 21:9, 2:1, 2:3, 3:2, 3:4, 4:3, 9:16 or 9:21.', 'param': 'aspect_ratio', 'type': 'invalid_request_error'}}"
+C4-ecom-square,argo,seedream-5.5,done,0.0255,41,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/nu/camp/out/C4-ecom-square.png
+C5-flatlay,argo,seedream-5.5,done,0.0295,61,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/nu/camp/out/C5-flatlay.png
+C6-web-banner,argo,seedream-5.5,done,0.0295,48,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/nu/camp/out/C6-web-banner.png
+C1-ingredient-hero,argo,seedream-5.5,done,0.0295,42,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/nu/camp/out/C1-ingredient-hero.png
+C2-model-kv,argo,seedream-5.5,done,0.0295,55,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/nu/camp/out/C2-model-kv.png
+C3-texture-swatch,argo,seedream-5.5,done,0.0295,51,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/nu/camp/out/C3-texture-swatch.png
