@@ -1,0 +1,9 @@
+{"grain": 5, "card": 1.5, "shots": [
+ {"clip": "V01-sun-slit",    "in": 0.6, "out": 2.6},
+ {"clip": "V02-first-pearl", "in": 1.4, "out": 2.9},
+ {"clip": "V03-dormant",     "in": 0.0, "out": 1.5},
+ {"clip": "V04-awakening",   "in": 0.5, "out": 3.0},
+ {"clip": "V05-gold-inside", "in": 0.5, "out": 2.0},
+ {"clip": "V06-ritual",      "in": 1.5, "out": 3.5},
+ {"clip": "V07-awake",       "in": 1.0, "out": 3.5}
+]}
