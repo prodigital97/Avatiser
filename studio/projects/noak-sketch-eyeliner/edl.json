@@ -1,0 +1,13 @@
+{"fade_in": 0.3, "fade_out": 0.7, "grain": 4,
+ "shots": [
+  {"clip": "V01-reveal",     "in": 0.6, "out": 2.8},
+  {"clip": "V02-tip",        "in": 2.6, "out": 3.8},
+  {"clip": "V03-barrel",     "in": 0.8, "out": 2.4},
+  {"clip": "V04-uncapped",   "in": 0.0, "out": 1.4},
+  {"clip": "V05-line-water", "in": 0.9, "out": 2.5},
+  {"clip": "P06-mist",       "in": 0.0, "out": 1.0},
+  {"clip": "V06-draw",       "in": 1.0, "out": 3.6},
+  {"clip": "V07-wing-macro", "in": 0.2, "out": 2.0},
+  {"clip": "V08-payoff",     "in": 0.4, "out": 2.4},
+  {"clip": "P01-endcard",    "in": 0.2, "out": 1.9}
+ ]}
