@@ -1,0 +1,19 @@
+label,provider,model,status,usd,seconds,info
+S01a-hero,argo,nano-banana-pro,done,0.03,0,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/out/S01a-hero.png
+S01b-hero,argo,nano-banana-pro,lost,0.03,0,billed but connection reset before download
+M01a-cast,argo,nano-banana-pro,done,0.03,0,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/out/M01a-cast.png
+M01b-cast,argo,nano-banana-pro,lost,0.03,0,billed but connection reset before download
+S02-hidden,argo,nano-banana-pro,done,0.03,60,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/out/S02-hidden.png
+S03-tip-macro,argo,nano-banana-pro,done,0.03,70,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/out/S03-tip-macro.png
+S04-barrel-macro,argo,nano-banana-pro,done,0.03,49,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/out/S04-barrel-macro.png
+S05-stroke-water,argo,nano-banana-pro,done,0.03,49,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/out/S05-stroke-water.png
+S06-mist,argo,nano-banana-pro,done,0.03,121,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/out/S06-mist.png
+S07-tilt-float,argo,nano-banana-pro,done,0.03,137,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/out/S07-tilt-float.png
+S08-draw,argo,nano-banana-pro,error,0,0,FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/stills/M01.png' (may still have been billed; check balance)
+S10-mist-portrait,argo,nano-banana-pro,error,0,0,FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/stills/M01.png' (may still have been billed; check balance)
+S11-eye-macro,argo,nano-banana-pro,error,0,0,FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/stills/M01.png' (may still have been billed; check balance)
+S06-mist,argo,nano-banana-pro,error,0,0,IncompleteRead: IncompleteRead(22 bytes read) (may still have been billed; check balance)
+S08-draw,argo,nano-banana-pro,done,0.03,48,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/out/S08-draw.png
+S10-mist-portrait,argo,nano-banana-pro,error,0,0,IncompleteRead: IncompleteRead(14 bytes read) (may still have been billed; check balance)
+S11-eye-macro,argo,nano-banana-pro,error,0,0,URLError: <urlopen error [Errno 111] Connection refused> (may still have been billed; check balance)
+B2-unknown,argo,nano-banana-pro,lost,0.03,0,one of S06/S10/S11 billed but lost when the session worker restarted (balance 2.5325 -> 2.4725 with only S08 saved)

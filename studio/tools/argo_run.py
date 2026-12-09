@@ -150,8 +150,15 @@ def main():
     only = a[a.index("--only") + 1].split(",") if "--only" in a else None
     if only: jobs = [j for j in jobs if j["label"] in only]
     print("balance before:", balance().get("available"))
-    with ThreadPoolExecutor(6) as ex:
-        res = list(ex.map(lambda j: (run_video if j["kind"] == "video" else run_image)(j, out), jobs))
+    def one(j):
+        try:
+            return (run_video if j["kind"] == "video" else run_image)(j, out)
+        except Exception as e:  # a dropped connection must not lose the other jobs' results or the ledger
+            return j["label"], "error", 0, f"{type(e).__name__}: {e} (may still have been billed; check balance)", 0
+    # Large 4K image responses come back as base64 in one body; more than two at once has dropped the proxy tunnel.
+    n = 2 if all(j["kind"] == "image" for j in jobs) else 5  # Kling allows 5 concurrent tasks per account
+    with ThreadPoolExecutor(n) as ex:
+        res = list(ex.map(one, jobs))
     for lab, st, usd, info, dt in res:
         print(f"{lab}: {st} ${usd:.4f} {int(dt)}s {info}")
         if led:
