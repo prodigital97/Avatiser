@@ -18,7 +18,14 @@ from concurrent.futures import ThreadPoolExecutor
 
 BASE = "https://argolink.io/v1"
 HDR = {"Authorization": "Bearer proxy-injected"}
-PRICE = {"seedream-5.5": {"1k": 0.01, "2k": 0.0175, "ref": 0.004}, "magi-2": {"sec": 0.068}}
+PRICE = {"seedream-5.5": {"1k": 0.01, "2k": 0.0175, "ref": 0.004},
+         "nano-banana-pro": {"1k": 0.03, "2k": 0.03, "4k": 0.03},
+         "nano-banana-3": {"1k": 0.02, "2k": 0.02, "4k": 0.025},
+         "magi-2": {"sec": 0.068},
+         "kling-3.0": {"720p": 0.1134, "1080p": 0.1512, "4k": 0.378},
+         "kling-4.0": {"720p": 0.1256, "1080p": 0.188},
+         "wan-3": {"480p": 0.029, "720p": 0.058, "1080p": 0.116},
+         "happywan": {"480p": 0.029, "720p": 0.058, "1080p": 0.116}}
 
 
 def req(method, url, data=None, headers=None, timeout=600):
@@ -106,6 +113,9 @@ def run_video(job, out):
         for e in b.get(key, []):
             if "file" in e:
                 e["url"] = upload(e.pop("file"), b["model"])
+    for key in ("start_image", "end_image"):  # first/last frame models (Kling): {"file": local} -> {"url": media_url}
+        if isinstance(b.get(key), dict) and "file" in b[key]:
+            b[key] = {"url": upload(b[key]["file"], b["model"])}
     t0 = time.time()
     s, r = jreq("POST", "/videos/generations", b)
     rid = r.get("request_id")
@@ -123,7 +133,9 @@ def run_video(job, out):
     s, raw = req("GET", f"{BASE}/videos/{rid}/content", timeout=600)
     open(path, "wb").write(raw)
     secs = (st.get("usage") or {}).get("billed_seconds") or b.get("duration", 5)
-    return job["label"], "done", secs * PRICE["magi-2"]["sec"], path + f" ({rid})", time.time() - t0
+    p = PRICE.get(b["model"], {})
+    rate = p.get(b.get("resolution", ""), p.get("sec", 0))
+    return job["label"], "done", secs * rate, path + f" ({rid})", time.time() - t0
 
 
 def main():
