@@ -16,4 +16,8 @@ S06-mist,argo,nano-banana-pro,error,0,0,IncompleteRead: IncompleteRead(22 bytes 
 S08-draw,argo,nano-banana-pro,done,0.03,48,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/out/S08-draw.png
 S10-mist-portrait,argo,nano-banana-pro,error,0,0,IncompleteRead: IncompleteRead(14 bytes read) (may still have been billed; check balance)
 S11-eye-macro,argo,nano-banana-pro,error,0,0,URLError: <urlopen error [Errno 111] Connection refused> (may still have been billed; check balance)
-B2-unknown,argo,nano-banana-pro,lost,0.03,0,one of S06/S10/S11 billed but lost when the session worker restarted (balance 2.5325 -> 2.4725 with only S08 saved)
+B2-unknown,argo,nano-banana-pro,lost,0.06,0,two of S06/S10/S11 billed but lost when the session worker restarted (balance 2.5325 -> 2.4425 with only S08 saved)
+S06-mist,argo,nano-banana-pro,done,0.03,108,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/out/S06-mist.png
+S10-mist-portrait,argo,nano-banana-pro,done,0.03,88,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/out/S10-mist-portrait.png
+S11-eye-macro,argo,nano-banana-pro,done,0.03,86,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/out/S11-eye-macro.png
+S09-hold,argo,nano-banana-pro,done,0.03,64,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/out/S09-hold.png
