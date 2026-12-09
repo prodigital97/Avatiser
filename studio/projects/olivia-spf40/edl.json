@@ -1,0 +1,14 @@
+{"fade_in": 0.35, "fade_out": 0.7, "grain": 4,
+ "shots": [
+  {"clip": "K01-reveal",      "in": 2.8, "out": 4.9},
+  {"clip": "K02-petal-drift", "in": 0.4, "out": 1.6},
+  {"clip": "K03-oil-petal",   "in": 1.5, "out": 2.7},
+  {"clip": "K05-oil-on-tube", "in": 0.2, "out": 1.7},
+  {"clip": "K10-label-light", "in": 0.8, "out": 2.0},
+  {"clip": "K04-turn",        "in": 0.2, "out": 1.4},
+  {"clip": "K06-bee-landing", "in": 3.7, "out": 5.0},
+  {"clip": "K07-cream-knife", "in": 0.6, "out": 2.1},
+  {"clip": "K08-squeeze",     "in": 1.8, "out": 3.6},
+  {"clip": "K09-skin-blend",  "in": 0.2, "out": 1.7},
+  {"clip": "K02-petal-drift", "in": 2.2, "out": 3.6}
+ ]}
