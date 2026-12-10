@@ -29,3 +29,7 @@ V04-uncapped,argo,magi-2,done,0.272,113,/tmp/claude-0/-home-user-Avatiser/0142f6
 V05-line-water,argo,magi-2,done,0.272,133,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/clips/V05-line-water.mp4 (db01e908-d76e-479a-9a8d-7562c40c6dda)
 V07-wing-macro,argo,magi-2,done,0.272,185,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/clips/V07-wing-macro.mp4 (8d70a2e5-9faa-4bd3-b06d-87f5b65afe9b)
 V08-payoff,argo,magi-2,done,0.272,154,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/clips/V08-payoff.mp4 (70c5922c-a530-4649-b097-9d26a6492b7e)
+M1-hero-pen,argo,nano-banana-pro,done,0.03,50,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/social/M1-hero-pen.png
+M3-splash-proof,argo,nano-banana-pro,failed,0,1,"403 {'error': {'message': 'insufficient balance', 'type': 'billing_error'}}"
+C3-swatch-water,argo,nano-banana-pro,failed,0,0,"403 {'error': {'message': 'insufficient balance', 'type': 'billing_error'}}"
+P2-dark-hero,argo,nano-banana-pro,failed,0,1,"403 {'error': {'message': 'insufficient balance', 'type': 'billing_error'}}"

@@ -1,0 +1,13 @@
+{"posts": [
+  {"name": "01-hero-pen",        "src": "SOC/M1-hero-pen.png",      "fx": 0.45, "fy": 0.42},
+  {"name": "02-barrel-water",    "src": "OUT/S04-barrel-macro.png", "fx": 0.5,  "fy": 0.45},
+  {"name": "03-wing-macro",      "src": "OUT/S11-eye-macro.png",    "fx": 0.55, "fy": 0.42},
+  {"name": "04-uncapped-float",  "src": "OUT/S07-tilt-float.png",   "fx": 0.5,  "fy": 0.5},
+  {"name": "05-waterproof-face", "src": "OUT/S10-mist-portrait.png","fx": 0.5,  "fy": 0.42},
+  {"name": "06-line-meets-water","src": "OUT/S05-stroke-water.png", "fx": 0.5,  "fy": 0.5},
+  {"name": "07-the-draw",        "src": "OUT/S08-draw.png",         "fx": 0.45, "fy": 0.42},
+  {"name": "08-sketch-tip",      "src": "OUT/S03-tip-macro.png",    "fx": 0.55, "fy": 0.45},
+  {"name": "09-hero-still",      "src": "OUT/S01a-hero.png",        "fx": 0.5,  "fy": 0.4}
+ ],
+ "grid": ["01-hero-pen","02-barrel-water","03-wing-macro","04-uncapped-float","05-waterproof-face",
+          "06-line-meets-water","07-the-draw","08-sketch-tip","09-hero-still"]}
