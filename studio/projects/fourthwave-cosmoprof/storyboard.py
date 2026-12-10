@@ -1,22 +1,36 @@
 #!/usr/bin/env python3
-"""Fourthwave Studio, Cosmoprof India screen film (60 s, 16:9 TV): storyboard frames built from the real assets.
+"""Fourthwave Studio, Cosmoprof India screen film (60 s, 16:9 TV): storyboard frames built from the real assets,
+in the Fourthwave identity (near-black ground, off-white sans + silver serif italic, spaced serif caps, silver logo).
 
-  python3 -I storyboard.py ASSETS_DIR SCRATCH_DIR OUT_DIR
+  python3 -I storyboard.py ASSETS_DIR SCRATCH_DIR BRAND_DIR OUT_DIR
 
-ASSETS_DIR: the Fourthwave-Assets folder (Images/, Videos/). SCRATCH_DIR: the studio scratch (for the social grids and
-the plain packshot card). Writes one 1920x1080 frame per beat (B01.jpg ...) and storyboard.jpg (all beats, labelled).
-The layouts here (full, panels, split, grids, end card) are the ones the final cut uses.
+ASSETS_DIR: Fourthwave-Assets (Images/, Videos/). SCRATCH_DIR: the studio scratch (social grids, packshot card).
+BRAND_DIR: logo-stacked.webp and logo-horizontal.webp (silver on black). Writes B01.jpg ... and storyboard.jpg.
+These layouts (full, panels with a lower brand bar, split, grids, end card) are the ones the final cut uses.
 """
 import os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-A, SCR, OUT = sys.argv[1:4]
+A, SCR, BR, OUT = sys.argv[1:5]
 os.makedirs(OUT, exist_ok=True)
 W, H = 1920, 1080
-IVORY, INK = (244, 239, 232), (24, 22, 20)
-FD = "/usr/share/fonts/opentype/inter/"
-f = lambda s, w="SemiBold": ImageFont.truetype(f"{FD}InterDisplay-{w}.otf", s)
+BG, WHITE, SILVER, GREY = (14, 15, 10), (236, 237, 232), (147, 151, 156), (105, 105, 103)
+BAR = 176                      # lower brand bar: service label + title on the left, logo on the right
+SANS = lambda s, w="SemiBold": ImageFont.truetype(f"/usr/share/fonts/opentype/inter/InterDisplay-{w}.otf", s)
+SERIF = lambda s, it=False: ImageFont.truetype(
+    f"/usr/share/fonts/truetype/crosextra/Caladea-{'Italic' if it else 'Regular'}.ttf", s)
 img = lambda p: Image.open(os.path.join(A, "Images", p)).convert("RGB")
+
+
+def logo(name, width):
+    """Silver-on-black logo -> RGBA with alpha from brightness, so it sits cleanly on any dark ground."""
+    im = Image.open(os.path.join(BR, name)).convert("RGB")
+    im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
+    a = im.convert("L").point(lambda v: max(0, min(255, int((v - 24) * 1.25))))
+    im.putalpha(a); return im
+
+
+LOGO_H = logo("logo-horizontal.webp", 300)
 
 
 def vid(name, t):
@@ -33,115 +47,136 @@ def fit(im, w, h):  # cover-crop to w x h
     return im.crop((x, y, x + w, y + h))
 
 
-def canvas(bg=IVORY):
-    return Image.new("RGB", (W, H), bg)
+def spaced(d, xy, text, font, fill, track=0.32, anchor="l"):
+    """Letter-spaced caps, like STUDIO in the logo."""
+    size = font.size; widths = [d.textlength(ch, font=font) + size * track for ch in text]
+    tot = sum(widths) - size * track; x, y = xy
+    if anchor == "m": x -= tot / 2
+    for ch, w in zip(text, widths):
+        d.text((x, y), ch, font=font, fill=fill); x += w
 
 
-def panels(ims, gap=24, pad=72, bg=IVORY, top=72):
-    """n vertical panels side by side, centred, each 9:16 at the full safe height."""
-    c = canvas(bg); h = H - top - pad; w = round(h * 9 / 16)
+def brand_bar(c, label, word, accent, full_bleed=False):
+    """Lower bar: spaced service label, then 'word' in off-white sans + 'accent' in silver serif italic; logo right."""
+    if full_bleed:  # darken the bottom of a full-screen frame so the bar reads
+        g = Image.linear_gradient("L").resize((W, 420)).point(lambda v: int(v * 0.85))
+        c.paste(Image.new("RGB", (W, 420), BG), (0, H - 420), g)
+    else:
+        ImageDraw.Draw(c).rectangle((0, H - BAR, W, H), fill=BG)
+    d = ImageDraw.Draw(c); y = H - BAR + 22
+    spaced(d, (96, y - 4), label, SERIF(28), SILVER)
+    d.text((96, y + 40), word, font=SANS(66), fill=WHITE)
+    if accent:
+        x = 96 + d.textlength(word + " ", font=SANS(66))
+        d.text((x, y + 34), accent, font=SERIF(74, True), fill=SILVER)
+    d.line((96, H - BAR, 96 + 64, H - BAR), fill=SILVER, width=2) if not full_bleed else None
+    c.paste(LOGO_H, (W - 96 - LOGO_H.width, H - BAR // 2 - LOGO_H.height // 2), LOGO_H)
+    return c
+
+
+def canvas():
+    return Image.new("RGB", (W, H), BG)
+
+
+def panels(ims, gap=24, top=56):
+    """n vertical 9:16 panels side by side above the brand bar, centred on the dark ground."""
+    c = canvas(); h = H - BAR - top - 24; w = round(h * 9 / 16)
     tot = len(ims) * w + (len(ims) - 1) * gap; x = (W - tot) // 2
     for im in ims:
         c.paste(fit(im, w, h), (x, top)); x += w + gap
     return c
 
 
-def blurfill(im):
-    """A vertical clip centred on a blurred, darkened copy of itself (for single 9:16 moments)."""
-    c = fit(im, W, H).filter(ImageFilter.GaussianBlur(40)).point(lambda v: int(v * 0.55))
-    h = H; w = round(h * 9 / 16); c.paste(fit(im, w, h), ((W - w) // 2, 0)); return c
-
-
-def supers(c, title, sub=None, dark=False, pos="bl"):
-    d = ImageDraw.Draw(c); col = (255, 255, 255) if dark else INK
-    x, y = (96, H - 190) if pos == "bl" else (96, 80)
-    if not dark:
-        tw = max(d.textlength(title, font=f(64)), d.textlength(sub or "", font=f(34, "Regular"))) + 64
-        d.rectangle((x - 32, y - 24, x - 32 + tw, y + (120 if sub else 92)), fill=IVORY)
-    d.text((x, y), title, font=f(64), fill=col)
-    if sub:
-        d.text((x, y + 78), sub, font=f(34, "Regular"), fill=col)
-    return c
-
-
-def card(im, label):
-    c = Image.new("RGB", (520, 700), (255, 255, 255)); t = im.copy(); t.thumbnail((440, 520))
-    c.paste(t, ((520 - t.width) // 2, 60)); d = ImageDraw.Draw(c)
-    d.text((40, 610), label, font=f(30, "Medium"), fill=INK); return c
-
-
 B = []
 # B01 cold open: IKONIC straightener film, native 16:9
 c = fit(vid("IKONIC_Straightener-film_client-supplied.mp4", 6), W, H)
-B.append(("0:00-0:04", "Cold open: IKONIC straightener film, full screen", supers(c, "FOURTHWAVE STUDIO", dark=True)))
-# B02 the promise: one photo in, everything out
-c = canvas(); pk = card(Image.open(os.path.join(SCR, "fw/src/p_tube.png")).convert("RGB"), "What the brand sends")
-c.paste(pk, (110, 190)); d = ImageDraw.Draw(c); d.text((680, 500), "→", font=f(120, "Light"), fill=INK)
-h = 936; w = round(h * 9 / 16)
-c.paste(fit(vid("Olivia_UGC_client-supplied.mp4", 5), w, h), (860, 72))
-c.paste(fit(vid("Olivia_CalmAtNoon-film.mp4", 10.3), w, h), (860 + w + 24, 72))
-B.append(("0:04-0:09", "The promise: one packshot → a UGC ad and a concept film (Olivia)",
-          supers(c, "One product photo.", "Every asset your launch needs.", pos="tl")))
-# B03 product films
+B.append(("0:00-0:04", "Cold open: IKONIC straightener film, full screen", brand_bar(c, "BEAUTY · CONTENT · STUDIO",
+          "", None, full_bleed=True)))
+# B02 the promise
+c = canvas(); d = ImageDraw.Draw(c)
+spaced(d, (110, 92), "WHAT THE BRAND SENDS", SERIF(24), GREY)
+card = Image.new("RGB", (470, 600), (255, 255, 255)); t = Image.open(os.path.join(SCR, "fw/src/p_tube.png")).convert("RGB")
+t.thumbnail((400, 520)); card.paste(t, ((470 - t.width) // 2, 40)); c.paste(card, (110, 140))
+d.text((660, 380), "→", font=SANS(110, "Light"), fill=SILVER)
+spaced(d, (850, 92), "WHAT WE MAKE FROM IT", SERIF(24), GREY)
+h = H - BAR - 140 - 24; w = round(h * 9 / 16)
+c.paste(fit(vid("Olivia_UGC_client-supplied.mp4", 5), w, h), (850, 140))
+c.paste(fit(vid("Olivia_CalmAtNoon-film.mp4", 10.3), w, h), (850 + w + 24, 140))
+B.append(("0:04-0:09", "One packshot → a UGC ad and a concept film (Olivia)",
+          brand_bar(c, "ONE PHOTO IN", "Every asset", "out.")))
+# B03 product films (set 1 shown; set 2: Skinbell cinematic · Skinbell liquid sun · Nu Skin reel)
 c = panels([vid("NOAK_LineThatStays-film.mp4", 10.5), vid("Olivia_CalmAtNoon-film.mp4", 12.0),
             vid("NuSkin_WakesOnContact-v2-film.mp4", 7)])
-B.append(("0:09-0:17", "Product & concept films: NOAK · Olivia · Nu Skin, three vertical panels", supers(c, "Product films")))
-# B04 model campaigns
-c = panels([img("NOAK_Social_M1-hero-pen.jpg"), img("NuSkin_FilmKeys_K7-cheek-press.jpg"),
-            img("Skinbell_RealLight_05-S5-apply-profile.jpg")])
-B.append(("0:17-0:23", "Model campaigns: slow push on three stills (NOAK · Nu Skin · Skinbell)",
-          supers(c, "Model campaigns", "No shoot day. No casting call.")))
+B.append(("0:09-0:17", "Product films, two sets of three (set 2: Skinbell ×2, Nu Skin)",
+          brand_bar(c, "SERVICE 01", "Product", "films")))
+# B04 model campaigns, two sets
+c = panels([img("Skinbell_EveryTwoHours_01-hero.jpg"), img("SkinMiracle_PureGold_model-campaign_campaign-01-hero-morning-gold.jpg"),
+            img("NuSkin_FilmKeys_K8b-hero-low-v2.jpg")])
+B.append(("0:17-0:21", "Model campaigns, set 1: Skinbell · Pure Gold · Nu Skin (slow push)",
+          brand_bar(c, "SERVICE 02", "Model", "campaigns")))
+c = panels([img("Skinbell_SummerScoop_02-C2-wink.jpg"), img("NOAK_LineThatStays_S10-mist-portrait.jpg"),
+            img("Skinbell_EveryTwoHours_05-walk.jpg")])
+B.append(("0:21-0:25", "Model campaigns, set 2: Skinbell · NOAK · Skinbell",
+          brand_bar(c, "NO SHOOT DAY · NO CASTING CALL", "Model", "campaigns")))
 # B05 UGC
 c = panels([vid("Olivia_UGC_client-supplied.mp4", 8), vid("Hairdryer_UGC_client-supplied.mp4", 6)])
-B.append(("0:23-0:29", "UGC ads: Olivia SPF + hair-dryer creator clips, with their own sound", supers(c, "UGC-style ads")))
-# B06 texture & macro
+B.append(("0:25-0:31", "UGC ads: Olivia SPF + hair-dryer creator clips, their own sound",
+          brand_bar(c, "SERVICE 03", "UGC-style", "ads")))
+# B06 texture & macro (set 1 shown; set 2: Skinbell beads · NOAK wing · Olivia cream)
 c = panels([img("NOAK_LineThatStays_S05-stroke-water.jpg"), img("Olivia_CalmAtNoon_S05-oil-petal.jpg"),
             img("NuSkin_FilmKeys_K5-emulsion-macro.jpg")])
-B.append(("0:29-0:34", "Texture & macro: two quick sets of three, changing every ~1.5 s",
-          supers(c, "Texture & macro")))
-# B07 social packages: three 3x3 grids
-c = canvas(); gw = 560; gh = round(gw * 1.25); x = (W - 3 * gw - 2 * 40) // 2
+B.append(("0:31-0:36", "Texture & macro, two quick sets of three",
+          brand_bar(c, "SERVICE 04", "Texture", "& macro")))
+# B07 social packages
+c = canvas(); gw = 548; gh = round(gw * 1.25); gh = min(gh, H - BAR - 80); gw = round(gh / 1.25)
+x = (W - 3 * gw - 2 * 40) // 2
 for g in [os.path.join(SCR, "noak/social_pkg/grid-preview.jpg"), os.path.join(SCR, "scoop/out2/grid.jpg"),
           os.path.join(SCR, "sunhours/out/grid.jpg")]:
-    c.paste(fit(Image.open(g).convert("RGB"), gw, gh), (x, 60)); x += gw + 40
-B.append(("0:34-0:40", "Social packages: three 3×3 feeds, tiles popping in (NOAK · Skinbell × 2)",
-          supers(c, "Social packages", "Feed · stories · reels")))
-# B08 marketplace
-c = canvas(); c.paste(fit(img("SkinMiracle_PureGold_marketplace_aplus-01-header.jpg"), W, 470), (0, 0))
-x = 60; s = 344
-for p in ["cream", "gel", "kit", "serum", "toner"]:
-    c.paste(fit(img(f"SkinMiracle_PureGold_marketplace_pdp-{p}-01-main.jpg"), s, s), (x, 510)); x += s + 26
-B.append(("0:40-0:46", "Marketplace: Pure Gold A+ banner, then the PDP set sliding in",
-          supers(c, "Marketplace & e-com", "PDP · A+ · web · email")))
+    c.paste(fit(Image.open(g).convert("RGB"), gw, gh), (x, 48)); x += gw + 40
+B.append(("0:36-0:42", "Social packages: three 3×3 feeds, tiles popping in",
+          brand_bar(c, "SERVICE 05 · FEED · STORIES · REELS", "Social", "packages")))
+# B08 marketplace: full A+ banner, PDP mains below
+c = canvas(); ban = img("SkinMiracle_PureGold_marketplace_aplus-01-header.jpg")
+# banner + 2 columns of PDP tiles must fit W - 192: bw + 32 + 2s + 20 = 1728, s = (bh - 40) / 3, bw = r * bh
+r = ban.width / ban.height; bh = int((W - 192 - 52 + 80 / 3) / (r + 2 / 3)); bw = round(r * bh)
+y0 = (H - BAR - bh) // 2; c.paste(ban.resize((bw, bh), Image.LANCZOS), (96, y0))
+s = (bh - 2 * 20) // 3; x0 = 96 + bw + 32  # PDP mains: 2 columns x 3 rows beside the banner
+for i, p in enumerate(["cream", "gel", "kit", "serum", "toner"]):
+    c.paste(fit(img(f"SkinMiracle_PureGold_marketplace_pdp-{p}-01-main.jpg"), s, s), (x0 + (i % 2) * (s + 20), y0 + (i // 2) * (s + 20)))
+B.append(("0:42-0:48", "Marketplace: Pure Gold A+ banner, then the PDP set sliding in",
+          brand_bar(c, "SERVICE 06 · PDP · A+ · WEB · EMAIL", "Marketplace", "& e-com")))
 # B09 launch film
 c = fit(vid("IKONIC_Dryer-launch-film_client-supplied.mp4", 5), W, H)
-B.append(("0:46-0:51", "Launch film: IKONIC Dynamite dryer, full screen", supers(c, "Launch films", dark=True)))
-# B10 hooks
-c = panels([vid("Fourthwave_OnePhoto-1-sunscreen-ugc.mp4", 1.0), vid("Fourthwave_OnePhoto-3-straightener-film.mp4", 3.2),
-            vid("Fourthwave_OnePhoto-4-dryer-launch.mp4", 1.6)])
-B.append(("0:51-0:55", "Performance hooks: the 'Client: here's one photo' reels", supers(c, "Hooks that stop the scroll")))
-# B11 end card
-c = canvas(); d = ImageDraw.Draw(c)
-d.text((W // 2, 380), "FOURTHWAVE STUDIO", font=f(110, "Bold"), fill=INK, anchor="mm")
-d.text((W // 2, 490), "Studio-grade beauty content, without the studio.", font=f(46, "Regular"), fill=INK, anchor="mm")
-d.text((W // 2, 590), "Films · Model campaigns · UGC · Social · Marketplace", font=f(36, "Medium"), fill=(110, 100, 90),
-       anchor="mm")
-d.rectangle((W // 2 - 110, 670, W // 2 + 110, 890), outline=INK, width=4)
-d.text((W // 2, 780), "QR", font=f(48, "Medium"), fill=INK, anchor="mm")
-d.text((W // 2, 950), "Booth [  ]  ·  fourthwave.studio  ·  +91 [  ]", font=f(34, "Regular"), fill=INK, anchor="mm")
-B.append(("0:55-1:00", "End card: logo, line, services, QR, booth — then loop", c))
+B.append(("0:48-0:54", "Launch film: IKONIC Dynamite dryer, full screen",
+          brand_bar(c, "SERVICE 07", "Launch", "films", full_bleed=True)))
+# B10 end card
+c = canvas(); d = ImageDraw.Draw(c); L = logo("logo-stacked.webp", 520)
+c.paste(L, ((W - L.width) // 2, 70), L)
+d.text((W // 2 - d.textlength("Studio-grade beauty content, ", font=SANS(44, "Light")) // 2 - 40, 560),
+       "Studio-grade beauty content, ", font=SANS(44, "Light"), fill=WHITE)
+x = W // 2 + d.textlength("Studio-grade beauty content, ", font=SANS(44, "Light")) // 2 - 40
+d.text((x, 552), "without the studio.", font=SERIF(52, True), fill=SILVER)
+spaced(d, (W // 2, 650), "FILMS · MODEL CAMPAIGNS · UGC · SOCIAL · MARKETPLACE", SERIF(26), GREY, anchor="m")
+d.rounded_rectangle((W // 2 - 95, 720, W // 2 + 95, 910), radius=10, outline=SILVER, width=3)
+d.text((W // 2, 815), "QR", font=SANS(44, "Medium"), fill=SILVER, anchor="mm")
+spaced(d, (W // 2, 950), "BOOTH [   ]  ·  FOURTHWAVE.STUDIO  ·  +91 [   ]", SERIF(26), WHITE, track=0.18, anchor="m")
+B.append(("0:54-1:00", "End card: logo, line, services, QR, booth, then loop", c))
 
 for i, (_, _, im) in enumerate(B, 1):
     im.save(os.path.join(OUT, f"B{i:02d}.jpg"), quality=90)
-tw, th, gap, lab = 620, 349, 28, 92
-cols = 3; rows = (len(B) + cols - 1) // cols
-sheet = Image.new("RGB", (cols * tw + (cols + 1) * gap, rows * (th + lab) + (rows + 1) * gap + 90), (255, 255, 255))
-d = ImageDraw.Draw(sheet)
-d.text((gap, 26), "Fourthwave Studio × Cosmoprof India · 60 s · 16:9 screen film · storyboard", font=f(40), fill=INK)
+# Storyboard sheet, same identity
+tw, th, gap, lab = 620, 349, 28, 96
+cols = 3; rows = (len(B) + cols - 1) // cols; top = 190
+sheet = Image.new("RGB", (cols * tw + (cols + 1) * gap, top + rows * (th + lab + gap) + gap), BG)
+d = ImageDraw.Draw(sheet); L = logo("logo-horizontal.webp", 420); sheet.paste(L, (gap, 40), L)
+d.text((gap + 470, 58), "Cosmoprof India", font=SANS(46), fill=WHITE)
+d.text((gap + 470 + d.textlength("Cosmoprof India ", font=SANS(46)), 50), "screen film", font=SERIF(54, True), fill=SILVER)
+spaced(d, (gap + 470, 122), "60 SECONDS · 16:9 TV · LOOPING · STORYBOARD", SERIF(22), GREY)
 for i, (tc, desc, im) in enumerate(B):
-    r, k = divmod(i, cols); x = gap + k * (tw + gap); y = 90 + gap + r * (th + lab + gap)
+    r, k = divmod(i, cols); x = gap + k * (tw + gap); y = top + r * (th + lab + gap)
     sheet.paste(im.resize((tw, th), Image.LANCZOS), (x, y))
-    d.text((x, y + th + 8), f"B{i + 1:02d}  {tc}", font=f(26), fill=INK)
-    d.text((x, y + th + 44), desc[:62], font=f(21, "Regular"), fill=(90, 85, 80))
+    d.text((x, y + th + 10), f"B{i + 1:02d}", font=SANS(26), fill=SILVER)
+    d.text((x + 58, y + th + 10), tc, font=SANS(26, "Regular"), fill=WHITE)
+    d.text((x, y + th + 48), desc[:64], font=SANS(21, "Regular"), fill=SILVER)
 sheet.save(os.path.join(OUT, "storyboard.jpg"), quality=90)
-print("ok", len(B), "beats")
+print("ok", len(B), "frames")
