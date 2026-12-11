@@ -4,8 +4,8 @@
   python3 -I film.py ASSETS_DIR SCRATCH_DIR BRAND_DIR MUSIC.wav OUT_DIR
 
 Each beat is rendered as its own segment with ffmpeg (panels, pushes, staggered fades), then a PIL overlay (lower
-brand bar with the Fourthwave logo, labels, titles) is laid on top. The segments are joined and the music and the one
-sync voice (the Olivia UGC in B05, with the music ducked under it) are mixed in.
+brand bar with the Fourthwave logo, labels, titles) is laid on top. The segments are joined and the music bed is laid
+under the whole film; all source audio (including the UGC voices) stays muted.
 Audio is normalised to -16 LUFS / -1.5 dBTP. Writes Fourthwave-Cosmoprof-60s.mp4, Fourthwave-Cosmoprof-60s-silent.mp4 and the segments in OUT_DIR/seg.
 """
 import os, subprocess, sys, urllib.parse
@@ -131,7 +131,7 @@ segs.append(segment("s05", 4.0, [("i", I("Skinbell_EveryTwoHours_01-hero"), 0),
 segs.append(segment("s06", 4.0, [("i", I("Skinbell_SummerScoop_02-C2-wink"), 0), ("i", I("NOAK_LineThatStays_S10-mist-portrait"), 0),
                                  ("i", I("Skinbell_EveryTwoHours_05-walk"), 0)], panels(3, push=0.05),
                     bar_overlay("NO SHOOT DAY · NO CASTING CALL", "Model", "campaigns")))
-# B05 UGC (Olivia's voice is mixed in later)
+# B05 UGC (muted, music only)
 segs.append(segment("s07", 6.0, [("v", V("Olivia_UGC_client-supplied"), 6.0), ("v", V("Hairdryer_UGC_client-supplied"), 6.0)],
                     panels(2), bar_overlay("SERVICE 03", "UGC-style", "ads")))
 # B06 texture & macro, two quick sets
@@ -189,17 +189,16 @@ run(["-loop", "1", "-framerate", str(FPS), "-t", "6", "-i", ec, "-vf",
      "-c:v", "libx264", "-crf", "16", "-preset", "medium", os.path.join(SEG, "s13.mp4")])
 segs.append("s13")
 
-# Join, then mix: music bed, ducked to 30% under the Olivia UGC voice in B05 (25.0-31.0 s)
+# Join, then lay the music bed under the whole film (no source audio)
 lst = os.path.join(SEG, "list.txt")
 open(lst, "w").write("".join(f"file '{os.path.join(SEG, s + '.mp4')}'\n" for s in segs))
 silent = os.path.join(OUT, "Fourthwave-Cosmoprof-60s-silent.mp4")
 run(["-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", silent])
 dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", silent],
                            capture_output=True, text=True).stdout)
-fc = ("[1:a]atrim=0:{d},volume='if(between(t,25,31),0.3,1)':eval=frame,afade=t=in:d=0.3,afade=t=out:st={fo}:d=1.2[m];"
-      "[2:a]atrim=6:12,asetpts=PTS-STARTPTS,afade=t=in:d=0.2,afade=t=out:st=5.6:d=0.4,adelay=25000|25000,volume=1.6[u];"
-      "[m][u]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]").format(d=dur, fo=dur - 1.2)
-run(["-i", silent, "-i", MUSIC, "-i", V("Olivia_UGC_client-supplied"), "-filter_complex", fc, "-map", "0:v", "-map", "[a]",
+fc = ("[1:a]atrim=0:{d},afade=t=in:d=0.3,afade=t=out:st={fo}:d=1.2,"
+      "loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]").format(d=dur, fo=dur - 1.2)
+run(["-i", silent, "-i", MUSIC, "-filter_complex", fc, "-map", "0:v", "-map", "[a]",
      "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
      os.path.join(OUT, "Fourthwave-Cosmoprof-60s.mp4")])
 print(f"ok {dur:.2f}s ->", OUT)

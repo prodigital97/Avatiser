@@ -76,6 +76,6 @@ too loud and the screen loops.
 
 `python3 -I film.py ASSETS_DIR SCRATCH_DIR BRAND_DIR MUSIC.wav OUT_DIR` builds the film from the assets, with no
 generation spend: each beat is rendered as an ffmpeg segment (9:16 panels, slow pushes on stills, staggered fades) with a
-PIL brand-bar overlay. The segments are joined, then the music bed (`nu/music.py`, 60 s) is mixed with the Olivia UGC voice
-in B05, the music ducked to 30% underneath. Output: H.264 1920×1080 25 fps at CRF 16, AAC 192k at -16 LUFS / -1.5 dBTP,
+PIL brand-bar overlay. The segments are joined, then the music bed (`nu/music.py`, 60 s) runs under the whole film with all source audio muted
+(the UGC voice in B05 was muted on review). Output: H.264 1920×1080 25 fps at CRF 16, AAC 192k at -16 LUFS / -1.5 dBTP,
 plus a silent copy and a poster frame.
