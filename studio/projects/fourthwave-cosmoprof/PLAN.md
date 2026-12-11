@@ -21,7 +21,7 @@ one more thing that photo became.
 - **Fourthwave identity:** the logo's near-black ground (14, 15, 10). Titles pair an off-white sans word (236, 237, 232),
   like "fourth", with a silver serif-italic word (147, 151, 156), like "wave" (e.g. **Product** *films*). Small labels
   are letter-spaced serif caps, like STUDIO. A **lower brand bar** carries the label and title on the left and the
-  horizontal silver logo on the right in every beat; the stacked logo is used on the end card. The dark, neutral ground
+  horizontal silver logo on the right in every beat (460 px wide, enlarged from 300 px for screen legibility); the stacked logo is used on the end card. The dark, neutral ground
   lets each brand's colour carry its panels.
 
 ## Beat sheet
@@ -71,3 +71,11 @@ too loud and the screen loops.
   a brand that says no is swapped for another set.
 - **The TV:** its size, whether it's 4K, and whether it plays MP4 from USB. Some exhibition TVs need a 1080p25 file under
   4 GB named in plain ASCII.
+
+## Render
+
+`python3 -I film.py ASSETS_DIR SCRATCH_DIR BRAND_DIR MUSIC.wav OUT_DIR` builds the film from the assets, with no
+generation spend: each beat is rendered as an ffmpeg segment (9:16 panels, slow pushes on stills, staggered fades) with a
+PIL brand-bar overlay. The segments are joined, then the music bed (`nu/music.py`, 60 s) is mixed with the Olivia UGC voice
+in B05, the music ducked to 30% underneath. Output: H.264 1920×1080 25 fps at CRF 16, AAC 192k at -16 LUFS / -1.5 dBTP,
+plus a silent copy and a poster frame.
