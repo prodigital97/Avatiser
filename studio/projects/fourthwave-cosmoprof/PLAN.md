@@ -35,7 +35,7 @@ carries the lower brand bar: a spaced label, then a title in white sans with a s
 | B02 | 0:04–0:09 | ONE PHOTO IN / **Every asset** *out.* | "What the brand sends": a white card with the plain packshot → "What we make from it": two 9:16 panels | `fw/src/p_tube.png` · `Olivia_UGC_client-supplied.mp4` · `Olivia_CalmAtNoon-film.mp4` (cream knife, about 10 s) |
 | B03 | 0:09–0:17 | SERVICE 01 / **Product** *films* | Three 9:16 panels, two sets of 4 s | Set 1: `NOAK_LineThatStays-film` (the draw) · `Olivia_CalmAtNoon-film` (squeeze) · `NuSkin_WakesOnContact-v2-film` (rosette). Set 2: `Skinbell_cinematic` · `Skinbell_liquid-sun` · `NuSkin_VitaminC-reel` |
 | B04 | 0:17–0:25 | SERVICE 02, then NO SHOOT DAY · NO CASTING CALL / **Model** *campaigns* | Three stills with a slow 4% push, two sets of 4 s | Set 1: `Skinbell_EveryTwoHours_01-hero` · `SkinMiracle_PureGold_model-campaign_campaign-01-hero-morning-gold` · `NuSkin_FilmKeys_K8b-hero-low-v2`. Set 2: `Skinbell_SummerScoop_02-C2-wink` · `NOAK_LineThatStays_S10-mist-portrait` · `Skinbell_EveryTwoHours_05-walk` |
-| B05 | 0:25–0:31 | SERVICE 03 / **UGC-style** *ads* | Two 9:16 panels | `Olivia_UGC_client-supplied` · `Hairdryer_UGC_client-supplied` (their own voices are the only sync sound in the film) |
+| B05 | 0:25–0:31 | SERVICE 03 / **UGC-style** *ads* | Two 9:16 panels | `Olivia_UGC_client-supplied` · `Hairdryer_UGC_client-supplied` (muted: music only) |
 | B06 | 0:31–0:36 | SERVICE 04 / **Texture** *& macro* | Three panels, two sets of about 2.5 s | Set 1: `NOAK_…_S05-stroke-water` · `Olivia_…_S05-oil-petal` · `NuSkin_FilmKeys_K5-emulsion-macro`. Set 2: `Skinbell_SunRitual_A5-beads` · `NOAK_…_S11-eye-macro` · `Olivia_…_S06-cream-knife` |
 | B07 | 0:36–0:42 | SERVICE 05 · FEED · STORIES · REELS / **Social** *packages* | Three 3×3 profile grids; tiles pop in, 40 ms apart | NOAK grid · Skinbell Summer Scoop grid · Skinbell Real Light grid |
 | B08 | 0:42–0:48 | SERVICE 06 · PDP · A+ · WEB · EMAIL / **Marketplace** *& e-com* | Full A+ banner on the left; the five PDP mains pop in beside it | `SkinMiracle_PureGold_marketplace_aplus-01-header` · `…pdp-{cream,gel,kit,serum,toner}-01-main` |
@@ -48,8 +48,8 @@ Nu Skin (B03, B04, B06), Skinbell (B03, B04, B06, B07), Skin Miracle Pure Gold (
 
 ## Sound
 
-A clean, warm 100–110 bpm bed with soft hits on the beat changes. It's mixed so the hall's noise won't swamp it, and so
-it doesn't fight the B05 UGC voices, which are ducked in as the one moment of sync sound. No voice-over: the hall is
+A clean, warm 100–110 bpm bed with soft hits on the beat changes. It's mixed so the hall's noise won't swamp it. All
+source audio is muted, including the B05 UGC voices. No voice-over: the hall is
 too loud and the screen loops.
 
 ## Deliverables
