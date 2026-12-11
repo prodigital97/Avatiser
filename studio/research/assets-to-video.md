@@ -1,5 +1,8 @@
 # Assets to video: commercials from an asset kit, without a still per scene
 
+> **Status: not adopted.** After the 1080p NOAK test the user decided not to use this method going ahead; keep this as
+> research only. Production stays on the still-first pipeline.
+
 *Fourthwave Studio research, Dec 2026. Test case: NOAK Sketch Eyeliner, `studio/projects/noak-sketch-eyeliner/a2v.py`.*
 
 ## Verdict
