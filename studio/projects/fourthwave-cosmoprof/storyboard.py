@@ -149,18 +149,36 @@ B.append(("0:42-0:48", "Marketplace: Pure Gold A+ banner, then the PDP set slidi
 c = fit(vid("IKONIC_Dryer-launch-film_client-supplied.mp4", 5), W, H)
 B.append(("0:48-0:54", "Launch film: IKONIC Dynamite dryer, full screen",
           brand_bar(c, "SERVICE 07", "Launch", "films", full_bleed=True)))
-# B10 end card
-c = canvas(); d = ImageDraw.Draw(c); L = logo("logo-stacked.webp", 520)
-c.paste(L, ((W - L.width) // 2, 70), L)
-d.text((W // 2 - d.textlength("Studio-grade beauty content, ", font=SANS(44, "Light")) // 2 - 40, 560),
-       "Studio-grade beauty content, ", font=SANS(44, "Light"), fill=WHITE)
-x = W // 2 + d.textlength("Studio-grade beauty content, ", font=SANS(44, "Light")) // 2 - 40
-d.text((x, 552), "without the studio.", font=SERIF(52, True), fill=SILVER)
-spaced(d, (W // 2, 650), "FILMS · MODEL CAMPAIGNS · UGC · SOCIAL · MARKETPLACE", SERIF(26), GREY, anchor="m")
-d.rounded_rectangle((W // 2 - 95, 720, W // 2 + 95, 910), radius=10, outline=SILVER, width=3)
-d.text((W // 2, 815), "QR", font=SANS(44, "Medium"), fill=SILVER, anchor="mm")
-spaced(d, (W // 2, 950), "BOOTH [   ]  ·  FOURTHWAVE.STUDIO  ·  +91 [   ]", SERIF(26), WHITE, track=0.18, anchor="m")
-B.append(("0:54-1:00", "End card: logo, line, services, QR, booth, then loop", c))
+# B10 end card: logo + brand line left; call-to-action, WhatsApp QR and number right
+PHONE, WA = "+91 84510 77267", "918451077267"
+WA_TEXT = "Cosmoprof"  # kept to one word: a short URL keeps the QR coarse enough to scan from across the booth
+
+
+def wa_qr(px):
+    """WhatsApp click-to-chat QR, made locally: near-black modules on an off-white tile (plain contrast scans best)."""
+    import qrcode, urllib.parse
+    q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=4, box_size=1)
+    q.add_data(f"https://wa.me/{WA}?text=" + urllib.parse.quote(WA_TEXT)); q.make(fit=True)
+    m = q.make_image(fill_color=BG, back_color=WHITE).convert("RGB")
+    k = px // m.width; return m.resize((m.width * k, m.width * k), Image.NEAREST)
+
+
+c = canvas(); d = ImageDraw.Draw(c); L = logo("logo-stacked.webp", 560)
+c.paste(L, (480 - L.width // 2, 200), L)
+t1, t2 = "Studio-grade beauty content,", "without the studio."
+d.text((480, 680), t1, font=SANS(38, "Light"), fill=WHITE, anchor="mm")
+d.text((480, 736), t2, font=SERIF(46, True), fill=SILVER, anchor="mm")
+d.line((960, 190, 960, 890), fill=(60, 62, 58), width=2)
+X = 1060
+spaced(d, (X, 190), "REACH OUT TO KNOW MORE", SERIF(28), SILVER)
+d.text((X, 236), "Get this", font=SANS(104), fill=WHITE)
+d.text((X, 350), "for your brand.", font=SERIF(112, True), fill=SILVER)
+Q = wa_qr(370); c.paste(Q, (X, 530))
+qx = X + Q.width + 44
+spaced(d, (qx, 590), "CALL OR WHATSAPP", SERIF(26), SILVER)
+d.text((qx, 634), PHONE, font=SANS(48), fill=WHITE)
+d.text((qx, 712), "Scan to chat on WhatsApp", font=SANS(30, "Light"), fill=SILVER)
+B.append(("0:54-1:00", "End card: logo, line, 'Get this for your brand', WhatsApp QR and number, then loop", c))
 
 for i, (_, _, im) in enumerate(B, 1):
     im.save(os.path.join(OUT, f"B{i:02d}.jpg"), quality=90)

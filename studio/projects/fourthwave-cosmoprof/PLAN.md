@@ -40,7 +40,7 @@ carries the lower brand bar: a spaced label, then a title in white sans with a s
 | B07 | 0:36–0:42 | SERVICE 05 · FEED · STORIES · REELS / **Social** *packages* | Three 3×3 profile grids; tiles pop in, 40 ms apart | NOAK grid · Skinbell Summer Scoop grid · Skinbell Real Light grid |
 | B08 | 0:42–0:48 | SERVICE 06 · PDP · A+ · WEB · EMAIL / **Marketplace** *& e-com* | Full A+ banner on the left; the five PDP mains pop in beside it | `SkinMiracle_PureGold_marketplace_aplus-01-header` · `…pdp-{cream,gel,kit,serum,toner}-01-main` |
 | B09 | 0:48–0:54 | SERVICE 07 / **Launch** *films* | Full-screen native 16:9 | `IKONIC_Dryer-launch-film_client-supplied.mp4` (air-stream shot, about 4–10 s) |
-| B10 | 0:54–1:00 | End card | Stacked silver logo, "Studio-grade beauty content, *without the studio.*", the service list in spaced caps, QR, booth and contact; fades to black and loops | Logo ✓ (supplied) · QR and booth (needed) |
+| B10 | 0:54–1:00 | REACH OUT TO KNOW MORE / **Get this** *for your brand.* | Left: the stacked silver logo over "Studio-grade beauty content, *without the studio.*" Right: the call to action, then a WhatsApp QR (370 px, off-white tile) beside CALL OR WHATSAPP · **+91 84510 77267** · "Scan to chat on WhatsApp". Fades to black and loops | Logo ✓ · QR ✓ (opens `wa.me/918451077267` with "Cosmoprof" prefilled, so these leads are easy to spot) |
 
 The hooks beat ("Client: here's one photo") is cut, and its 4 s go to a second set of model-campaign images.
 Every brand appears at least twice: IKONIC (B01, B09), Olivia (B02, B03, B05, B06), NOAK (B03, B04, B06, B07),
@@ -62,8 +62,10 @@ too loud and the screen loops.
 ## Needed from you before the cut
 
 - **Logo:** received (the stacked and horizontal silver versions). An SVG or a high-res transparent PNG would be
-  sharper on a large TV. Still needed: the **booth number**, the **URL or WhatsApp number for the QR**,
-  and the line you want on the end card. "Studio-grade beauty content, without the studio." is a placeholder.
+  sharper on a large TV.
+- **Contact:** call or WhatsApp **+91 84510 77267** only for now. The QR is made locally and tested: OpenCV reads it
+  at a quarter of its on-screen size. fourthwave.co.in can be added under the number, or as a second QR, once the site
+  is ready to send people to. The booth number isn't needed on screen.
 - **Client clearance.** Showing a brand's product at Cosmoprof, where those brands may be on the floor, needs each
   client's OK. Work made without a brief (spec or concept work) should carry a small "Concept work" tag in the corner, and
   a brand that says no is swapped for another set.
