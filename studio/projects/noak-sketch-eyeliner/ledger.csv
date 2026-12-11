@@ -34,3 +34,7 @@ M3-splash-proof,argo,nano-banana-pro,failed,0,1,"403 {'error': {'message': 'insu
 C3-swatch-water,argo,nano-banana-pro,failed,0,0,"403 {'error': {'message': 'insufficient balance', 'type': 'billing_error'}}"
 P2-dark-hero,argo,nano-banana-pro,failed,0,1,"403 {'error': {'message': 'insufficient balance', 'type': 'billing_error'}}"
 A1-hero,argo,happywan,done,0.116,267,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/a2v_out/A1-hero.mp4 (cd098db6-4850-4afd-b84d-f08fad71dc30)
+A1-hero,argo,happywan,done,0.232,154,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/a2v_1080/A1-hero.mp4 (848372a7-3bb6-457e-a0bc-23892309238f)
+A2-uncap,argo,happywan,done,0.348,317,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/a2v_1080/A2-uncap.mp4 (31e9447e-6bca-4ce8-9d10-021b2db8ba90)
+A3-draw,argo,happywan,done,0.348,174,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/a2v_1080/A3-draw.mp4 (f143f53f-5f0c-4b38-b2cd-90684d07d487)
+A4-payoff,argo,happywan,done,0.232,296,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/a2v_1080/A4-payoff.mp4 (60c4f6c3-a64e-41ec-b796-7da6fcc601fe)

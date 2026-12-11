@@ -186,3 +186,21 @@ For comparison, the still-first NOAK film cost $2.18 in MAGI-2 alone, plus about
    - https://molyin.com/guide/wan-3.0
    - https://pixeldojo.ai/guides/wan-3-0-prompting-guide
    - Alibaba Model Studio, Wan 3.0 prompt guide: https://help.aliyun.com/en/model-studio/wan3-video-generation-prompt-guide
+
+## Test 2: all four NOAK shots at 1080p ($1.16)
+
+The full pen frame fixed A1's cropped cap; cropping the marble off the plate removed the dark strip.
+- **A1-hero: partial.** The wordmark, loop logo and full-pen framing hold. Small black square tabs float on the barrel
+  edges in every frame, probably from the black stripe in the label-macro reference. Fix: drop `label` from A1's refs
+  (the capped packshot already carries the label), or crop the stripe out of that card.
+- **A2-uncap: strong.** The cap lifts, the felt tip shows real fibres, and the ink bead forms as written. The lifting
+  cap briefly shows invented, mirrored "NA" printing; start the edit after the cap leaves the frame (~0.6 s), or
+  add a cap-only reference card.
+- **A3-draw: good.** Correct grip, the tip stays on the outer lash line, and the wing reads clean. The barrel text
+  under her fingers garbles ("NOP…"); it is soft and small, so a composite fix is optional.
+- **A4-payoff: half.** Ignoring "no product in frame", it opened with the pen drawing the inner corner near the nose,
+  then drops it for a strong eyes-open payoff in the last ~0.8 s. Only that tail is usable. Fix: no `uncapped`
+  anywhere in the request, "both hands rest out of frame; the liner is already finished", and nothing from the
+  application shot in the wording.
+- Takeaway: each reference image leaks its marks into the shot. A card for one subject must carry nothing else, and
+  every shot gets only the cards it needs.
