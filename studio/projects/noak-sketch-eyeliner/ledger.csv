@@ -33,3 +33,4 @@ M1-hero-pen,argo,nano-banana-pro,done,0.03,50,/tmp/claude-0/-home-user-Avatiser/
 M3-splash-proof,argo,nano-banana-pro,failed,0,1,"403 {'error': {'message': 'insufficient balance', 'type': 'billing_error'}}"
 C3-swatch-water,argo,nano-banana-pro,failed,0,0,"403 {'error': {'message': 'insufficient balance', 'type': 'billing_error'}}"
 P2-dark-hero,argo,nano-banana-pro,failed,0,1,"403 {'error': {'message': 'insufficient balance', 'type': 'billing_error'}}"
+A1-hero,argo,happywan,done,0.116,267,/tmp/claude-0/-home-user-Avatiser/0142f6be-9255-51ed-bd7e-0ef1b575d0ee/scratchpad/noak/a2v_out/A1-hero.mp4 (cd098db6-4850-4afd-b84d-f08fad71dc30)

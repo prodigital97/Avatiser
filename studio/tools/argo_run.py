@@ -4,6 +4,7 @@
   python3 studio/tools/argo_run.py JOBS.json OUT_DIR [--ledger studio/projects/<slug>/ledger.csv]
   python3 studio/tools/argo_run.py --balance
   python3 studio/tools/argo_run.py --upload FILE [--model magi-2]   # prints a media_url (free, 7 days)
+  python3 studio/tools/argo_run.py JOBS.json --estimate [--only a,b]  # cost of the listed jobs, no spend
 
 JOBS.json is a list of {"label": ..., "kind": "image"|"video", "body": {...}}.
 - image: POST /v1/images/edits. body has model, prompt, aspect_ratio, resolution and
@@ -11,7 +12,9 @@ JOBS.json is a list of {"label": ..., "kind": "image"|"video", "body": {...}}.
   Without files/images it goes to /v1/images/generations. Saves OUT_DIR/<label>.png.
 - video: POST /v1/videos/generations with body as JSON. Any reference_images entry given as
   {"file": path} is uploaded first. Polls until done, saves OUT_DIR/<label>.mp4.
-Pricing (Dec 2026): seedream-5.5 2K $0.0175 + $0.004 per reference; magi-2 $0.068 per second.
+Pricing (Dec 2026): seedream-5.5 2K $0.0175 + $0.004 per reference; magi-2 $0.068 per second;
+happywan $0.029/0.058/0.116 per second at 480p/720p/1080p, reference images and audio free, reference videos billed
+by their length at the same rate (see studio/research/assets-to-video.md).
 """
 import base64, csv, json, mimetypes, os, sys, time, urllib.request, urllib.error, uuid
 from concurrent.futures import ThreadPoolExecutor
@@ -25,7 +28,19 @@ PRICE = {"seedream-5.5": {"1k": 0.01, "2k": 0.0175, "ref": 0.004},
          "kling-3.0": {"720p": 0.1134, "1080p": 0.1512, "4k": 0.378},
          "kling-4.0": {"720p": 0.1256, "1080p": 0.188},
          "wan-3": {"480p": 0.029, "720p": 0.058, "1080p": 0.116},
-         "happywan": {"480p": 0.029, "720p": 0.058, "1080p": 0.116}}
+         "happywan": {"480p": 0.029, "720p": 0.058, "1080p": 0.116},
+         "happywan-prime": {"480p": 0.054054, "720p": 0.108108, "1080p": 0.216216}}
+
+
+def estimate(job):
+    """Expected USD for one job before it runs (video: per output second plus reference-video seconds, which you
+    state as "seconds" on each reference_videos entry; images: per image plus references)."""
+    b = job["body"]; p = PRICE.get(b.get("model"), {})
+    if job["kind"] == "video":
+        secs = b.get("duration", 5) + sum(e.get("seconds", 0) for e in b.get("reference_videos", []))
+        return secs * p.get(b.get("resolution", "720p"), p.get("sec", 0))
+    nref = len(b.get("files") or b.get("images") or [])
+    return p.get(b.get("resolution", "2k"), 0) + nref * p.get("ref", 0)
 
 
 def req(method, url, data=None, headers=None, timeout=600):
@@ -111,6 +126,7 @@ def run_video(job, out):
     b = json.loads(json.dumps(job["body"]))
     for key in ("reference_images", "reference_videos", "reference_audios"):
         for e in b.get(key, []):
+            e.pop("seconds", None); e.pop("role", None)  # planning notes, not API fields
             if "file" in e:
                 e["url"] = upload(e.pop("file"), b["model"])
     for key in ("start_image", "end_image"):  # first/last frame models (Kling): {"file": local} -> {"url": media_url}
@@ -145,10 +161,18 @@ def main():
     if "--upload" in a:
         f = a[a.index("--upload") + 1]; m = a[a.index("--model") + 1] if "--model" in a else "magi-2"
         print(upload(f, m)); return
-    jobs = json.load(open(a[0])); out = a[1]; os.makedirs(out, exist_ok=True)
+    jobs = json.load(open(a[0]))
     led = a[a.index("--ledger") + 1] if "--ledger" in a else None
     only = a[a.index("--only") + 1].split(",") if "--only" in a else None
     if only: jobs = [j for j in jobs if j["label"] in only]
+    if "--estimate" in a:
+        tot = 0
+        for j in jobs:
+            c = estimate(j); tot += c
+            print(f"{j['label']}: {j['body']['model']} {j['body'].get('resolution', '')} "
+                  f"{j['body'].get('duration', '')}s ${c:.4f}")
+        print(f"total ${tot:.4f} · balance {balance().get('available')}"); return
+    out = a[1]; os.makedirs(out, exist_ok=True)
     print("balance before:", balance().get("available"))
     def one(j):
         try:
