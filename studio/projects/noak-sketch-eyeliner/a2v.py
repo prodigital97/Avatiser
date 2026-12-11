@@ -65,9 +65,11 @@ def locks(refs):
 
 SHOTS = [
     ("A1-hero", 2, ["capped", "label", "plate"],
-     "100mm macro on a slider, f/4. The capped pen stands upright, its NOAK wordmark and label facing camera, resting "
-     "against a soft fold of the ivory satin, the warm sweep falling off behind. Camera: one slow push-in toward the "
-     "barrel; a soft highlight travels down the rose-gold metal as the camera moves. The pen does not move."),
+     "100mm macro on a slider, f/5.6. The capped pen stands upright, its NOAK wordmark and label facing camera, resting "
+     "against a soft fold of the ivory satin, the warm sweep falling off behind. Opening frame: the whole pen is in "
+     "frame, from the rounded top of the cap to its base, with clear ivory headroom above the cap. Camera: one slow "
+     "push-in toward the barrel that ends with the cap top still in frame; a soft highlight travels down the "
+     "rose-gold metal as the camera moves. The pen does not move. Only ivory satin below the pen, no dark surface."),
     ("A2-uncap", 3, ["uncapped", "tip", "capped", "plate"],
      "100mm macro, locked off, f/5.6, 120 fps slow motion, over the ivory satin. Beat 1, 0 to 1.2 seconds: the cap "
      "of the upright pen lifts straight up and out of frame on its own, as in a levitating product film, revealing "
