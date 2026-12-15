@@ -1,0 +1,87 @@
+# Fourthwave social: hook reels
+
+Hook-led reels for Fourthwave Studio's own Instagram. Each one opens on a real-feeling moment, then cuts to the campaign
+we made, then ends on the Fourthwave card. The format comes from two reference reels (DeugeM6JHQJ, Defdb3eIoWN): about
+2 s of handheld in-store pickup under a caption, then 6–7 campaign stills cut on a ~0.55 s pulse. We use the concept,
+not their footage, captions or products.
+
+## Hook 01: "Found it in-store. Gave it a campaign." (NOAK Sketch Eyeliner), test, 15 Dec 2026
+
+**Output:** `Fourthwave-Hook01-InStore-NOAK.mp4`. Specs: 1080x1920, 30 fps, 7.4 s, -14.6 LUFS.
+
+| Time | Beat | Source |
+|---|---|---|
+| 0.0–2.3 s | Phone-POV hand pinches a NOAK pen out of a tester stand and lifts it to camera. Caption "Found it *in-store.*" | MAGI-2 clip, window 0.2–2.5 s |
+| 2.3–5.6 s | 6 approved NOAK stills × 0.55 s (hero, tip macro, tilt-float, draw, eye macro, mist portrait), slow push-in. Caption "Gave it a *campaign.*" | NOAK campaign (Dec 2026) |
+| 5.6–7.4 s | End card: stacked logo, "Studio-grade beauty content, *without the studio.*", "Get this for your brand", WhatsApp +91 84510 77267 | Fourthwave theme (Cosmoprof film) |
+
+**Sound:**
+- NOAK music bed at -15 dB.
+- Pen click as it frees from the stand (0.55 s).
+- whoosh2 and hit into the montage.
+- Shutter on each still cut.
+- Logo sting on the end card.
+- All effects are earshot renders from the SFX sampler.
+
+### Pipeline and what each step did
+
+1. **Soul 2.0 (Higgsfield, `soul_2`, 9:16, 2k).**
+   - Rendered 4 frames: 2 start, 2 end. The pen is a stand-in described physically, with no label.
+   - Job ids:
+     - start_a `6ea44b25-f0f3-4aff-883a-9bbcede08006` (used)
+     - start_b `98d99958-a900-4d48-9134-d51b2f1c0ce9`
+     - end_a `9506a762-3e73-4419-bc0d-8cae68fc107e`
+     - end_b `35789b8c-bfd5-468f-8981-49fdf1241a39`
+   - All four look like real phone photos. Each one invents a different store, though, so two Soul frames can't serve as
+     start and end frames of one clip. Only start_a was used.
+   - Higgsfield "cinema" was not used: CLAUDE.md limits Higgsfield to Soul 2.0.
+2. **Seedream 5.5 swap (ArgoLink).** `jobs/jobs_swap.json`: @image_1 start_a, @image_2 the 3-panel NOAK sheet.
+   - All four stand-ins became the real pen in one pass.
+   - The NOAK wordmark, looping motif, thin black bands and SKETCH EYELINER are correct.
+   - The hand, store, light and grain are kept.
+   - No Nano Banana lock was needed.
+3. **End frame from the swapped start (Seedream 5.5).**
+   - `jobs/jobs_end.json`, framed as "the same moment later", only lifted the pen about 1 cm. Rejected.
+   - `jobs/jobs_end2.json` describes the full new composition instead (pen lifted to camera, 3 pens left in the stand,
+     same store as @image_1). This worked, with the label crisp.
+   - Lesson: for a start→end pair, build the end frame from the swapped start rather than from a second Soul render.
+     Write it as a whole new composition, or Seedream barely moves anything.
+4. **MAGI-2 (ArgoLink), 1080p, 9:16, 4 s (the minimum).** Start and end frames as reference images.
+   - Planned edit window 0.3–2.7 s; used 0.2–2.5 s.
+   - Job `00c9f172-c529-4486-8612-2103bea991f7`, 813 s to render.
+   - Motion: pinch, lift, slight phone tilt, hold. The label stays readable through the lift, with no morphing or
+     extra pens.
+5. **Edit.** `hook.py` (captions, montage, end card, SFX mix).
+   - No grade on the opener on purpose: the raw phone look against the polished stills is the hook.
+
+```
+python3 hook.py CLIP STILLS_DIR BRAND_DIR SFX_DIR MUSIC OUT_DIR --in 0.2 --out 2.5
+```
+
+### Cost
+
+| Step | Spend |
+|---|---|
+| Soul 2.0, 4 frames | 0.48 credits (Higgsfield 87.22 → 86.74) |
+| Seedream 5.5, 3 edits | $0.0765 |
+| MAGI-2, 4 s at 1080p | $0.272 |
+| **Total** | **$0.35 ArgoLink + 0.48 credits** (ArgoLink $2.68 → $2.33) |
+
+The full spend is in `ledger.csv`.
+
+### Repeat for another product (about $0.33 + 0.24 credits)
+
+1. Render 2 Soul start frames with a physical stand-in.
+2. Pick one, then run 1 Seedream swap.
+3. Run 1 Seedream end frame, written as a new composition.
+4. Render 1 MAGI-2 clip at 4 s.
+5. Re-run `hook.py` with that brand's approved stills.
+
+## Next hooks
+
+1. **"They sent us one photo."** A WhatsApp-style chat screenshot with one flat phone photo of a product, then
+   whip-cuts into the campaign stills and film. Sells the speed and the low input.
+2. **"Shelf vs. shoot" split.** The store pickup clip on the left half and the matching campaign still on the right, swapping
+   every 0.55 s. Same Soul → Seedream → MAGI opener, no extra generation beyond the opener.
+3. **"Which one is real?"** Two near-identical frames (a Soul phone photo and our campaign still) with a poll sticker,
+   then the reveal. Built for comments and shares; reuses existing stills.

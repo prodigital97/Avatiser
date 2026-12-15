@@ -1,0 +1,5 @@
+label,provider,model,status,usd,seconds,info
+start_swap,argo,seedream-5.5,done,0.0255,33,swap/start_swap.png
+end_swap,argo,seedream-5.5,done,0.0255,28,swap/end_swap.png
+end_swap2,argo,seedream-5.5,done,0.0255,34,swap/end_swap2.png
+pickup,argo,magi-2,done,0.272,813,clip/pickup.mp4 (00c9f172-c529-4486-8612-2103bea991f7)
