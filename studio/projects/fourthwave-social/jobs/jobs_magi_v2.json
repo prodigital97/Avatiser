@@ -1,0 +1,22 @@
+[
+ {
+  "label": "pickup_v2",
+  "kind": "video",
+  "body": {
+   "model": "magi-2",
+   "duration": 4,
+   "resolution": "1080p",
+   "aspect_ratio": "9:16",
+   "generate_audio": false,
+   "prompt": "Reference image 1 is the first frame and reference image 2 is the last frame: open exactly on image 1 and end exactly on image 2, same store, light and colours. Candid handheld iPhone POV clip in a bright beauty store. Beats: 0 to 1 s, her fingers close around the far-right rose-gold pen in the clear acrylic stand on the glass shelf; 1 to 2.5 s, she lifts it straight up out of its slot in one smooth confident motion and the phone tilts up slightly with natural handheld sway, following the pen; 2.5 to 4 s, she holds the pen up toward the lens, tilted slightly, label facing camera, with a tiny settling wobble. The other three pens stay standing in the stand. Product lock: the only pen that moves is the NOAK Sketch Eyeliner exactly as in both frames: slim polished champagne rose-gold barrel about 13 cm long and 1.2 cm thick, shorter than her hand from wrist to fingertip, thin black bands, white NOAK wordmark, looping line motif and SKETCH EYELINER printing that stay sharp, unchanged and readable; the pen never changes size, shape or colour; no extra pens appear. The hand keeps five fingers, natural nails and the thin gold ring. Real phone footage feel, natural motion blur on the lift, no morphing, no flicker, no cuts, no text, captions or watermarks other than the pen's own printing.",
+   "reference_images": [
+    {
+     "file": "$SCRATCH/fws/swap2/start_swap_v2.png"
+    },
+    {
+     "file": "$SCRATCH/fws/swap2/end_v3.png"
+    }
+   ]
+  }
+ }
+]

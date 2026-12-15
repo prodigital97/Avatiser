@@ -1,0 +1,17 @@
+[
+ {
+  "label": "end_v3",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/fws/swap2/start_swap_v2.png",
+    "$SCRATCH/noak/refs/pack.jpg"
+   ],
+   "prompt": "A new vertical phone photo taken in the same store as @image_1, with a new composition. Foreground, centre of the frame, close to the lens: the same right hand from @image_1 (warm medium-tan skin, natural short nails, the thin gold ring, knuckle creases) holds ONE capped eyeliner pen lifted up toward the camera, upright and tilted about 10 degrees, pinched between thumb and index finger around its lower third, the printing facing the camera, sharp and in focus. The pen spans from about 30 percent to 65 percent of the frame height and the hand fills the lower right of the frame. Background, out of focus with soft bokeh, lower in the frame: the glass shelf and clear acrylic stand from @image_1 with three NOAK pens still standing and one empty slot; behind them the same copper-capped bottles, blush-pink tubes and store lights from @image_1. The pen is exactly as in @image_2: polished champagne rose-gold metal barrel, a thin black band where the cap meets the body and another near the base, the white serif NOAK wordmark printed vertically along the barrel, the thin white looping line motif on the cap, small white capitals SKETCH EYELINER near the base, copied exactly from @image_2. STRICT PRODUCT SCALE LOCK: the pen is a compact eyeliner pen about 13 cm long and 1.2 cm thick, about eleven times as long as it is wide, a little longer than her index finger and clearly shorter than her hand from wrist to fingertip; it looks larger only because it is near the lens, and the hand grows by the same amount; it never stretches or gets thinner. Same store light, colours and phone-camera grain as @image_1. No other text, logos or watermarks."
+  }
+ }
+]

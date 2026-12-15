@@ -1,0 +1,17 @@
+[
+ {
+  "label": "start_swap_v2",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/fws/soul2/start_c.png",
+    "$SCRATCH/noak/refs/pack.jpg"
+   ],
+   "prompt": "Edit @image_1. Replace only the four pens standing in the clear acrylic stand with four identical copies of the real eyeliner pen in @image_2, each standing upright in exactly the same slot and position, capped, with no exposed black tips; the far-right pen is still held between the hand's thumb and index finger exactly as before. The pen is exactly as in @image_2: a capped cylindrical liquid eyeliner pen with a polished champagne rose-gold metallic barrel, a thin black band where the cap meets the body and another thin black band near the base, the white serif NOAK wordmark printed vertically along the barrel facing the camera, a thin white looping line motif near the top of the cap, and small white capitals SKETCH EYELINER near the base, copied exactly from @image_2. STRICT PRODUCT SCALE LOCK: each pen is a compact eyeliner pen about 13 cm long and 1.2 cm thick, about eleven times as long as it is wide, exactly the same height as the pens standing in @image_1 and never taller; shorter than her hand from wrist to fingertip; the pens never grow, stretch or get thinner. Keep 100% of everything else in @image_1 unchanged: the hand, its skin texture, knuckle creases, nails and gold ring, the shelf, the acrylic stand, the copper-capped bottles and the out-of-focus store behind, the light, the colours, the phone-camera grain and the framing. No other text, logos or watermarks."
+  }
+ }
+]
