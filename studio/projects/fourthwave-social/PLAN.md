@@ -85,3 +85,22 @@ The full spend is in `ledger.csv`.
    every 0.55 s. Same Soul → Seedream → MAGI opener, no extra generation beyond the opener.
 3. **"Which one is real?"** Two near-identical frames (a Soul phone photo and our campaign still) with a poll sticker,
    then the reveal. Built for comments and shares; reuses existing stills.
+
+## v2: pen scale fix (15 Dec)
+
+The client flagged that the pen looked too long in the Soul frame: about 17–18 cm against the hand, when the real
+pen is about 13–14 cm.
+- **Cause:** the Soul prompt said "like a slim fine-liner", which made the pens long and thin. The swap prompt then
+  said "about as long as the hand from wrist to fingertip", which is wrong for this pen and locked the error in.
+- **Fix:** tie the size to the hand. "About 13 cm long and 1.2 cm thick, about eleven times as long as it is wide, a
+  little longer than her index finger and clearly shorter than her hand from wrist to fingertip; standing in the
+  stand, the pen top reaches about her middle knuckles."
+- **Soul 2.0:** 2 new start frames, `cd917105-6a16-4ae3-9398-46e9af0c547c` (used) and
+  `576faa34-ba6f-460b-a581-dd73b03831cd`. 0.24 credits (86.74 → 86.50).
+- **Seedream 5.5:** `jobs/jobs_swap_v2.json` and `jobs/jobs_end3.json`, $0.051. Both worked first try.
+- **MAGI-2:** `jobs/jobs_magi_v2.json`, 4 s, job `89939e46-1398-40cd-aa03-cbf256c9fe4f`, $0.272, 816 s. Edit
+  window 0.5–2.6 s; the first 0.5 s is a slow hand drift.
+- **Output:** `Fourthwave-Hook01-InStore-NOAK-v2.mp4`, 7.1 s, -14.8 LUFS, peak -0.2 dBFS. ArgoLink balance now
+  $2.01.
+- **Rule for future prompts:** never call a product "slim"; give its length against the hand and its
+  length-to-width ratio.
