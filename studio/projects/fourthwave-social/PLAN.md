@@ -104,3 +104,26 @@ pen is about 13–14 cm.
   $2.01.
 - **Rule for future prompts:** never call a product "slim"; give its length against the hand and its
   length-to-width ratio.
+
+## v3: house hook music (16 Dec)
+
+The client asked for the music from the two hook reference reels on this and all later hooks.
+- **Same track:** DeugeM6JHQJ and Defdb3eIoWN use the same track (waveform correlation 0.99). DeugeM6JHQJ starts
+  0.533 s further into the song.
+- **Bed:** `fw_hook_bed.wav` (7.12 s), made by stitching the two. It isn't committed, because it's a third-party
+  track; rebuild it from the reference downloads:
+  ```
+  ffmpeg -i Defdb3eIoWN.mp4 -vn -ac 2 -ar 48000 B.wav; ffmpeg -i DeugeM6JHQJ.mp4 -vn -ac 2 -ar 48000 A.wav
+  ffmpeg -i B.wav -ss 6.272 -i A.wav -filter_complex "[0:a]atrim=0:6.805[a];[1:a]asetpts=PTS-STARTPTS[b];[a][b]acrossfade=d=0.03" fw_hook_bed.wav
+  ```
+- **Tempo:** 112.5 BPM, so the beat is 0.533 s. The first beat is at 0.11 s and the drop at about 2.78 s.
+- **Cut to the beat:** a 2.243 s opener, 6 stills at 0.533 s, and the end card on the beat at 5.44 s.
+- **House settings for every hook from now on:**
+  ```
+  python3 hook.py CLIP STILLS_DIR BRAND_DIR SFX_DIR fw_hook_bed.wav OUT --in <t> --out <t+2.243> \
+    --pulse 0.5333 --music-db -1 --fx-db -7 --stills-list a,b,c,d,e,f --name <file>.mp4
+  ```
+  Then apply -2.2 dB to land at about -14 LUFS, as the references do.
+- **Posting:** this is someone else's track. On Instagram, add it from the in-app audio library if it's listed there,
+  or post knowing Meta may mute or limit the reel. For paid ads, swap in a licensed track.
+- **Output:** `Fourthwave-Hook01-InStore-NOAK-v3.mp4`, 7.12 s, -14.1 LUFS.

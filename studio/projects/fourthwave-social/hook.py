@@ -15,13 +15,19 @@ for k in ("clip", "stills", "brand", "sfx", "music", "out"): p.add_argument(k)
 p.add_argument("--in", dest="t_in", type=float, default=0.3)
 p.add_argument("--out", dest="t_out", type=float, default=2.7)
 p.add_argument("--speed", type=float, default=1.0, help="opener speed factor (>1 = faster)")
+p.add_argument("--pulse", type=float, default=0.55, help="seconds per still; set to the music's beat period")
+p.add_argument("--music-db", type=float, default=-15, help="bed level; ~-1 for a full-mix track such as the Fourthwave hook bed")
+p.add_argument("--fx-db", type=float, default=0, help="offset added to every effect level")
+p.add_argument("--stills-list", default="02-S01a-hero,03-S03-tip-macro,05-S07-tilt-float,09-S08-draw,10-S11-eye-macro,11-S10-mist-portrait",
+               help="comma-separated still names (without .jpg) in STILLS_DIR")
+p.add_argument("--name", default="Fourthwave-Hook01-InStore-NOAK.mp4")
 a = p.parse_args()
 os.makedirs(a.out, exist_ok=True)
-W, H, FPS, PULSE = 1080, 1920, 30, 0.55
+W, H, FPS, PULSE = 1080, 1920, 30, a.pulse
 BG, WHITE, SILVER = (14, 15, 10), (236, 237, 232), (147, 151, 156)
 SANS = lambda s, w="SemiBold": ImageFont.truetype(f"/usr/share/fonts/opentype/inter/InterDisplay-{w}.otf", s)
 SERIF = lambda s: ImageFont.truetype("/usr/share/fonts/truetype/crosextra/Caladea-Italic.ttf", s)
-STILLS = ["02-S01a-hero", "03-S03-tip-macro", "05-S07-tilt-float", "09-S08-draw", "10-S11-eye-macro", "11-S10-mist-portrait"]
+STILLS = a.stills_list.split(",")
 O = lambda n: os.path.abspath(os.path.join(a.out, n))
 
 
@@ -78,12 +84,12 @@ fx = [("whoosh2", t_m - 0.12, -4), ("hit", t_m, -6), ("logo", t_m + len(STILLS) 
 fx += [("shutter", t_m + i * PULSE, -9) for i in range(1, len(STILLS))]
 fx += [("cap", max(0.0, 0.55 / a.speed), -10)]  # the pen clicking free of the stand
 ins = ["-i", a.music] + sum((["-i", os.path.join(a.sfx, f"{n}.wav")] for n, _, _ in fx), [])
-fg = [f"[0:a]atrim=0:{T},volume=-15dB,afade=t=in:d=0.3,afade=t=out:st={T-0.6}:d=0.6[bed]"]
+fg = [f"[0:a]atrim=0:{T},volume={a.music_db}dB,afade=t=in:d=0.05,afade=t=out:st={T-0.6}:d=0.6[bed]"]
 for i, (n, t, db) in enumerate(fx, 1):
-    fg.append(f"[{i}:a]volume={db}dB,adelay={int(t*1000)}|{int(t*1000)}[f{i}]")
+    fg.append(f"[{i}:a]volume={db + a.fx_db}dB,adelay={int(t*1000)}|{int(t*1000)}[f{i}]")
 fg.append("[bed]" + "".join(f"[f{i}]" for i in range(1, len(fx) + 1)) +
           f"amix=inputs={len(fx)+1}:normalize=0,atrim=0:{T},loudnorm=I=-12.8:TP=-1.0:LRA=9,alimiter=limit=0.85:level=false[aout]")
 run(ins + ["-filter_complex", ";".join(fg), "-map", "[aout]", "-ar", "48000", "-c:a", "pcm_s16le", O("mix.wav")])
 run(["-i", O("video.mp4"), "-i", O("mix.wav"), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k",
-     "-shortest", "-movflags", "+faststart", O("Fourthwave-Hook01-InStore-NOAK.mp4")])
-print(O("Fourthwave-Hook01-InStore-NOAK.mp4"), f"{T:.2f}s")
+     "-shortest", "-movflags", "+faststart", O(a.name)])
+print(O(a.name), f"{T:.2f}s")
