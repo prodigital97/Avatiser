@@ -1,0 +1,125 @@
+[
+ {
+  "label": "anna_h1_swap",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/fws/anna/dl/anna_h1.png",
+    "$SCRATCH/fws/hooks/dl/sb_pack.jpg"
+   ],
+   "prompt": "Edit @image_1. Replace only the white pump bottle in her raised hand with the real sunscreen bottle in @image_2, held in exactly the same grip, position and angle, label facing the camera. The bottle is exactly as in @image_2: the Skinbell UltraSmart sunscreen airless pump bottle, a sunny orange-yellow cylinder with a translucent amber-orange overcap, a thin gold-outlined label panel on the front with the dark SkinBell wordmark, ULTRASMART and SPF 50+ PA+++ lines, the round DERMATOLOGICALLY TESTED badge and 50 g / 1.76 oz. at the bottom, copied exactly from @image_2. STRICT PRODUCT SCALE LOCK: the bottle is about 13 cm tall and 3.5 cm wide, under four times as tall as it is wide, shorter than her hand from wrist to fingertip; it never grows, stretches or gets thinner. The bottles on the shelves behind stay as they are. Keep 100% of everything else in @image_1 unchanged: her face and identity, expression, eyes, skin texture and pores, hair, hands, fingers and nails, clothing and jewellery, the setting, the light, the colours, the phone-camera grain and the framing. No other text, logos or watermarks."
+  }
+ },
+ {
+  "label": "anna_h2_swap",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/fws/anna/dl/anna_h2.png",
+    "$SCRATCH/noak/refs/pack.jpg"
+   ],
+   "prompt": "Edit @image_1. Replace only the small amber dropper bottle held up beside her cheek with the real eyeliner pen in @image_2, held upright between her thumb and fingertips at the same spot beside her cheek, capped, wordmark facing the mirror. The pen is exactly as in @image_2: a capped cylindrical liquid eyeliner pen with a polished champagne rose-gold metallic barrel, a thin black band where the cap meets the body and another near the base, the white serif NOAK wordmark printed vertically along the barrel, a thin white looping line motif near the top of the cap, and small white capitals SKETCH EYELINER near the base, copied exactly from @image_2. STRICT PRODUCT SCALE LOCK: the pen is about 13 cm long and 1.2 cm thick, about eleven times as long as it is wide, a little shorter than her hand from wrist to fingertip; it never grows, stretches or gets thicker. The phone in her other hand stays exactly as it is. Keep 100% of everything else in @image_1 unchanged: her face and identity, expression, eyes, skin texture and pores, hair, hands, fingers and nails, clothing and jewellery, the setting, the light, the colours, the phone-camera grain and the framing. No other text, logos or watermarks."
+  }
+ },
+ {
+  "label": "anna_h3_swap",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/fws/anna/dl/anna_h3.png",
+    "$SCRATCH/fws/anna/refs/wall_prints.jpg",
+    "$SCRATCH/fws/anna/refs/gyk_pack.jpg",
+    "$SCRATCH/fws/hooks/dl/sb_pack.jpg"
+   ],
+   "prompt": "Edit @image_1. Three changes only. First, replace the printed photos pinned on the wall above the desk with the nine printed campaign photographs in @image_2, pinned in the same loose grid in the same place and perspective, as glossy photo prints with slightly curled corners and small pins, lit by the same desk lamp; copy each photo's content exactly from @image_2 and add no other lettering. Second, replace the small cream jar on the desk with the real jar in @image_3, closed with its white screw lid on: a clear bright-blue jar full of pale blue boba pearls, the GYK logo and HBC on the front; about 7 cm across and 6 cm tall, the same size as the jar it replaces. Third, replace the white pump bottle on the desk with the real sunscreen bottle in @image_4: the Skinbell UltraSmart sunscreen airless pump bottle, a sunny orange-yellow cylinder with a translucent amber-orange overcap, a thin gold-outlined label panel on the front with the dark SkinBell wordmark, ULTRASMART and SPF 50+ PA+++ lines, the round DERMATOLOGICALLY TESTED badge and 50 g / 1.76 oz. at the bottom, copied exactly from @image_4; about 13 cm tall and 3.5 cm wide, standing upright where the old bottle stood. The laptop and its screen stay exactly as they are. Keep 100% of everything else in @image_1 unchanged: her face and identity, expression, eyes, skin texture and pores, hair, hands, fingers and nails, clothing and jewellery, the setting, the light, the colours, the phone-camera grain and the framing. No other text, logos or watermarks."
+  }
+ },
+ {
+  "label": "anna_h4_swap",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/fws/anna/dl/anna_h4.png",
+    "$SCRATCH/fws/anna/refs/gyk_pack.jpg"
+   ],
+   "prompt": "Edit @image_1. Replace only the frosted jar with the gold lid that she holds at her mouth with the real jar in @image_2, closed with its white screw lid on, held in exactly the same fingers, position and angle, front label facing the camera. The jar is exactly as in @image_2: a clear bright-blue glass-look jar filled with pale blue boba pearls in clear gel, a smooth white screw lid, the white GYK logo, HYDRATING BOBA CREAM and large white HBC lettering on the front, copied exactly from @image_2. STRICT PRODUCT SCALE LOCK: the jar is about 7 cm across and 6 cm tall, held between thumb and fingertips, no wider than her palm; it looks large only because it is near the lens and never grows beyond the size of the jar it replaces. Keep 100% of everything else in @image_1 unchanged: her face and identity, expression, eyes, skin texture and pores, hair, hands, fingers and nails, clothing and jewellery, the setting, the light, the colours, the phone-camera grain and the framing. No other text, logos or watermarks."
+  }
+ },
+ {
+  "label": "anna_h5_swap",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/fws/anna/dl/anna_h5.png",
+    "$SCRATCH/fws/anna/refs/ol_pack.jpg"
+   ],
+   "prompt": "Edit @image_1. Replace only the two orange squeeze tubes, the one in her raised hand and the one lying on the bed, with the real sunscreen tube in @image_2, each in exactly the same position and angle, the one in her hand held in the same grip with its front facing the camera. The tube is exactly as in @image_2: a turquoise squeeze tube with an orange flip cap, the white Olivia script wordmark, an orange ULTRA PROTECT + band, SUNSCREEN With Chamomile & Licorice, a chamomile daisy illustration and a round SPF 40 badge, copied exactly from @image_2. STRICT PRODUCT SCALE LOCK: the tube is about 13 cm long and 4 cm wide, about the length of her hand from wrist to fingertip; it never grows or stretches. The other products, boxes and tissue on the bed stay as they are. Keep 100% of everything else in @image_1 unchanged: her face and identity, expression, eyes, skin texture and pores, hair, hands, fingers and nails, clothing and jewellery, the setting, the light, the colours, the phone-camera grain and the framing. No other text, logos or watermarks."
+  }
+ },
+ {
+  "label": "anna_h6_swap",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/fws/anna/dl/anna_h6.png",
+    "$SCRATCH/fws/hooks/dl/nu_pack.png"
+   ],
+   "prompt": "Edit @image_1. Replace only the small teal bottle in her fist with the real serum bottle in @image_2, in exactly the same grip, position and angle, front facing the camera, pump top showing above her thumb. The bottle is exactly as in @image_2: the Nu Skin Vitamin C Serum airless pump, a matte teal-blue cylinder body with a frosted translucent pale overcap, the white NU SKIN wordmark near the top of the teal body, small white Vitamin C Serum text below it and the small round white emblem near the base, copied exactly from @image_2. STRICT PRODUCT SCALE LOCK: the bottle is small, about 9 cm tall and 2.8 cm wide, about three times as tall as it is wide, as long as her index finger; it never grows, stretches or gets thinner. Her finger stays pressed to her lips. Keep 100% of everything else in @image_1 unchanged: her face and identity, expression, eyes, skin texture and pores, hair, hands, fingers and nails, clothing and jewellery, the setting, the light, the colours, the phone-camera grain and the framing. No other text, logos or watermarks."
+  }
+ },
+ {
+  "label": "anna_h7_swap",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/fws/anna/dl/anna_h7.png",
+    "$SCRATCH/fws/anna/refs/sm_pack.jpg"
+   ],
+   "prompt": "Edit @image_1. Replace only the white pump bottle in her hand at her collarbone with the real serum bottle in @image_2, in exactly the same grip, position and angle, front facing the camera. The bottle is exactly as in @image_2: a cylindrical airless serum bottle with a brushed gold metallic overcap with thin white rings and a gold base, a clear middle window showing golden serum full of gold flakes, the small Skin Miracle logo, PURE GOLD SERUM and 30ml on the window, copied exactly from @image_2. STRICT PRODUCT SCALE LOCK: the bottle is about 11 cm tall and 3.5 cm wide, about three times as tall as it is wide, shorter than her hand, about half her face height; it never grows or stretches. The serum dot on her cheekbone and her pointing finger stay exactly as they are. Keep 100% of everything else in @image_1 unchanged: her face and identity, expression, eyes, skin texture and pores, hair, hands, fingers and nails, clothing and jewellery, the setting, the light, the colours, the phone-camera grain and the framing. No other text, logos or watermarks."
+  }
+ },
+ {
+  "label": "anna_h8_swap",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/fws/anna/dl/anna_h8.png",
+    "$SCRATCH/fws/hooks/dl/sb_pack.jpg",
+    "$SCRATCH/fws/anna/refs/screen_still.jpg"
+   ],
+   "prompt": "Edit @image_1. Two changes only. First, replace the orange bottle standing on the marble table with the real sunscreen bottle in @image_2, standing upright in the same spot, label facing the camera: the Skinbell UltraSmart sunscreen airless pump bottle, a sunny orange-yellow cylinder with a translucent amber-orange overcap, a thin gold-outlined label panel on the front with the dark SkinBell wordmark, ULTRASMART and SPF 50+ PA+++ lines, the round DERMATOLOGICALLY TESTED badge and 50 g / 1.76 oz. at the bottom, copied exactly from @image_2. STRICT PRODUCT SCALE LOCK: it is about 13 cm tall and 3.5 cm wide, clearly shorter than the iced coffee glass beside it; it never grows. Second, replace the photo on the phone screen with the photograph in @image_3, filling the screen edge to edge in the same perspective, keeping the screen's rounded corners, bezel and faint glare. The hands holding the phone stay exactly as they are. Keep 100% of everything else in @image_1 unchanged: her face and identity, expression, eyes, skin texture and pores, hair, hands, fingers and nails, clothing and jewellery, the setting, the light, the colours, the phone-camera grain and the framing. No other text, logos or watermarks."
+  }
+ }
+]

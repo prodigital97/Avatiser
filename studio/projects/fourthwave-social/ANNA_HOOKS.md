@@ -28,3 +28,18 @@ Notes from review:
 - #3: the pinned prints have made-up lettering; swap our own campaign stills onto the wall (or the whole frame) before animating. She looks at the laptop, not the camera, so the swivel to camera has to be the motion beat.
 - #8: the phone screen already shows an orange bottle on a white ledge under blue sky, close to Skinbell Real Light; replace the screen with a real campaign still in the edit. The bottle on the table is large (reads as 200 ml) and gets swapped.
 - #2 came out as a kiss pout rather than a held-back grin; it still reads as playful.
+
+## Product swaps (Seedream 5.5 on ArgoLink, jobs/anna_swap.json)
+
+| # | Product | Notes |
+|---|---|---|
+| 1 | Skinbell UltraSmart SPF 50+ | 13 × 3.5 cm in her raised hand |
+| 2 | NOAK Sketch Eyeliner | 13 × 1.2 cm pen replaces the dropper by her cheek |
+| 3 | GYK HBC jar + Skinbell on the desk | Wall prints replaced with 9 real Fourthwave campaign stills (refs/wall_prints.jpg) |
+| 4 | GYK HBC Hydrating Boba Cream | Closed with the white lid, 7 × 6 cm |
+| 5 | Olivia Ultra Protect+ SPF 40 tube | Both orange tubes (hand and bed) |
+| 6 | Nu Skin Vitamin C Serum | 9 × 2.8 cm in her fist |
+| 7 | Skin Miracle Pure Gold Serum | 11 × 3.5 cm at her collarbone |
+| 8 | Skinbell on the table | Phone screen now shows Skinbell_RealLight_09-S9-ledge-angle |
+
+Spend $0.216 (ArgoLink balance after: $0.851). Faces, hands and sets held; large label type is correct on all 8. Fine print (net weight lines) is soft at this size, as usual for Seedream; lock with Nano Banana only if a frame is used as a still.
