@@ -137,3 +137,26 @@ The client asked for the music from the two hook reference reels on this and all
 - **House command for every hook from now on:** the v3 command plus
   `--hook-text "Creating fake campaigns|for beauty brands until they|hire me" --hook-y 290 --no-montage-text`.
 - **Output:** `Fourthwave-Hook01-InStore-NOAK-v4.mp4`, -14 LUFS.
+
+## Hooks 02a, 02b and 03: Skinbell ×2 and Nu Skin (16 Dec)
+
+Same pipeline and house style as Hook 01 v4. Before each Soul render, the scale lock gives the product's size against
+the hand. After each render, the frames were checked by eye and any that failed were rejected before the swap.
+
+| | Skinbell UltraSmart SPF 50+ (50 g airless pump) | Nu Skin Vitamin C Serum (15 ml airless pump) |
+|---|---|---|
+| True size | about 13 × 3.5 cm | about 9 × 2.8 cm |
+| Reference | crop of skinbell.in `2026/08/1-7.jpg` | `nu/camp/refs/pack.png` |
+| Soul 2.0 | `47b2ca79-d68c-49a8-8184-7cb902d2c313` used; `170a5c19-…` rejected (bottles squat and wide) | `47741203-c0fe-4042-8861-282a80bc2c98` used; `42de8458-…` rejected (bottles as big as the hand) |
+| Seedream swap and end frame | `jobs/hooks_swap_sb_nu.json`, `jobs/hooks_end_sb_nu.json`; label correct, scale held | same |
+| MAGI-2, 4 s | `c9f9e94c-d6e8-4909-b662-91d248cda4e9`, window 0.4–2.643 s | `4626d851-9a6b-4144-b075-ab2ad6d21b71`, window 0.5–2.743 s |
+| Montage | 02a Real Light: S4, S2, S7, S5, S3, S9. 02b Summer Scoop: C1, C5, C4, C2, C8, C9 | Film keys K1b, K2, K4, K5, K7, K8b (the story images were skipped because they carry text) |
+
+- **Skinbell:** one opener feeds both campaign reels.
+- **Cost:** 0.48 Higgsfield credits plus $0.646 ArgoLink (4 Seedream edits and 2 MAGI-2 clips). ArgoLink balance is
+  now $1.365.
+- **Outputs:**
+  - `Fourthwave-Hook02a-InStore-Skinbell-RealLight.mp4`
+  - `Fourthwave-Hook02b-InStore-Skinbell-SummerScoop.mp4`
+  - `Fourthwave-Hook03-InStore-NuSkin.mp4`
+  - Each is 7.1 s at -14.1 LUFS.
