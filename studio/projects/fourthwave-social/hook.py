@@ -78,7 +78,7 @@ segs = []
 for i, n in enumerate(STILLS):
     fr = round(PULSE * FPS)
     run(["-loop", "1", "-i", os.path.join(a.stills, n + ".jpg"), "-i", cap2, "-filter_complex",
-         f"[0:v]scale={W*2}:{H*2},zoompan=z='1+0.0016*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={fr}:s={W}x{H}:fps={FPS}[v];"
+         f"[0:v]scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},setsar=1,zoompan=z='1+0.0016*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={fr}:s={W}x{H}:fps={FPS}[v];"
          f"[v][1:v]overlay=0:0,format=yuv420p", "-frames:v", str(fr), "-c:v", "libx264", "-crf", "16", "-preset", "slow",
          O(f"m{i}.mp4")])
     segs.append(O(f"m{i}.mp4"))

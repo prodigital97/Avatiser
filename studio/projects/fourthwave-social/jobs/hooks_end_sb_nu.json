@@ -1,0 +1,32 @@
+[
+ {
+  "label": "sb_end",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/fws/hooks/swap/sb_start.png",
+    "$SCRATCH/fws/hooks/dl/sb_pack.jpg"
+   ],
+   "prompt": "A new vertical phone photo taken in the same store as @image_1, with a new composition. Foreground, centre of the frame, close to the lens: the same right hand from @image_1 (warm medium-tan skin, natural short nails, the thin gold ring, knuckle creases) holds ONE sunscreen pump bottle lifted up toward the camera, upright and tilted about 10 degrees, gripped around its middle by the thumb and fingers, the label facing the camera, sharp and in focus. The product spans from about 35 percent to 65 percent of the frame height and the hand fills the lower right of the frame. Background, out of focus with soft bokeh, lower in the frame: the white shelf and clear acrylic riser from @image_1 with two more Skinbell bottles still standing and one empty spot; behind them the same store shelves and lights from @image_1. The bottle is exactly as in @image_2: the Skinbell UltraSmart sunscreen airless pump bottle, a sunny orange-yellow cylinder with a translucent amber-orange overcap, a thin gold-outlined label panel on the front with the dark SkinBell wordmark, ULTRASMART and SPF 50+ PA+++ lines, the round DERMATOLOGICALLY TESTED badge and 50 g / 1.76 oz. at the bottom, copied exactly from @image_2. STRICT PRODUCT SCALE LOCK: each bottle is about 13 cm tall and 3.5 cm wide, under four times as tall as it is wide, shorter than her hand from wrist to fingertip; the bottles never grow, stretch or get thinner. It looks larger only because it is near the lens, and the hand grows by the same amount. Same store light, colours and phone-camera grain as @image_1. No other text, logos or watermarks."
+  }
+ },
+ {
+  "label": "nu_end",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/fws/hooks/swap/nu_start.png",
+    "$SCRATCH/fws/hooks/dl/nu_pack.png"
+   ],
+   "prompt": "A new vertical phone photo taken in the same store as @image_1, with a new composition. Foreground, centre of the frame, close to the lens: the same right hand from @image_1 (warm medium-tan skin, natural short nails, the thin gold ring, knuckle creases) holds ONE small serum pump bottle lifted up toward the camera, upright and tilted about 10 degrees, pinched between thumb and index finger around its lower half, the label facing the camera, sharp and in focus. The product spans from about 35 percent to 65 percent of the frame height and the hand fills the lower right of the frame. Background, out of focus with soft bokeh, lower in the frame: the white shelf and clear acrylic riser from @image_1 with three more Nu Skin bottles still standing and one empty spot; behind them the same store shelves and lights from @image_1. The bottle is exactly as in @image_2: the Nu Skin Vitamin C Serum airless pump, a matte teal-blue cylinder body with a frosted translucent pale overcap on top, the white NU SKIN wordmark near the top of the teal body, small white Vitamin C Serum text below it and the small round white emblem near the base, copied exactly from @image_2. STRICT PRODUCT SCALE LOCK: each bottle is small, about 9 cm tall and 2.8 cm wide, about three times as tall as it is wide, roughly as tall as her index finger is long; the bottles never grow, stretch or get thinner. It looks larger only because it is near the lens, and the hand grows by the same amount. Same store light, colours and phone-camera grain as @image_1. No other text, logos or watermarks."
+  }
+ }
+]

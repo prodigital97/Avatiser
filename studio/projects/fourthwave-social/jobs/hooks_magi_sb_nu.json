@@ -1,0 +1,42 @@
+[
+ {
+  "label": "sb_pickup",
+  "kind": "video",
+  "body": {
+   "model": "magi-2",
+   "duration": 4,
+   "resolution": "1080p",
+   "aspect_ratio": "9:16",
+   "generate_audio": false,
+   "prompt": "Reference image 1 is the first frame and reference image 2 is the last frame: open exactly on image 1 and end exactly on image 2, same store, light and colours. Candid handheld iPhone POV clip in a bright beauty store. Beats: 0 to 1 s, her fingers close around the far-right sunscreen bottle on the clear acrylic riser; 1 to 2.5 s, she lifts it up off the riser in one smooth confident motion and brings it toward the lens, the phone tilting slightly with natural handheld sway; 2.5 to 4 s, she holds it up toward the lens, tilted slightly, label facing camera, with a tiny settling wobble. The other Skinbell bottles stay standing. Product lock: the only bottle that moves is the Skinbell UltraSmart sunscreen exactly as in both frames: an orange-yellow airless pump bottle with a translucent orange overcap, about 13 cm tall and 3.5 cm wide, shorter than her hand. The label printing stays sharp, unchanged and readable; the product never changes size, shape or colour; no extra products appear. The hand keeps five fingers, natural nails and the thin gold ring. Real phone footage feel, natural motion blur on the lift, no morphing, no flicker, no cuts, no text, captions or watermarks other than the product's own label.",
+   "reference_images": [
+    {
+     "file": "$SCRATCH/fws/hooks/swap/sb_start.png"
+    },
+    {
+     "file": "$SCRATCH/fws/hooks/swap/sb_end.png"
+    }
+   ]
+  }
+ },
+ {
+  "label": "nu_pickup",
+  "kind": "video",
+  "body": {
+   "model": "magi-2",
+   "duration": 4,
+   "resolution": "1080p",
+   "aspect_ratio": "9:16",
+   "generate_audio": false,
+   "prompt": "Reference image 1 is the first frame and reference image 2 is the last frame: open exactly on image 1 and end exactly on image 2, same store, light and colours. Candid handheld iPhone POV clip in a bright beauty store. Beats: 0 to 1 s, her fingers close around the far-right small serum bottle on the clear acrylic riser; 1 to 2.5 s, she lifts it up off the riser in one smooth confident motion and brings it toward the lens, the phone tilting slightly with natural handheld sway; 2.5 to 4 s, she holds it up toward the lens, tilted slightly, label facing camera, with a tiny settling wobble. The other Nu Skin bottles stay standing. Product lock: the only bottle that moves is the Nu Skin Vitamin C Serum exactly as in both frames: a small teal airless pump with a frosted overcap, about 9 cm tall and 2.8 cm wide, about as tall as her index finger. The label printing stays sharp, unchanged and readable; the product never changes size, shape or colour; no extra products appear. The hand keeps five fingers, natural nails and the thin gold ring. Real phone footage feel, natural motion blur on the lift, no morphing, no flicker, no cuts, no text, captions or watermarks other than the product's own label.",
+   "reference_images": [
+    {
+     "file": "$SCRATCH/fws/hooks/swap/nu_start.png"
+    },
+    {
+     "file": "$SCRATCH/fws/hooks/swap/nu_end.png"
+    }
+   ]
+  }
+ }
+]

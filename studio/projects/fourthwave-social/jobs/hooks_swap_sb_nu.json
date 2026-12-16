@@ -1,0 +1,32 @@
+[
+ {
+  "label": "sb_start",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/fws/hooks/soul/sb_a.png",
+    "$SCRATCH/fws/hooks/dl/sb_pack.jpg"
+   ],
+   "prompt": "Edit @image_1. Replace only the three bottles standing on the clear acrylic riser with three identical copies of the real sunscreen bottle in @image_2, each standing upright in exactly the same position and angle, label facing the camera; the hand stays exactly where it is, about to grab the far-right bottle. The bottle is exactly as in @image_2: the Skinbell UltraSmart sunscreen airless pump bottle, a sunny orange-yellow cylinder with a translucent amber-orange overcap, a thin gold-outlined label panel on the front with the dark SkinBell wordmark, ULTRASMART and SPF 50+ PA+++ lines, the round DERMATOLOGICALLY TESTED badge and 50 g / 1.76 oz. at the bottom, copied exactly from @image_2. STRICT PRODUCT SCALE LOCK: each bottle is about 13 cm tall and 3.5 cm wide, under four times as tall as it is wide, exactly the same height and width as the bottles standing in @image_1; shorter than her hand from wrist to fingertip; the bottles never grow, stretch or get thinner. Keep 100% of everything else in @image_1 unchanged: the hand, its skin texture, knuckle creases, nails and gold ring, the shelf, the acrylic riser, the out-of-focus store behind, the light, the colours, the phone-camera grain and the framing. No other text, logos or watermarks."
+  }
+ },
+ {
+  "label": "nu_start",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/fws/hooks/soul/nu_a.png",
+    "$SCRATCH/fws/hooks/dl/nu_pack.png"
+   ],
+   "prompt": "Edit @image_1. Replace only the serum bottles standing on the clear acrylic riser with identical copies of the real serum bottle in @image_2, each standing upright in exactly the same position and angle, label facing the camera; the hand stays exactly where it is, about to pinch the far-right bottle. The bottle is exactly as in @image_2: the Nu Skin Vitamin C Serum airless pump, a matte teal-blue cylinder body with a frosted translucent pale overcap on top, the white NU SKIN wordmark near the top of the teal body, small white Vitamin C Serum text below it and the small round white emblem near the base, copied exactly from @image_2. STRICT PRODUCT SCALE LOCK: each bottle is small, about 9 cm tall and 2.8 cm wide, about three times as tall as it is wide, exactly the same height and width as the bottles standing in @image_1; roughly as tall as her index finger is long; the bottles never grow, stretch or get thinner. Keep 100% of everything else in @image_1 unchanged: the hand, its skin texture, knuckle creases, nails and gold ring, the shelf, the acrylic riser, the out-of-focus store behind, the light, the colours, the phone-camera grain and the framing. No other text, logos or watermarks."
+  }
+ }
+]

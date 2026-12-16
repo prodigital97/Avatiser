@@ -1,0 +1,74 @@
+{
+ "brands": [
+  "skinbell",
+  "olivia",
+  "nuskin",
+  "skinmiracle"
+ ],
+ "requests": [
+  {
+   "index": 0,
+   "params": {
+    "model": "soul_2",
+    "aspect_ratio": "9:16",
+    "prompt": "Candid vertical iPhone photo, first-person point of view, inside a bright modern beauty store. A woman's right hand enters from the lower right and reaches toward a clear acrylic tester riser on a white shelf at chest height. Her hand: warm medium-tan Indian skin, natural short nude nails, a thin gold ring, visible knuckle creases. Four identical sunscreen pump bottles stand upright in a row on it. STRICT PRODUCT SCALE LOCK: each bottle is a compact cylinder about 13 cm tall and 3.5 cm wide, under four times as tall as it is wide, clearly shorter than her hand from wrist to fingertip and about as wide as two of her fingers side by side; standing, its top reaches only about the height of her middle knuckles; the bottles never look tall, thin or stretched. Each bottle is an opaque warm sunny orange-yellow cylinder with a translucent amber-orange dome overcap making up its top fifth, plain and unprinted. Her thumb and fingers are about to grab the far-right bottle, not yet touching it. Behind, softly out of focus: glass shelves of skincare, warm ceiling spotlights, white fixtures, gentle bokeh. No signs, lettering or logos anywhere. Light: bright clean overhead store light with warm spotlight accents, glossy reflections on the acrylic. Real phone-camera look, slight handheld tilt, natural sharpness on the hand and products."
+   }
+  },
+  {
+   "index": 1,
+   "params": {
+    "model": "soul_2",
+    "aspect_ratio": "9:16",
+    "prompt": "Candid vertical iPhone photo, first-person point of view, inside a bright modern beauty store. A woman's right hand enters from the lower right and reaches toward a clear acrylic tester riser on a white shelf at chest height. Her hand: warm medium-tan Indian skin, natural short nude nails, a thin gold ring, visible knuckle creases. Four identical sunscreen pump bottles stand upright in a row on it. STRICT PRODUCT SCALE LOCK: each bottle is a compact cylinder about 13 cm tall and 3.5 cm wide, under four times as tall as it is wide, clearly shorter than her hand from wrist to fingertip and about as wide as two of her fingers side by side; standing, its top reaches only about the height of her middle knuckles; the bottles never look tall, thin or stretched. Each bottle is an opaque warm sunny orange-yellow cylinder with a translucent amber-orange dome overcap making up its top fifth, plain and unprinted. Her thumb and fingers are about to grab the far-right bottle, not yet touching it. Behind, softly out of focus: glass shelves of skincare, warm ceiling spotlights, white fixtures, gentle bokeh. No signs, lettering or logos anywhere. Light: bright clean overhead store light with warm spotlight accents, glossy reflections on the acrylic. Real phone-camera look, slight handheld tilt, natural sharpness on the hand and products."
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "soul_2",
+    "aspect_ratio": "9:16",
+    "prompt": "Candid vertical iPhone photo, first-person point of view, inside a bright modern beauty store. A woman's right hand enters from the lower right and reaches toward a clear acrylic tester riser on a white shelf at chest height. Her hand: warm medium-tan Indian skin, natural short nude nails, a thin gold ring, visible knuckle creases. Four identical sunscreen squeeze tubes stand upright on their round caps in a row on it. STRICT PRODUCT SCALE LOCK: each tube is about 13 cm tall, 4 cm wide at its flat crimped top and 3 cm at the cap, about three times as tall as it is wide, clearly shorter than her hand from wrist to fingertip; standing, its top reaches only about the height of her middle knuckles; the tubes never look tall, thin or stretched. Each tube is a soft matte tube, turquoise-teal at the crimped top shoulder, white in the middle, with a bright orange round cap at the bottom, plain and unprinted. Her thumb and fingers are about to grab the far-right tube, not yet touching it. Behind, softly out of focus: glass shelves of skincare, warm ceiling spotlights, white fixtures, gentle bokeh. No signs, lettering or logos anywhere. Light: bright clean overhead store light with warm spotlight accents, glossy reflections on the acrylic. Real phone-camera look, slight handheld tilt, natural sharpness on the hand and products."
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "soul_2",
+    "aspect_ratio": "9:16",
+    "prompt": "Candid vertical iPhone photo, first-person point of view, inside a bright modern beauty store. A woman's right hand enters from the lower right and reaches toward a clear acrylic tester riser on a white shelf at chest height. Her hand: warm medium-tan Indian skin, natural short nude nails, a thin gold ring, visible knuckle creases. Four identical sunscreen squeeze tubes stand upright on their round caps in a row on it. STRICT PRODUCT SCALE LOCK: each tube is about 13 cm tall, 4 cm wide at its flat crimped top and 3 cm at the cap, about three times as tall as it is wide, clearly shorter than her hand from wrist to fingertip; standing, its top reaches only about the height of her middle knuckles; the tubes never look tall, thin or stretched. Each tube is a soft matte tube, turquoise-teal at the crimped top shoulder, white in the middle, with a bright orange round cap at the bottom, plain and unprinted. Her thumb and fingers are about to grab the far-right tube, not yet touching it. Behind, softly out of focus: glass shelves of skincare, warm ceiling spotlights, white fixtures, gentle bokeh. No signs, lettering or logos anywhere. Light: bright clean overhead store light with warm spotlight accents, glossy reflections on the acrylic. Real phone-camera look, slight handheld tilt, natural sharpness on the hand and products."
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "soul_2",
+    "aspect_ratio": "9:16",
+    "prompt": "Candid vertical iPhone photo, first-person point of view, inside a bright modern beauty store. A woman's right hand enters from the lower right and reaches toward a clear acrylic tester riser on a white shelf at chest height. Her hand: warm medium-tan Indian skin, natural short nude nails, a thin gold ring, visible knuckle creases. Four identical small airless serum pump bottles stand upright in a row on it. STRICT PRODUCT SCALE LOCK: each bottle is small, about 9 cm tall and 2.8 cm wide, about three times as tall as it is wide, roughly as tall as her index finger is long and only half the length of her hand; standing, its top stays well below her knuckles; the bottles never look tall, thin or stretched. Each bottle is a matte teal-blue cylinder with a frosted translucent pale-blue overcap making up its top third, plain and unprinted. Her thumb and fingers are about to pinch the far-right bottle, not yet touching it. Behind, softly out of focus: glass shelves of skincare, warm ceiling spotlights, white fixtures, gentle bokeh. No signs, lettering or logos anywhere. Light: bright clean overhead store light with warm spotlight accents, glossy reflections on the acrylic. Real phone-camera look, slight handheld tilt, natural sharpness on the hand and products."
+   }
+  },
+  {
+   "index": 5,
+   "params": {
+    "model": "soul_2",
+    "aspect_ratio": "9:16",
+    "prompt": "Candid vertical iPhone photo, first-person point of view, inside a bright modern beauty store. A woman's right hand enters from the lower right and reaches toward a clear acrylic tester riser on a white shelf at chest height. Her hand: warm medium-tan Indian skin, natural short nude nails, a thin gold ring, visible knuckle creases. Four identical small airless serum pump bottles stand upright in a row on it. STRICT PRODUCT SCALE LOCK: each bottle is small, about 9 cm tall and 2.8 cm wide, about three times as tall as it is wide, roughly as tall as her index finger is long and only half the length of her hand; standing, its top stays well below her knuckles; the bottles never look tall, thin or stretched. Each bottle is a matte teal-blue cylinder with a frosted translucent pale-blue overcap making up its top third, plain and unprinted. Her thumb and fingers are about to pinch the far-right bottle, not yet touching it. Behind, softly out of focus: glass shelves of skincare, warm ceiling spotlights, white fixtures, gentle bokeh. No signs, lettering or logos anywhere. Light: bright clean overhead store light with warm spotlight accents, glossy reflections on the acrylic. Real phone-camera look, slight handheld tilt, natural sharpness on the hand and products."
+   }
+  },
+  {
+   "index": 6,
+   "params": {
+    "model": "soul_2",
+    "aspect_ratio": "9:16",
+    "prompt": "Candid vertical iPhone photo, first-person point of view, inside a bright modern beauty store. A woman's right hand enters from the lower right and reaches toward a clear acrylic tester riser on a white shelf at chest height. Her hand: warm medium-tan Indian skin, natural short nude nails, a thin gold ring, visible knuckle creases. Four identical serum pump bottles stand upright in a row on it. STRICT PRODUCT SCALE LOCK: each bottle is about 11 cm tall and 3.5 cm wide, about three times as tall as it is wide, a little shorter than her hand from the base of the palm to the fingertips; standing, its top reaches only about the height of her middle knuckles; the bottles never look tall, thin or stretched. Each bottle is a clear glass-like cylinder filled with clear gel and suspended gold leaf flakes, with a ribbed shiny gold cap making up its top third and a shiny gold base ring, plain and unprinted. Her thumb and fingers are about to grab the far-right bottle, not yet touching it. Behind, softly out of focus: glass shelves of skincare, warm ceiling spotlights, white fixtures, gentle bokeh. No signs, lettering or logos anywhere. Light: bright clean overhead store light with warm spotlight accents, glossy reflections on the acrylic. Real phone-camera look, slight handheld tilt, natural sharpness on the hand and products."
+   }
+  },
+  {
+   "index": 7,
+   "params": {
+    "model": "soul_2",
+    "aspect_ratio": "9:16",
+    "prompt": "Candid vertical iPhone photo, first-person point of view, inside a bright modern beauty store. A woman's right hand enters from the lower right and reaches toward a clear acrylic tester riser on a white shelf at chest height. Her hand: warm medium-tan Indian skin, natural short nude nails, a thin gold ring, visible knuckle creases. Four identical serum pump bottles stand upright in a row on it. STRICT PRODUCT SCALE LOCK: each bottle is about 11 cm tall and 3.5 cm wide, about three times as tall as it is wide, a little shorter than her hand from the base of the palm to the fingertips; standing, its top reaches only about the height of her middle knuckles; the bottles never look tall, thin or stretched. Each bottle is a clear glass-like cylinder filled with clear gel and suspended gold leaf flakes, with a ribbed shiny gold cap making up its top third and a shiny gold base ring, plain and unprinted. Her thumb and fingers are about to grab the far-right bottle, not yet touching it. Behind, softly out of focus: glass shelves of skincare, warm ceiling spotlights, white fixtures, gentle bokeh. No signs, lettering or logos anywhere. Light: bright clean overhead store light with warm spotlight accents, glossy reflections on the acrylic. Real phone-camera look, slight handheld tilt, natural sharpness on the hand and products."
+   }
+  }
+ ]
+}
