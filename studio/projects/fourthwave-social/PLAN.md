@@ -226,3 +226,17 @@ The client asked for the complete reference audio with no looping.
   ```
   Then apply -2.2 dB.
 - **Outputs:** `*-full.mp4`, -13.9 LUFS.
+
+## Exact rebuilds on the reference template (exact.py)
+
+Measured from the two reference reels (30 fps, ffmpeg scene cuts, frame-exact):
+- **Defdb3eIoWN ("pickup", shelf pickup):** 203 frames / 6.767 s. Opener 71 frames, then 7 stills of 18,18,18,22,18,20,18 frames. Cuts at 2.367, 2.967, 3.567, 4.167, 4.900, 5.500, 6.167 s.
+- **DeugeM6JHQJ ("hold", product already in hand):** 198 frames / 6.600 s. Opener 60 frames, then 7 stills of 18,18,18,22,18,20,24 frames. Cuts at 2.000, 2.600, 3.200, 3.800, 4.533, 5.133, 5.800 s.
+- Both: 8 shots, hard cuts, static stills (no push-in), hook text over the opener only (white boxes about 25–37% down), no end card, and the reel's own audio as the only sound. The cuts follow a ~0.6 s grid, not the 0.533 s beat.
+
+Builds (stills product-only for Summer Scoop):
+- 02a Skinbell Real Light: pickup template, sb_pickup from 0.0 s, Defdb audio.
+- 02b Skinbell Summer Scoop: hold template, sb_pickup from 1.5 s, Deuge audio.
+- 03 Nu Skin: pickup template, nu_pickup from 0.3 s, Defdb audio.
+
+Verified: frame counts 203/198/203; every cut on the reference frame; audio correlation with the reference 0.9998; −14.1 LUFS.
