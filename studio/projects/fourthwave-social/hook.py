@@ -23,6 +23,7 @@ p.add_argument("--stills-list", default="02-S01a-hero,03-S03-tip-macro,05-S07-ti
 p.add_argument("--hook-text", default="", help="Instagram-style opener text, lines split by '|' (replaces the Fourthwave pill caption)")
 p.add_argument("--hook-y", type=int, default=470, help="vertical centre of the hook text, px")
 p.add_argument("--no-montage-text", action="store_true", help="no caption over the campaign stills")
+p.add_argument("--end-dur", type=float, default=1.8, help="end card length, s (set to whole beats to land the fade on the beat)")
 p.add_argument("--name", default="Fourthwave-Hook01-InStore-NOAK.mp4")
 a = p.parse_args()
 os.makedirs(a.out, exist_ok=True)
@@ -66,18 +67,25 @@ def ig_caption(name, lines, cy=470, size=62, squeeze=0.9):
 # 1. opener: the pickup clip window under the hook caption
 cap1 = ig_caption("cap1.png", a.hook_text.split("|"), cy=a.hook_y) if a.hook_text else caption("cap1.png", "Found it", "in-store.", 330)
 dur1 = (a.t_out - a.t_in) / a.speed
-run(["-ss", str(a.t_in), "-to", str(a.t_out), "-i", a.clip, "-loop", "1", "-i", cap1, "-filter_complex",
+F = lambda t: round(t * FPS)  # every cut is placed on the frame nearest its beat time, so errors never accumulate
+run(["-ss", str(a.t_in), "-i", a.clip, "-loop", "1", "-i", cap1, "-filter_complex",
      f"[0:v]setpts=PTS/{a.speed},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}[v];"
      f"[1:v]fade=t=in:st=0:d=0.12:alpha=1[c];[v][c]overlay=0:0:shortest=1,format=yuv420p",
-     "-an", "-c:v", "libx264", "-crf", "16", "-preset", "slow", O("s1.mp4")])
+     "-frames:v", str(F(dur1)), "-an", "-c:v", "libx264", "-crf", "16", "-preset", "slow", O("s1.mp4")])
 
-# 2. montage: approved campaign stills on the pulse, slow push-in, caption on top
+# 2. montage: approved campaign stills on the beat ("name" = 1 beat, "name:2" = 2 beats), slow push-in
 cap2 = O("blank.png") if a.no_montage_text else caption("cap2.png", "Gave it a", "campaign.", 330)
 if a.no_montage_text: Image.new("RGBA", (W, H)).save(cap2)
+def still_path(n):
+    if os.path.isabs(n): return n
+    return os.path.join(a.stills, n if os.path.splitext(n)[1] else n + ".jpg")
+items = [(n.rsplit(":", 1)[0], float(n.rsplit(":", 1)[1])) if ":" in n else (n, 1.0) for n in STILLS]
+cuts = [dur1]
+for _, b in items: cuts.append(cuts[-1] + b * PULSE)
 segs = []
-for i, n in enumerate(STILLS):
-    fr = round(PULSE * FPS)
-    run(["-loop", "1", "-i", os.path.join(a.stills, n + ".jpg"), "-i", cap2, "-filter_complex",
+for i, (n, b) in enumerate(items):
+    fr = F(cuts[i + 1]) - F(cuts[i])
+    run(["-loop", "1", "-i", still_path(n), "-i", cap2, "-filter_complex",
          f"[0:v]scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},setsar=1,zoompan=z='1+0.0016*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={fr}:s={W}x{H}:fps={FPS}[v];"
          f"[v][1:v]overlay=0:0,format=yuv420p", "-frames:v", str(fr), "-c:v", "libx264", "-crf", "16", "-preset", "slow",
          O(f"m{i}.mp4")])
@@ -91,19 +99,20 @@ d.text((W / 2, 1140), "Studio-grade beauty content,", font=SANS(46, "Light"), fi
 d.text((W / 2, 1210), "without the studio.", font=SERIF(58), fill=SILVER, anchor="mm")
 d.text((W / 2, 1420), "Get this for your brand", font=SANS(44), fill=WHITE, anchor="mm")
 d.text((W / 2, 1490), "WhatsApp +91 84510 77267", font=SANS(40, "Light"), fill=SILVER, anchor="mm")
-c.save(O("end.png")); END = 1.8
+c.save(O("end.png")); END = a.end_dur
+T = cuts[-1] + END
 run(["-loop", "1", "-i", O("end.png"), "-vf", f"fps={FPS},fade=t=in:st=0:d=0.2:color=0x0E0F0A,format=yuv420p",
-     "-t", str(END), "-c:v", "libx264", "-crf", "16", O("s3.mp4")])
+     "-frames:v", str(F(T) - F(cuts[-1])), "-c:v", "libx264", "-crf", "16", O("s3.mp4")])
 
 lst = O("list.txt")
 open(lst, "w").write("".join(f"file '{s}'\n" for s in [O("s1.mp4")] + segs + [O("s3.mp4")]))
 run(["-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", O("video.mp4")])
 
 # audio: music bed + effects on the cuts (lift whoosh, shutter on each still, logo sting)
-t_m = dur1; T = t_m + len(STILLS) * PULSE + END
-fx = [("whoosh2", t_m - 0.12, -4), ("hit", t_m, -6), ("logo", t_m + len(STILLS) * PULSE + 0.05, -3)]
-fx += [("shutter", t_m + i * PULSE, -9) for i in range(1, len(STILLS))]
-fx += [("cap", max(0.0, 0.55 / a.speed), -10)]  # the pen clicking free of the stand
+t_m = dur1
+fx = [("whoosh2", t_m - 0.12, -4), ("hit", t_m, -6), ("logo", cuts[-1] + 0.05, -3)]
+fx += [("shutter", t, -9) for t in cuts[1:-1]]
+fx += [("cap", max(0.0, 0.55 / a.speed), -10)]  # the product clicking free of the stand
 ins = ["-i", a.music] + sum((["-i", os.path.join(a.sfx, f"{n}.wav")] for n, _, _ in fx), [])
 fg = [f"[0:a]atrim=0:{T},volume={a.music_db}dB,afade=t=in:d=0.05,afade=t=out:st={T-0.6}:d=0.6[bed]"]
 for i, (n, t, db) in enumerate(fx, 1):
@@ -113,4 +122,4 @@ fg.append("[bed]" + "".join(f"[f{i}]" for i in range(1, len(fx) + 1)) +
 run(ins + ["-filter_complex", ";".join(fg), "-map", "[aout]", "-ar", "48000", "-c:a", "pcm_s16le", O("mix.wav")])
 run(["-i", O("video.mp4"), "-i", O("mix.wav"), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k",
      "-shortest", "-movflags", "+faststart", O(a.name)])
-print(O(a.name), f"{T:.2f}s")
+print(O(a.name), f"{T:.2f}s", "cuts:", " ".join(f"{t:.3f}" for t in cuts))

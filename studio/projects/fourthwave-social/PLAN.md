@@ -160,3 +160,38 @@ the hand. After each render, the frames were checked by eye and any that failed 
   - `Fourthwave-Hook02b-InStore-Skinbell-SummerScoop.mp4`
   - `Fourthwave-Hook03-InStore-NuSkin.mp4`
   - Each is 7.1 s at -14.1 LUFS.
+
+## Long cuts, 13.4 s (16 Dec)
+
+The client asked for longer reels with more images. Summer Scoop is now product-only (the model shot C2-wink is out),
+and the audio stays synced.
+- **Music loop:**
+  - `fw_hook_bed_long.wav` is the 7.12 s bed with the post-drop section, 2.777–7.043 s, repeated.
+  - That section is 8 beats, one full four-chord cycle (B, G, E, D by chroma), so it loops cleanly.
+  - Each seam uses a 6 ms equal-power crossfade.
+  - Loops restart at 7.043, 11.31 and 15.577 s.
+- **Timeline:**
+  - Opener: 2.777 s, so the first still lands on the drop.
+  - Montage: 16 beats (8.533 s), 13 stills. Hero stills hold for 2 beats (`name:2` in `--stills-list`).
+  - End card: 4 beats from 11.31 s, the bar where the loop restarts. Total 13.44 s.
+- **hook.py:**
+  - Places every cut on the frame nearest its beat time, so errors never accumulate.
+  - Takes `name:beats`, absolute paths in `--stills-list`, and `--end-dur`.
+- **Sync check on 02b:** scene-cut times against measured beat onsets were within ±13 ms. The drop cut was -31 ms,
+  under one frame.
+- **Stills:**
+  - 02b Summer Scoop: C1:2, C5, C3, C4, C6c swatch, C7, Sun Ritual B2 pump, C8:2, B6 ribbon, C6a swirl, B5 beads,
+    A8 cap, C9:2. Product only.
+  - 02a Real Light: S4, S2:2, Sun Clock A, S7, Sun Clock B, S5:2, Sun Clock C, S8, Sun Clock D (after), S1, S3,
+    Sun Clock E, S9:2.
+  - 03 Nu Skin: K1b:2, K2, S1, K3, K4:2, K5, S2, K6, ecom 09 flatlay, K7, S4, ecom 08 hero, K8b:2. Feed and story
+    images were left out because they carry text.
+- **Spend:** none on generation; the edit only.
+- **Outputs:** `*-long.mp4`, -14.3 LUFS, peak -3.5 dBFS.
+- **House command:**
+  ```
+  python3 hook.py CLIP STILLS BRAND SFX fw_hook_bed_long.wav OUT --in <t> --out <t+2.777> --pulse 0.53333 \
+    --music-db -1 --fx-db -7 --end-dur 2.1333 --hook-text "Creating fake campaigns|for beauty brands until they|hire me" \
+    --hook-y 290 --no-montage-text --stills-list "a:2,b,c,...(16 beats)" --name <file>.mp4
+  ```
+  Then apply -2.2 dB.
