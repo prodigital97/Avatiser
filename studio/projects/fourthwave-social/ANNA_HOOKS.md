@@ -1,0 +1,30 @@
+# Anna 3-second hooks (Soul 2.0 start frames)
+
+Character: Higgsfield Soul 2.0 "Anna" (soul_id b878eff5-67cd-4f84-8d0a-24146019ff95). Start frames are 9:16 at 2k, 0.12 credits each.
+Products in frame are plain unlabelled stand-ins with a scale lock, so each frame can take any client's real pack with a Seedream swap before animation (same flow as hooks 01–03).
+The upper third stays clear for the Instagram-style caption (white boxes, black serif; see exact.py).
+
+Each hook is a 3 s opener: one action that lands by about 2 s, then hard cuts into 7 campaign stills on the reference template.
+
+| # | Frame | Caption (overlay, not rendered) | Motion beat for animation (later) |
+|---|---|---|---|
+| 1 | Store aisle, hand on a pump bottle, glance back over the shoulder | Creating fake campaigns for beauty brands until they hire me | Plucks the bottle and turns it to camera |
+| 2 | Bathroom mirror selfie, dropper bottle by the cheek | This brand doesn't know I made their ad yet | Tilts the bottle to the lens, grin breaks |
+| 3 | Night desk, laptop glow, wall of pinned campaign prints | No studio. No photographer. Just this. | Swivels the chair round to camera |
+| 4 | Jar at the lens, one eye and a smirk behind it | POV: your product, but make it a campaign | Focus pulls from the jar to her face as she lowers it |
+| 5 | Bed of PR boxes, tube held up, laughing | Brands send me products. I send back campaigns. | Tosses the tube up and catches it |
+| 6 | Store aisle, finger to lips, serum at the chest | Don't tell the brand. | Winks and lifts the bottle into frame |
+| 7 | Window light, fingertips pressing serum on the cheekbone | I turned a ₹499 serum into a luxury ad | One press and blend, eyes stay on the lens |
+| 8 | Cafe, phone held to camera showing a campaign image | Made this ad without a photoshoot | Turns the phone closer to the lens; screen content swapped in edit |
+
+Animation will go through Kie/ArgoLink at the model minimum (CLAUDE.md), with the edit window written per clip before rendering.
+
+## Round 1 renders (16 Dec 2026)
+
+Jobs: 1 c753e8d0, 2 285f9b63, 3 a8b21f28, 4 ad98da22, 5 644a55e8, 6 c44866d6 (re-roll; first try 12c6f5d7 had the bottle about twice real size), 7 711e8241, 8 24abee59. Spend 1.08 credits.
+
+Notes from review:
+- Soul still printed made-up label text on the stand-ins, so the Seedream swap to the client's real pack is required before animation.
+- #3: the pinned prints have made-up lettering; swap our own campaign stills onto the wall (or the whole frame) before animating. She looks at the laptop, not the camera, so the swivel to camera has to be the motion beat.
+- #8: the phone screen already shows an orange bottle on a white ledge under blue sky, close to Skinbell Real Light; replace the screen with a real campaign still in the edit. The bottle on the table is large (reads as 200 ml) and gets swapped.
+- #2 came out as a kiss pout rather than a held-back grin; it still reads as playful.
