@@ -50,3 +50,11 @@ Spend $0.216 (ArgoLink balance after: $0.851). Faces, hands and sets held; large
 - Caption moved down to y 1470 (over the PR boxes) because her face sits where the reference captions go.
 - Deliverables: 3 s hook alone, and a 7.6 s reel = 3 s hook (90 frames) + 7 Olivia Calm at Noon stills at the "hold" template frame counts (18,18,18,22,18,20,24), audio from Dc1jZCbJWj6 starting at 1.481 s so the drop lands on the first cut at 3.0 s.
   `python3 exact.py hold anna_h5_toss.mp4 0.0 IMAGES full_Dc1j.wav OUT.mp4 --opener-frames 90 --audio-ss 1.481 --text "Brands send me products.|I send back campaigns." --text-y 1470 --stills S02-hidden,S03-label-macro,S10-squeeze,S05-oil-petal,S08-tilt-float,S06-cream-knife,S01`
+
+## Hook 05 v2: push to lens (jobs/anna_h5_end.json, jobs/anna_magi_h5_push.json)
+
+Feedback on v1: her expression looked stuck, and the user asked for a different movement. Cause: start and end frame were the same open-mouth laugh, so MAGI held that face.
+- A new Seedream end frame (anna_h5_end_push.png): leaning in, tube pushed toward the lens, closed-mouth grin and a wink ($0.0255).
+- MAGI-2, 4 s, with a beat-by-beat performance prompt: the laugh settles and she blinks (0–0.6 s), eyebrows lift and she mouths "look at this" (0.6–1.4 s), pushes the tube toward the lens (1.4–2.2 s), winks (2.2–2.6 s), holds (to 4 s). $0.272. Edit window 0–3.0 s.
+- Result: expression changes through laugh, smile, mouthing, wink; the label stays readable through the push; no morphing. Caption at y 1530, below the pushed tube.
+- ArgoLink balance after: $0.281.

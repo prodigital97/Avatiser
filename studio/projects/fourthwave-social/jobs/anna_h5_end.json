@@ -1,0 +1,17 @@
+[
+ {
+  "label": "anna_h5_end_push",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/fws/anna/swap/anna_h5_swap.png",
+    "$SCRATCH/fws/anna/refs/ol_pack.jpg"
+   ],
+   "prompt": "Edit @image_1 into the next moment of the same phone video, same bedroom, bed, PR boxes, products on the bed, light, colours, phone-camera grain and camera position. The same woman, with exactly the same face and identity, hair, white ribbed tank top and denim shorts, still sitting cross-legged on the bed, now leans her upper body toward the camera and pushes the sunscreen tube out toward the lens with her arm extended, holding it upright at the lower middle of the frame just above the PR box, label facing the camera, the tube now noticeably closer to the camera than her face. Her expression has changed: a playful closed-mouth grin with one cheek lifted, her right eye closed in a wink, the left eye open looking straight into the lens, eyebrows slightly raised, head tilted a little to one side; a few loose strands of hair have swung forward. The tube is exactly as in @image_2: a turquoise squeeze tube with an orange flip cap, the white Olivia script wordmark, an orange ULTRA PROTECT + band, SUNSCREEN With Chamomile & Licorice, a chamomile daisy illustration and a round SPF 40 badge, copied exactly from @image_2. STRICT PRODUCT SCALE LOCK: the tube is about 13 cm long and 4 cm wide, about the length of her hand from wrist to fingertip, and looks only slightly larger because it is nearer the lens; it never grows or stretches. Natural skin texture with pores, five fingers, natural nails. The top third of the frame stays uncluttered. No other text, logos or watermarks."
+  }
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "label": "anna_h5_push",
+  "kind": "video",
+  "body": {
+   "model": "magi-2",
+   "duration": 4,
+   "resolution": "1080p",
+   "aspect_ratio": "9:16",
+   "generate_audio": false,
+   "prompt": "Reference image 1 is the first frame and reference image 2 is the last frame: open exactly on image 1 and arrive at the pose of image 2 by 2.6 s, then hold close to it until 4 s. Same bedroom, bed, PR boxes and products, same soft morning window light and colours, same camera position slightly above her. Candid handheld iPhone creator clip with gentle natural handheld sway, lively and spontaneous, never frozen or posed. A young woman sits cross-legged on a white bed among opened PR boxes, holding a turquoise sunscreen tube up beside her shoulder. Performance beats, her face keeps moving the whole time: 0 to 0.6 s: her open-mouth laugh finishes naturally, cheeks lifting, she closes her mouth into a big delighted smile, blinks once, shoulders give a small excited bounce, loose hair strands swing. 0.6 to 1.4 s: her eyebrows lift and her eyes widen as if she has a secret; she looks straight into the lens and mouths the words 'look at this' with clear lip movement, starting to lean her upper body toward the camera. 1.4 to 2.2 s: in one smooth confident motion she extends her arm and pushes the tube toward the lens, upright, label facing the camera, the tube growing slightly in frame only because it comes closer; her head tilts a little to one side and her hair swings forward. 2.2 to 2.6 s: she gives a playful wink with her right eye and a closed-mouth grin with one cheek lifted, exactly as in image 2. 2.6 to 4 s: she holds the tube out toward the lens, breathing, a tiny happy shoulder wiggle, her open eye sparkling, a soft blink at the end. Natural micro-expressions throughout: cheek and eye-muscle movement, small head movements, breathing in her chest and shoulders, real smile lines; no static or mask-like face. Product lock: the only moving product is the Olivia Ultra Protect+ SPF 40 tube exactly as in both frames: a turquoise squeeze tube with an orange flip cap, white Olivia script wordmark, orange ULTRA PROTECT + band, chamomile daisy artwork and round SPF 40 badge, about 13 cm long and 4 cm wide, about the length of her hand; the label stays sharp, unchanged and readable and never mirrors; the tube never changes size, shape or colour; it never leaves her hand. Everything on the bed stays still. Her face and identity stay exactly as in the frames: dark brown hair, green-hazel eyes, the same features; five fingers on each hand, natural nails. Real phone footage feel, natural motion blur on the push, no morphing, no flicker, no cuts, no text, captions or watermarks other than the product's own label.",
+   "reference_images": [
+    {
+     "file": "$SCRATCH/fws/anna/swap/anna_h5_swap.png"
+    },
+    {
+     "file": "$SCRATCH/fws/anna/swap/anna_h5_end_push.png"
+    }
+   ]
+  }
+ }
+]
