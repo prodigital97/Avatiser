@@ -127,3 +127,13 @@ The client asked for the music from the two hook reference reels on this and all
 - **Posting:** this is someone else's track. On Instagram, add it from the in-app audio library if it's listed there,
   or post knowing Meta may mute or limit the reel. For paid ads, swap in a licensed track.
 - **Output:** `Fourthwave-Hook01-InStore-NOAK-v3.mp4`, 7.12 s, -14.1 LUFS.
+
+## v4: reference hook text, no text on the stills (16 Dec)
+
+- **Hook text:** "Creating fake campaigns / for beauty brands until they / hire me", copied from the reference reel. Black
+  condensed serif (Caladea, squeezed to 90% width) on white rounded boxes, one box per line, centred at y 290 so it
+  sits above the product.
+- **Stills:** no text on the campaign stills.
+- **House command for every hook from now on:** the v3 command plus
+  `--hook-text "Creating fake campaigns|for beauty brands until they|hire me" --hook-y 290 --no-montage-text`.
+- **Output:** `Fourthwave-Hook01-InStore-NOAK-v4.mp4`, -14 LUFS.

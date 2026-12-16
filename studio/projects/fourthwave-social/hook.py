@@ -20,6 +20,9 @@ p.add_argument("--music-db", type=float, default=-15, help="bed level; ~-1 for a
 p.add_argument("--fx-db", type=float, default=0, help="offset added to every effect level")
 p.add_argument("--stills-list", default="02-S01a-hero,03-S03-tip-macro,05-S07-tilt-float,09-S08-draw,10-S11-eye-macro,11-S10-mist-portrait",
                help="comma-separated still names (without .jpg) in STILLS_DIR")
+p.add_argument("--hook-text", default="", help="Instagram-style opener text, lines split by '|' (replaces the Fourthwave pill caption)")
+p.add_argument("--hook-y", type=int, default=470, help="vertical centre of the hook text, px")
+p.add_argument("--no-montage-text", action="store_true", help="no caption over the campaign stills")
 p.add_argument("--name", default="Fourthwave-Hook01-InStore-NOAK.mp4")
 a = p.parse_args()
 os.makedirs(a.out, exist_ok=True)
@@ -43,8 +46,25 @@ def caption(name, plain, accent, y):
     o.save(O(name)); return O(name)
 
 
+def ig_caption(name, lines, cy=470, size=62, squeeze=0.9):
+    """Instagram 'classic' look: black condensed serif on white rounded boxes, one box per line, boxes touching."""
+    f = ImageFont.truetype("/usr/share/fonts/truetype/crosextra/Caladea-Regular.ttf", size)
+    o = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(o); lh = round(size * 1.12); padx, pady = 22, 8
+    imgs = []
+    for t in lines:
+        tw = round(d.textlength(t, font=f)) + 4; ti = Image.new("RGBA", (tw, lh + 20)); ImageDraw.Draw(ti).text((2, 4), t, font=f, fill=(0, 0, 0, 255))
+        imgs.append(ti.resize((round(tw * squeeze), ti.height), Image.LANCZOS))
+    y0 = cy - len(lines) * lh // 2
+    for i, ti in enumerate(imgs):  # boxes first so the text sits on top of the overlaps
+        x = (W - ti.width) // 2; y = y0 + i * lh
+        d.rounded_rectangle((x - padx, y - pady, x + ti.width + padx, y + lh + pady), 18, fill=(255, 255, 255, 255))
+    for i, ti in enumerate(imgs):
+        o.alpha_composite(ti, ((W - ti.width) // 2, y0 + i * lh - 2))
+    o.save(O(name)); return O(name)
+
+
 # 1. opener: the pickup clip window under the hook caption
-cap1 = caption("cap1.png", "Found it", "in-store.", 330)
+cap1 = ig_caption("cap1.png", a.hook_text.split("|"), cy=a.hook_y) if a.hook_text else caption("cap1.png", "Found it", "in-store.", 330)
 dur1 = (a.t_out - a.t_in) / a.speed
 run(["-ss", str(a.t_in), "-to", str(a.t_out), "-i", a.clip, "-loop", "1", "-i", cap1, "-filter_complex",
      f"[0:v]setpts=PTS/{a.speed},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}[v];"
@@ -52,7 +72,8 @@ run(["-ss", str(a.t_in), "-to", str(a.t_out), "-i", a.clip, "-loop", "1", "-i", 
      "-an", "-c:v", "libx264", "-crf", "16", "-preset", "slow", O("s1.mp4")])
 
 # 2. montage: approved campaign stills on the pulse, slow push-in, caption on top
-cap2 = caption("cap2.png", "Gave it a", "campaign.", 330)
+cap2 = O("blank.png") if a.no_montage_text else caption("cap2.png", "Gave it a", "campaign.", 330)
+if a.no_montage_text: Image.new("RGBA", (W, H)).save(cap2)
 segs = []
 for i, n in enumerate(STILLS):
     fr = round(PULSE * FPS)
