@@ -43,3 +43,10 @@ Notes from review:
 | 8 | Skinbell on the table | Phone screen now shows Skinbell_RealLight_09-S9-ledge-angle |
 
 Spend $0.216 (ArgoLink balance after: $0.851). Faces, hands and sets held; large label type is correct on all 8. Fine print (net weight lines) is soft at this size, as usual for Seedream; lock with Nano Banana only if a frame is used as a still.
+
+## Hook 05 animated (MAGI-2, jobs/anna_magi_h5.json)
+
+- Start and end frame are both the Olivia swap frame, so the toss lands back on the readable label. 4 s at 1080p, $0.272 (ArgoLink balance after: $0.579). Edit window used: 0–3.0 s (dip, straight-up toss, catch, back to pose by ~2.5 s).
+- Caption moved down to y 1470 (over the PR boxes) because her face sits where the reference captions go.
+- Deliverables: 3 s hook alone, and a 7.6 s reel = 3 s hook (90 frames) + 7 Olivia Calm at Noon stills at the "hold" template frame counts (18,18,18,22,18,20,24), audio from Dc1jZCbJWj6 starting at 1.481 s so the drop lands on the first cut at 3.0 s.
+  `python3 exact.py hold anna_h5_toss.mp4 0.0 IMAGES full_Dc1j.wav OUT.mp4 --opener-frames 90 --audio-ss 1.481 --text "Brands send me products.|I send back campaigns." --text-y 1470 --stills S02-hidden,S03-label-macro,S10-squeeze,S05-oil-petal,S08-tilt-float,S06-cream-knife,S01`

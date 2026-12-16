@@ -1,0 +1,22 @@
+[
+ {
+  "label": "anna_h5_toss",
+  "kind": "video",
+  "body": {
+   "model": "magi-2",
+   "duration": 4,
+   "resolution": "1080p",
+   "aspect_ratio": "9:16",
+   "generate_audio": false,
+   "prompt": "Reference image 1 is the first frame and reference image 2 is the last frame: they are the same picture, so the clip opens exactly on it and returns exactly to it, same bedroom, light and colours. Candid handheld iPhone clip shot from slightly above. The young woman sits cross-legged on the white bed among opened PR boxes, laughing, holding the Olivia sunscreen tube up beside her shoulder. Beats: 0 to 0.6 s, she bounces with excitement and dips her hand a little; 0.6 to 1.8 s, she tosses the tube straight up about 30 cm, it rises and falls without turning or spinning, front label facing the camera the whole time, her eyes following it; 1.8 to 2.6 s, she catches it cleanly in the same hand and brings it back to exactly the starting position, laughing open-mouthed; 2.6 to 4 s, she holds it there with a tiny happy shake, settling. Everything on the bed stays still. Product lock: the only moving product is the Olivia Ultra Protect+ SPF 40 tube exactly as in the frame: a turquoise squeeze tube with an orange flip cap, daisy artwork and a round SPF 40 badge, about 13 cm long and 4 cm wide, about the length of her hand; it never changes size, shape or colour and its label stays the same when it returns. Her face and identity stay exactly as in the frame; five fingers on each hand, natural nails. Real phone footage feel, natural motion blur on the toss, no morphing, no flicker, no cuts, no text, captions or watermarks other than the product's own label.",
+   "reference_images": [
+    {
+     "file": "$SCRATCH/fws/anna/swap/anna_h5_swap.png"
+    },
+    {
+     "file": "$SCRATCH/fws/anna/swap/anna_h5_swap.png"
+    }
+   ]
+  }
+ }
+]

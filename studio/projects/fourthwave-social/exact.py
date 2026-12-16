@@ -21,9 +21,12 @@ p.add_argument("stills_dir"); p.add_argument("ref"); p.add_argument("out")
 p.add_argument("--stills", required=True, help="7 comma-separated still names (no .jpg) or absolute paths")
 p.add_argument("--text", default="Creating fake campaigns|for beauty brands until they|hire me")
 p.add_argument("--text-y", type=int, default=596)
+p.add_argument("--opener-frames", type=int, help="override the template opener length (e.g. 90 for a 3 s hook)")
+p.add_argument("--audio-ss", type=float, default=0.0, help="start offset into REF audio (s)")
 a = p.parse_args()
 W, H, FPS = 1080, 1920, 30
 op, still_frames = T[a.template]
+op = a.opener_frames or op
 names = a.stills.split(",")
 assert len(names) == 7, "the references use exactly 7 stills"
 tmp = os.path.splitext(a.out)[0] + "_parts"; os.makedirs(tmp, exist_ok=True)
@@ -57,6 +60,6 @@ for i, (n, fr) in enumerate(zip(names, still_frames), 1):
 open(J("list.txt"), "w").write("".join(f"file '{s}'\n" for s in segs))
 run(["-f", "concat", "-safe", "0", "-i", J("list.txt"), "-c", "copy", J("video.mp4")])
 total = op + sum(still_frames)
-run(["-i", J("video.mp4"), "-i", a.ref, "-map", "0:v", "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k",
+run(["-i", J("video.mp4"), "-ss", str(a.audio_ss), "-i", a.ref, "-map", "0:v", "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k",
      "-t", f"{total / FPS:.4f}", "-movflags", "+faststart", a.out])
 print(a.out, f"{total} frames, {total / FPS:.3f} s")
