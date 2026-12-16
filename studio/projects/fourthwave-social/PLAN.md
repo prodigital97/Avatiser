@@ -195,3 +195,34 @@ and the audio stays synced.
     --hook-y 290 --no-montage-text --stills-list "a:2,b,c,...(16 beats)" --name <file>.mp4
   ```
   Then apply -2.2 dB.
+
+## Full-track cuts, 9.4 s, no repeated audio (16 Dec): the current house version
+
+The client asked for the complete reference audio with no looping.
+- **Source:** every downloaded reel was cross-correlated against DeugeM6JHQJ. The same track appears in DeugeM6JHQJ
+  (6.6 s), Defdb3eIoWN (6.8 s), DeNGL4uoH-Y (7.8 s) and Dc1jZCbJWj6 (9.41 s, correlation 0.99). Dc1jZCbJWj6 has the
+  longest complete stretch. The union of all four adds only 0.08 s, so the bed is Dc1jZCbJWj6's audio, whole and
+  untouched: `full_Dc1j.wav`, 9.405 s. It isn't committed because it's a third-party track; extract it with
+  `ffmpeg -i Dc1jZCbJWj6.mp4 -vn -ac 2 -ar 48000 full_Dc1j.wav`.
+- **Beat grid:** 0.215 + k × 0.53333 s. The drop is at k8, 4.481 s.
+- **Timeline:**
+  - Opener 0–2.348 s (k4).
+  - 4 stills at 1 beat each, up to the drop.
+  - A hero still on the drop.
+  - 6 stills at half a beat each, matching the post-drop 16ths.
+  - A 2-beat hero.
+  - End card 7.681–9.405 s, ending with the track.
+- **Sync check:** scene cuts against measured onsets were all within 25 ms (video leading), under one frame.
+- **Stills:**
+  - 02b Summer Scoop: C1, C5, C3, C4 | C8 | C7, C6c, B2, B6, C6a, B5 (half beats) | C9:2. Product only.
+  - 02a Real Light: S4, Sun Clock A, S7, Sun Clock C | S2 | S8, Sun Clock B, S5, S1, Sun Clock D, S3 (half beats) |
+    S9:2.
+  - 03 Nu Skin: K1b, K2, S1, K3 | K4 | K5, S2, K6, ecom 09, K7, S4 (half beats) | K8b:2.
+- **House command:**
+  ```
+  hook.py CLIP STILLS BRAND SFX full_Dc1j.wav OUT --in <t> --out <t+2.348> --pulse 0.53333 --music-db -1 --fx-db -7 \
+    --end-dur 1.7245 --hook-text "Creating fake campaigns|for beauty brands until they|hire me" --hook-y 290 \
+    --no-montage-text --stills-list "<4×1 beat>,<drop hero>,<6×:0.5>,<hero:2>"
+  ```
+  Then apply -2.2 dB.
+- **Outputs:** `*-full.mp4`, -13.9 LUFS.
