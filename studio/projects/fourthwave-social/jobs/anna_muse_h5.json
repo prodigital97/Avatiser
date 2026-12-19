@@ -1,0 +1,17 @@
+[
+ {
+  "label": "anna_h5_muse",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Candid handheld iPhone creator clip, vertical, with gentle natural handheld sway; lively and spontaneous, never frozen or posed. Same bedroom, white bed, opened PR boxes and products, same soft morning window light and colours, the same camera position slightly above her, which stays put apart from the handheld sway. A young woman with dark brown hair and green-hazel eyes sits cross-legged on the bed, laughing open-mouthed, holding a turquoise sunscreen tube with an orange cap up beside her shoulder. Her face keeps moving the whole time: 0 to 0.6 s: her laugh finishes naturally, cheeks lifting, mouth closing into a big delighted smile; she blinks once; her shoulders give a small excited bounce and loose strands of hair swing. 0.6 to 1.4 s: her eyebrows lift and her eyes widen as if she has a secret; looking straight into the lens she mouths the words 'look at this' with clear lip movement and starts leaning her upper body toward the camera. 1.4 to 2.2 s: in one smooth confident motion she extends her arm and pushes the tube toward the lens, upright, the front label facing the camera, the tube coming to rest at the lower middle of the frame just above the PR box, larger in frame only because it is closer; her head tilts slightly to one side. 2.2 to 2.6 s: she winks with her right eye, a playful closed-mouth grin with one cheek lifted. 2.6 to 4 s: she holds the tube out toward the lens, breathing, a tiny happy shoulder wiggle, then one soft blink. Natural micro-expressions: eye and cheek muscles moving, small head movements, breathing in her chest and shoulders, real smile lines; never a static, mask-like face. The tube is the Olivia Ultra Protect+ SPF 40 sunscreen exactly as in the start frame: a turquoise squeeze tube with an orange flip cap, the white Olivia script wordmark, an orange ULTRA PROTECT + band, chamomile daisy artwork and a round SPF 40 badge, about 13 cm long and 4 cm wide, about the length of her hand. Its label stays sharp, unchanged and readable and is never mirrored; it never changes size, shape or colour and never leaves her hand. Everything on the bed stays still. Her face and identity stay exactly as in the start frame; five fingers on each hand, natural nails. Real phone footage, natural motion blur on the push, no morphing, no flicker, no cuts, no text, captions or watermarks.",
+   "start_image": {
+    "file": "$SCRATCH/h5/frames/h5_start.png"
+   }
+  }
+ }
+]

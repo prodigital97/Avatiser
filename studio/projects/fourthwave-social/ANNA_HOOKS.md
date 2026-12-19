@@ -58,3 +58,9 @@ Feedback on v1: her expression looked stuck, and the user asked for a different 
 - MAGI-2, 4 s, with a beat-by-beat performance prompt: the laugh settles and she blinks (0–0.6 s), eyebrows lift and she mouths "look at this" (0.6–1.4 s), pushes the tube toward the lens (1.4–2.2 s), winks (2.2–2.6 s), holds (to 4 s). $0.272. Edit window 0–3.0 s.
 - Result: expression changes through laugh, smile, mouthing, wink; the label stays readable through the push; no morphing. Caption at y 1530, below the pushed tube.
 - ArgoLink balance after: $0.281.
+
+## Hook 05 on Muse Video 2 (jobs/anna_muse_h5.json, 19 Dec 2026)
+
+Container was reset, so the start frame was re-made from frame 0 of the MAGI-2 v2 clip (re-downloaded from ArgoLink, request 33faab8e). Muse takes a start frame only (end_image is rejected), so the end pose was written into the prompt. 4 s, 720p, 24 fps, $0.0302.
+- Good: lively face (laugh, "look at this", big smile), smooth push to the lens, tube label large and readable, identity close.
+- Weaker than MAGI-2: 720p; the "wink" came out as a two-eye squint; the small label line reads "With Chamomile Extract" instead of "With Chamomile & Licorice" (no end frame to pin the label); the tube ends very close to the lens.
