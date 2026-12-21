@@ -12,18 +12,25 @@ ffmpeg and pdftoppm, and creates `studio/.env` from `studio/.env.example` for yo
 Then in Antigravity: **File → Open Folder → the `Avatiser` folder**. The workspace rule in `.agent/rules/` points the agent here,
 and the `/resume` workflow in `.agent/workflows/` starts a session.
 
-**Keys** (put in `studio/.env`, then `set -a; source studio/.env; set +a`, or export them in your shell):
+**Keys** go in `studio/.env` (git-ignored); `argo_run.py`, `kie_run.py` and `poyo_run.py` read it automatically:
 `ARGOLINK_API_KEY` (required), `KIE_API_KEY` and `POYO_API_KEY` (legacy, optional).
+
+**Windows:**
+- Run the bootstrap from Git Bash: `"C:\Program Files\Git\bin\bash.exe" handover/bootstrap.sh`. The `bash.exe` on PATH is WSL's.
+- Use `python` wherever these docs say `python3`; `python3` on Windows is usually a Microsoft Store stub.
+- Poster PDFs need Poppler (`winget install oschwartz10612.Poppler`, then reopen the terminal), or pass the poster as a JPG to `--poster`.
+- End cards use the Inter fonts bundled in `studio/fonts/inter` (OFL), so nothing needs installing. `INTER_DIR` overrides them.
 **Higgsfield:** connect the Higgsfield MCP server in Antigravity's MCP settings (use Higgsfield's official MCP URL; it isn't
 stored in this repo), or make Soul 2.0 frames on higgsfield.ai and drop them into the project's work folder.
 
 ## 2. Balances at handover
-- Higgsfield: about **3.88 credits** (Lite plan).
-- ArgoLink: **$4.67**.
+- Higgsfield: about **3.52 credits** (Lite plan).
+- ArgoLink: **$4.36** (after the Bluesky reel).
 
 ## 3. Finished work (latest first)
 | Project | Folder | Deliverable | Status |
 |---|---|---|---|
+| Bluesky × BBD Vadodara "Official Nail Care Partner" reel (12.8 s, 9:16) | `studio/projects/bluesky-bbd` | Beat-for-beat remake of the client's reference: bottle tower bursts into gel splashes, stall reveal, brush close-up, nails admired, glitter swirl into a black-and-gold poster | Delivered |
 | ReSpark × BBD Vadodara exhibitor video v2 (14.6 s, 9:16) | `studio/projects/respark-bbd` | Hook, stall, 6 features with real ReSpark screens, "Trusted by" wall, end card | Delivered. **Stall number unknown**: rebuild with `--stall "Stall No. X"` when known. Ask ReSpark to OK the client-logo wall. |
 | BBD Vadodara 2027 promo reel (14.33 s) | `studio/projects/bbd-vadodara` | Frame-exact remake of the Pinterest reference: phone-call opener, 16 Muse shots with real partner logos, poster-built end card | Delivered |
 | Fourthwave social hooks + Anna hooks | `studio/projects/fourthwave-social` (`ANNA_HOOKS.md`, `exact.py`) | NOAK, Skinbell, Nu Skin hooks; Anna hook 05 on MAGI-2 and Muse | Delivered |
@@ -38,6 +45,10 @@ python3 -I studio/projects/bbd-vadodara/build.py work/bbd out/BBD-Vadodara-2027-
 
 python3 studio/tools/recover_assets.py studio/projects/respark-bbd/assets.json work/respark --poster <BBD poster PDF>
 python3 -I studio/projects/respark-bbd/build.py work/respark work/respark/logos/bbd.png out/ReSpark-BBD.mp4 [--stall "Stall No. 12"]
+
+python3 studio/tools/recover_assets.py studio/projects/bluesky-bbd/assets.json work/bluesky --poster <BBD poster PDF>
+# end card also needs work/bluesky/edits/b_logo.png + b_products.png: re-run jobs/bluesky_assets.json (about $0.06) if you don't have them
+python3 -I studio/projects/bluesky-bbd/build.py work/bluesky out/Bluesky-BBD.mp4
 ```
 Tested end to end on 21 Dec 2026. The BBD poster PDF is the client's file (`BBDVadodara2027A5PrintAGBSA.pdf`); it isn't committed.
 Higgsfield CDN and ArgoLink downloads may expire eventually; keep your own copy of the final MP4s.

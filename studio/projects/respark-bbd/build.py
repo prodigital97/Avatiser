@@ -14,7 +14,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 FPS, W, H = 30, 1080, 1920
 RED, CHAR, INK = (236, 37, 39), (58, 58, 60), (18, 18, 18)
-FD = "/usr/share/fonts/opentype/inter/"
+FD = os.path.join(os.environ.get("INTER_DIR") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../fonts/inter"), "")  # bundled Inter (studio/fonts/inter)
 HOOK = 35
 # clip, start (s), end frame, caption title, caption line, caption y
 SHOTS = [("rv0_stall", 0.5, 77, None, None, 1530),

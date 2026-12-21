@@ -49,4 +49,4 @@ mirrored for Antigravity in `.agent/skills/`).
 - Act; don't stall with questions. Make sensible choices and state them.
 - Check every generated frame before animating it (logos legible, hands, product scale, no garbled text).
 - Deliver the file, then a short summary with what was spent.
-- Run Python on downloaded or untrusted files with `python3 -I`.
+- Run Python on downloaded or untrusted files with `python3 -I`. On Windows call `python` (not `python3`) and run shell scripts from Git Bash.

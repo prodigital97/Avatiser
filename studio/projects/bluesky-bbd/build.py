@@ -12,12 +12,12 @@ edits/b_products.png (nano-banana-2.1), bbd.png (BBD logo crop from the event po
 audio/<music> (Seed Audio 1.5). Cuts sit on music take 2: impact 1.52 s, 2.50 s, 4.47 s, 5.46 s,
 break 6.0–6.6 s, poster hit 6.68 s.
 """
-import subprocess, sys
+import os, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 FPS, W, H = 30, 1080, 1920
-FD = "/usr/share/fonts/opentype/inter/"
+FD = os.path.join(os.environ.get("INTER_DIR") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../fonts/inter"), "")  # bundled Inter (studio/fonts/inter)
 GOLD_D, GOLD_L = (178, 134, 60), (242, 212, 138)
 GOLD = (222, 184, 104)
 # clip, clip start (s), first frame, end frame

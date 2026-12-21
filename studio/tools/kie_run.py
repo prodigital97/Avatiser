@@ -12,6 +12,12 @@ Prices seen (credits): flux-2/pro-image-to-image 2K 7, seedream/5-5-image-to-ima
 import argparse, csv, json, os, subprocess, sys, time, urllib.request
 
 API = "https://api.kie.ai/api/v1"
+_ENV = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".env")   # studio/.env (git-ignored) holds local keys
+if os.path.exists(_ENV):
+    for _l in open(_ENV, encoding="utf-8"):
+        _k, _s, _v = _l.strip().partition("=")
+        if _s and _k and not _k.startswith("#") and _v.strip():
+            os.environ.setdefault(_k.strip(), _v.strip().strip("\"'"))
 H = {"Authorization": "Bearer " + os.environ.get("KIE_API_KEY", "proxy-injected"), "Content-Type": "application/json"}  # KIE_API_KEY locally
 
 

@@ -21,6 +21,12 @@ from concurrent.futures import ThreadPoolExecutor
 
 BASE = "https://argolink.io/v1"
 # Key: ARGOLINK_API_KEY on a local machine; in the Claude cloud session the proxy injects it.
+_ENV = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".env")   # studio/.env (git-ignored) holds local keys
+if os.path.exists(_ENV):
+    for _l in open(_ENV, encoding="utf-8"):
+        _k, _s, _v = _l.strip().partition("=")
+        if _s and _k and not _k.startswith("#") and _v.strip():
+            os.environ.setdefault(_k.strip(), _v.strip().strip("\"'"))
 HDR = {"Authorization": "Bearer " + os.environ.get("ARGOLINK_API_KEY", "proxy-injected"),
        "User-Agent": "curl/8.5.0"}  # the default Python agent is refused on some ArgoLink paths
 PRICE = {"seedream-5.5": {"1k": 0.01, "2k": 0.0175, "ref": 0.004},

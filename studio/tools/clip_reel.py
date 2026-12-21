@@ -27,7 +27,7 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-FONTS = "/usr/share/fonts/opentype/inter/"
+FONTS = os.path.join(os.environ.get("INTER_DIR") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "../fonts/inter"), "")  # bundled Inter
 
 
 def font(weight, size):
