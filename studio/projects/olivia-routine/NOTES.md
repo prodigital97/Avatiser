@@ -13,6 +13,9 @@ Anna was dropped by the client (doesn't read Indian). Casting of 21 Dec 2026, So
 4 dffb1d1a-bf83-49cc-8f86-679a5ee25437 · 5 bda670a1-6b1f-4a6a-9504-9000253ea6a7 · 6 fd8c92bf-840e-4a69-9855-6a49a9a63a68
 Round 2 (brief: Indian, fair skin, model features):
 A 64259bf6-979f-45e6-a506-03c799d2dcbf · B efab1dd2-ff35-4437-a65f-4a8a9ab75be9 · C b010ce2b-cb7e-4dd4-aed2-e4fda780d445 · D b29ab0c2-fbcf-4f18-9255-3afc768eac1c (recommended)
+Round 3 (softer brows, light make-up, daylight):
+E b995891e-6650-4f57-80ca-d00d098553c7 · F da452e2b-70fb-411e-8e2e-ea9408f96640 · G ddaf98c9-c1b8-4367-9aea-65a2e223a2ca
+H a8870323-a896-4ae5-82e2-7544ecb88cff (recommended) · I 1457009f-b2a0-4039-b2ef-11b25669f04b · J 70c8845b-4b61-4073-beca-df9cf1155e89
 Pick pending. Set, robe and framing of the Anna anchors worked; re-shoot them with the new face, then run jobs/frames.json (27 edits) and jobs/clips.json (28 Muse clips).
 
 ## Audio
