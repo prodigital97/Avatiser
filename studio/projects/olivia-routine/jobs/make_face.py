@@ -1,0 +1,9 @@
+"""Put model H's face on the approved Soul 2.0 photos (Muse Image 2 edit). Usage: SCRATCH=<dir> make_face.py OUT.json"""
+import json, os, sys
+S = os.environ["SCRATCH"] + "/olivia/"; H = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../model/H_portrait.jpg")
+BASE = ("Edit @image_1, a real phone photo. Replace the woman's identity with the woman in @image_2, so anyone who knows her recognises her at once: her soft oval face, large dark brown eyes, brow shape, straight nose with a rounded tip, natural rose lips, near-black wavy hair and small gold hoops. "
+        "Use @image_2 for her features only, not its smile, light, pose or sharpness. Her skin is fair and light with a neutral undertone, the same on face, neck, chest and hands; never tanned, bronzed or orange. "
+        "Keep everything else in @image_1: the same camera angle, crop, pose, clothes, room, sunlight and shadow pattern, phone-camera noise, softness and colour. Keep the real skin: pores, fine hairs, slight unevenness, flyaway hair. No smoothing, no retouching, no make-up, no studio light, no extra sharpness. ")
+J = {"m1": ("s1", "Keep her comic worried, mid-sentence expression with pulled-together brows. Also correct two things: calm the strong redness on her cheeks to a faint natural flush, and make the gesturing hand anatomically correct, one open relaxed hand with five fingers and only slight motion blur."),
+     "m3": ("s3", "Change her expression to relaxed enjoyment of the warm sun: eyes gently closed, soft happy closed-mouth smile. Also make the towelling headband plain white, not blue.")}
+json.dump([{"label": k, "kind": "image", "body": {"model": "muse-image-2", "prompt": BASE + x, "aspect_ratio": "9:16", "resolution": "2k", "n": 1, "files": [S + f"soul_api/{f}.png", os.path.abspath(H)]}} for k, (f, x) in J.items()], open(sys.argv[1], "w"), indent=1)
