@@ -1,0 +1,91 @@
+[
+ {
+  "label": "e00_phone",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bbd/soul/s00.png",
+    "$SCRATCH/bbd/logos/bbd.png"
+   ],
+   "prompt": "Edit only the phone screen in @image_1. Replace the incoming-call caller name 'Tindling' with the caller name 'BBD Vadodara' in clean white iOS-style font, and directly under it in smaller grey text 'Beauty Business Days'. Above the name, add a round contact photo circle showing the purple BBD logo from @image_2 on white. Keep the red decline and green accept buttons exactly where they are. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. No other text."
+  }
+ },
+ {
+  "label": "e01_wall",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bbd/soul/s01.png",
+    "$SCRATCH/bbd/logos/bbd.png"
+   ],
+   "prompt": "Edit only the glowing backlit feature wall in @image_1. Remove the word 'BEAUTY' and the small line under it. In its place, centred on the wall, print the BBD logo exactly as in @image_2: the deep purple italic 'BBD' letters with the TM mark, 'BEAUTY BUSINESS DAYS' under it and 'FACILITATING BEAUTY BUSINESS' under that, in deep purple, sized to about half the wall width, looking like matte printed lettering on the lit panel, lit by the same warm glow. Copy the logo letter for letter; no other words. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ },
+ {
+  "label": "e04_visitor",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bbd/soul/s04.png",
+    "$SCRATCH/bbd/logos/bbd.png"
+   ],
+   "prompt": "Edit @image_1. On the kraft paper shopping bag she carries, replace the word 'plarito' with the BBD logo exactly as in @image_2 (purple italic 'BBD', 'BEAUTY BUSINESS DAYS' under it), printed in deep purple on the kraft paper. On her pink lanyard badge replace any text with 'BBD VADODARA' in small dark letters. Remove all other readable words from signs in the background (such as 'Gosore' and 'HA'), leaving blank white stall panels. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ },
+ {
+  "label": "e05_gyk",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bbd/soul/s05.png",
+    "$SCRATCH/bbd/logos/gyk.png"
+   ],
+   "prompt": "Edit only the white stall wall at the left of @image_1. Remove the letters 'ERIC'. In their place print the GYK PROFESSIONAL logo exactly as in @image_2: the large green 'GYK' letters with the leaf-shaped G and the registered mark, and 'PROFESSIONAL' in a thin grey box below, printed on the white wall at the same size and position as the old letters, partly cut by the left edge of the frame. Remove the letter on his T-shirt so it is plain black. Remove any other text on the badges in the background. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ },
+ {
+  "label": "e06_bluesky",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bbd/soul/s06.png",
+    "$SCRATCH/bbd/logos/bluesky.png"
+   ],
+   "prompt": "Edit @image_1. On the black stall wall, replace the white words 'BEAUTY CAPP' with the Bluesky logo exactly as in @image_2: a gold four-petal flower icon above the word 'BLUESKY' in white capital letters and 'Dare to be you' in small white script below, same size and position as the old words. Remove the text 'Birpla' printed on the black velvet hand rest so it is plain black velvet. The nail-polish bottles keep plain unlabelled caps. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ },
+ {
+  "label": "e08_makeup",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bbd/soul/s08.png"
+   ],
+   "prompt": "Edit @image_1. On the makeup artist's lanyard badge, replace the garbled logo and name with the text 'BBD VADODARA' in small dark letters on white, and remove any other text on badges and products. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "label": "e16_ikonic",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bbd/soul/s16.png",
+    "$SCRATCH/bbd/logos/ikonic.png"
+   ],
+   "prompt": "Edit @image_1. On the white backlit header panel at the top of the stall, print the IKONIC PROFESSIONAL logo exactly as in @image_2: the three small red hearts above the letters, the large black wide-spaced 'IKONIC' wordmark with the registered mark and 'PROFESSIONAL' in smaller black spaced capitals beneath, centred on the panel and large. Copy the logo letter for letter. Remove any other readable text, including text on the hair tools, so they are plain black. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition."
+  }
+ }
+]

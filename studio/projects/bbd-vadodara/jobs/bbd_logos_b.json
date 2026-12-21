@@ -1,0 +1,90 @@
+[
+ {
+  "label": "e05_gyk",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bbd/soul/s05.png",
+    "$SCRATCH/bbd/logos/gyk.png"
+   ],
+   "prompt": "Edit @image_1. Remove the letters 'ERIC' from the white stall wall at the left. On the white wall ABOVE the stylist's head, in the clear empty upper-left area so that no head or body covers it, print the complete GYK PROFESSIONAL logo exactly as in @image_2: the green 'GYK' letters with the leaf-shaped G and the registered mark, and 'PROFESSIONAL' in a thin grey box below, fully inside the frame, all three letters G, Y and K clearly visible. Remove the letter on his T-shirt so it is plain black. Remove any text on badges in the background. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ },
+ {
+  "label": "e10_lash",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bbd/soul/s10.png"
+   ],
+   "prompt": "Edit @image_1. Remove all printed text and the small round logo from the white lash tile so the tile is plain white with only the rows of black lashes. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ },
+ {
+  "label": "e12_blowdry",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bbd/soul/s12.png"
+   ],
+   "prompt": "Edit @image_1. Remove the small printed word on the black hair dryer so the dryer body is plain matte black. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ },
+ {
+  "label": "e13_olivia",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bbd/soul/s13.png",
+    "$SCRATCH/bbd/logos/olivia.png"
+   ],
+   "prompt": "Edit @image_1. On the lilac stall header panel above the shelves, remove the round icon and the word 'beattury'. In their place print the Olivia logo exactly as in @image_2: the black flower mark followed by the word 'Olivia' in its black serif script with the registered mark, centred on the panel, about the same size as the old word. Copy the logo letter for letter. Products on the shelves keep their colours but no readable text. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ },
+ {
+  "label": "e14_handshake",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bbd/soul/s14.png",
+    "$SCRATCH/bbd/logos/bbd.png"
+   ],
+   "prompt": "Edit @image_1. Replace the garbled words on the tall backlit banner on the left with the BBD logo exactly as in @image_2 (deep purple italic 'BBD', 'BEAUTY BUSINESS DAYS' and 'FACILITATING BEAUTY BUSINESS' under it) on a blush-pink background, and remove the garbled words 'Y UREVY' from the wall behind the man so the wall is plain. Remove text from his name badge. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ },
+ {
+  "label": "e15_banners",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bbd/soul/s15.png",
+    "$SCRATCH/bbd/logos/bbd.png"
+   ],
+   "prompt": "Edit @image_1. Replace both large hanging banners with face portraits and 'IX' with identical plain blush-pink banners printed with the BBD logo exactly as in @image_2: the deep purple italic 'BBD' letters with the TM mark, 'BEAUTY BUSINESS DAYS' under it and 'FACILITATING BEAUTY BUSINESS' under that, centred, large and legible, and under the logo 'VADODARA 2027' in deep purple capitals. Same banner size, position, perspective and hanging. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ }
+]

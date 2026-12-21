@@ -1,0 +1,274 @@
+[
+ {
+  "label": "m00_phone",
+  "edit_window": "use 0.0\u20132.67 s (opener)",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Handheld close-up, the phone held still in her left hand. The screen shows the incoming call ringing, the caller photo gently pulsing. At about 1.5 seconds her right index finger moves in and taps the green accept button; the call screen begins to switch. Slight natural hand sway, warm bokeh behind stays soft. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/edits/e00_phone.png"
+   }
+  }
+ },
+ {
+  "label": "m01_wall",
+  "edit_window": "use 0.8\u20131.3 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Slow smooth push-in toward the glowing BBD logo wall, the warm backlight steady, crystal chandelier sparkling gently at the top right. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/edits/e01_wall.png"
+   }
+  }
+ },
+ {
+  "label": "m02_brushes",
+  "edit_window": "use 0.6\u20131.2 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Quick gentle push-in from above toward the bouquet of brushes, combs and scissors; light glints along the scissor blades; shallow focus. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/soul/s02.png"
+   }
+  }
+ },
+ {
+  "label": "m03_chai",
+  "edit_window": "use 0.8\u20131.3 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Static close shot: hot masala chai streams from the brass kettle into the glass cup, the cup filling and a little steam rising; the guests behind walk past softly out of focus. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/soul/s03.png"
+   }
+  }
+ },
+ {
+  "label": "m04_visitor",
+  "edit_window": "use 0.5\u20131.0 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Handheld candid moment: the woman laughs with delight, hands lifting in excitement, hair moving slightly, the crowd behind moving; the BBD bag and badge stay legible. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/edits/e04_visitor.png"
+   }
+  }
+ },
+ {
+  "label": "m05_gyk",
+  "edit_window": "use 0.8\u20131.3 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Static camera: the stylist smoothly glides the straightener down a section of the seated model's long glossy hair; visitors behind shift naturally. The GYK PROFESSIONAL logo on the wall stays fixed. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/edits/e05_gyk.png"
+   }
+  }
+ },
+ {
+  "label": "m06_bluesky",
+  "edit_window": "use 0.6\u20131.1 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Slow push-in: the gloved nail artist draws a fine brush stroke across the client's nail; the client's hand stays still on the velvet rest. The BLUESKY logo stays fixed on the black wall. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/edits/e06_bluesky.png"
+   }
+  }
+ },
+ {
+  "label": "m07_facial",
+  "edit_window": "use 0.6\u20131.1 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Static close shot: the gloved therapist sweeps the flat brush smoothly across the client's cheek, spreading the creamy white mask; the client's eyes stay closed, she breathes calmly. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/soul/s07.png"
+   }
+  }
+ },
+ {
+  "label": "m08_makeup",
+  "edit_window": "use 0.6\u20131.1 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Static shot: the makeup artist sweeps the fluffy brush across the model's closed eyelid, shimmer catching the light; the audience behind watches and shifts slightly. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/edits/e08_makeup.png"
+   }
+  }
+ },
+ {
+  "label": "m09_brows",
+  "edit_window": "use 0.6\u20131.1 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Extreme close-up, static: the brow artist draws a short precise line along the brow with the white pencil while the pink mapping string stays taut; her eyes blink once and look up. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/soul/s09.png"
+   }
+  }
+ },
+ {
+  "label": "m10_lash",
+  "edit_window": "use 0.6\u20131.1 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Extreme close-up, static: the tweezers lift away a single lash extension and place it onto the closed eye's lash line with a precise small movement; the red nails stay in frame. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/edits/e10_lash.png"
+   }
+  }
+ },
+ {
+  "label": "m11_cheers",
+  "edit_window": "use 0.5\u20131.0 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Handheld: the hands bring the glass chai cups together in a cheers, cups clinking, the women laughing behind, bangles catching the light. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/soul/s11.png"
+   }
+  }
+ },
+ {
+  "label": "m12_blowdry",
+  "edit_window": "use 0.5\u20131.0 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Static close shot: the round brush rolls and lifts a section of glossy hair while the dryer blows, strands flying and shining with motion. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/edits/e12_blowdry.png"
+   }
+  }
+ },
+ {
+  "label": "m13_olivia",
+  "edit_window": "use 0.8\u20131.3 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Slow tilt-down from the Olivia logo header toward the shelves while the two women browse and one reaches for a turquoise tube. The Olivia logo stays fixed and readable. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/edits/e13_olivia.png"
+   }
+  }
+ },
+ {
+  "label": "m14_handshake",
+  "edit_window": "use 0.6\u20131.1 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Handheld: the two shake hands warmly and turn their smiles toward the camera; the BBD banner behind stays fixed and readable. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/edits/e14_handshake.png"
+   }
+  }
+ },
+ {
+  "label": "m15_ballroom",
+  "edit_window": "use 0.8\u20131.3 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Slow drone-like push forward over the busy ballroom aisles, visitors walking between the stalls, chandeliers glittering; the two BBD VADODARA 2027 banners stay fixed and readable. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/edits/e15_banners.png"
+   }
+  }
+ },
+ {
+  "label": "m16_ikonic",
+  "edit_window": "use 0.6\u20131.1 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Slow push-in on the stall as the woman lifts a black hair dryer from the shelf and turns it in her hand; the IKONIC PROFESSIONAL header stays fixed and readable. Printed logos and lettering stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bbd/edits/e16_ikonic.png"
+   }
+  }
+ }
+]
