@@ -32,3 +32,8 @@ Event details on the end card come from the BBD poster: 6 & 7 January 2027, Rege
 
 ## Audio
 audio/vo_v1.m4a (Seed Audio 1.5, word-perfect), audio/music_v1.m4a (44.9 s electro-funk, ends on a hit). Both independent of the model's face.
+
+## Version 2 (after client feedback, Dec 2026)
+Version 1 rejected: stills look AI-made (even beige light, everything sharp, posed framing, perfect skin and brows, staged room), lip sync off, too many shots. The audio is approved; keep it.
+Plan: 12 clips; Soul 2.0 photo first (jobs/make_soul_test.py), then face and product edits; character sheet in both outfits (white blouse, peach robe); a dedicated lip-sync model for the talking shots.
+Soul test 1 (s1-s3): phone-camera wording, hard sun patches and a lived-in room fix the AI look. Still to fix: faces differ between frames, cream in s2 reads as a sticking plaster, the room changes.
