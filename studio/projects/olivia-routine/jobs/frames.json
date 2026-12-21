@@ -1,0 +1,402 @@
+[
+ {
+  "label": "a1",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s1.png",
+    "$SCRATCH/olivia/prod/p3.png"
+   ],
+   "prompt": "Same bedroom as @image_1 (cream plaster wall, window-pane sunlight, cane headboard, dried flowers) and same soft warm light. Same white shirt and cushion, same framing. She now holds the OLIVIA Skin Sync Pink Strobe Cream tube from @image_2: slim glossy black tube with a crimped top, white Olivia logo, large vertical pink metallic letters SKIN SYNC, white script Pink Strobe Cream, 3-IN-1, PRIME MOISTURISE ILLUMINATE, silver neck and clear cap at the bottom. About 12 cm tall and 2.5 cm wide, slim like a marker pen upright in one hand just below her chin like a tiny microphone, mid-sentence, with an overwhelmed, wide-eyed exasperated look at the camera. Six other people's bare forearms reach into the frame from the left and right edges (three on each side, at different heights around her head and shoulders), each hand holding out a different plain unbranded skincare item: a yellow tube, a red dropper bottle, a gold jar, a mint jar, a white pump bottle, a lilac bottle, all blank with no labels. The arms frame her and never touch or cover her. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Copy each label exactly from its photo, sharp and upright-readable; fingers never cover the Olivia logo. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "a2",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s1.png",
+    "$SCRATCH/olivia/prod/p3.png"
+   ],
+   "prompt": "Same bedroom as @image_1 (cream plaster wall, window-pane sunlight, cane headboard, dried flowers) and same soft warm light. Same white shirt and cushion, but framed closer: waist-up, her face in the upper-middle of the frame. She holds the OLIVIA Skin Sync Pink Strobe Cream tube from @image_2: slim glossy black tube with a crimped top, white Olivia logo, large vertical pink metallic letters SKIN SYNC, white script Pink Strobe Cream, 3-IN-1, PRIME MOISTURISE ILLUMINATE, silver neck and clear cap at the bottom. About 12 cm tall and 2.5 cm wide, slim like a marker pen upright in one hand just below her chin like a tiny microphone and talks to the camera with a bright, friendly, animated expression, her other hand raised in an open gesture. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Copy each label exactly from its photo, sharp and upright-readable; fingers never cover the Olivia logo. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "b",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s7.png"
+   ],
+   "prompt": "Same bedroom as @image_1 (cream plaster wall, window-pane sunlight, cane headboard, dried flowers) and same soft warm light. She stands side-on beside the bed in the same peach satin robe, hair loose, no headband, no mirror, waist-up, sipping through a straw from a large matte turquoise insulated tumbler with a handle, held up with both hands, eyes glancing sideways at the camera with a cheeky look. The tumbler is plain with no logo. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "d",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s2.png"
+   ],
+   "prompt": "Same bedroom as @image_1 (cream plaster wall, window-pane sunlight, cane headboard, dried flowers) and same soft warm light. Framed a little closer, chest-up. She wears the peach satin robe and the wide white padded headband from @image_1. Both hands are up at the sides of the headband pushing it into place, eyes closed, chin slightly turned, soft amused smile. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "e",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s7.png",
+    "$SCRATCH/olivia/soul/s2.png"
+   ],
+   "prompt": "Same bedroom as @image_1 (cream plaster wall, window-pane sunlight, cane headboard, dried flowers) and same soft warm light. She sits cross-legged on the bed with the cushion on her lap, wearing the peach satin robe and the white padded headband from @image_2, no mirror and no magazine. An open cream cotton make-up pouch with small printed daisies sits on the cushion, her hands holding it open. She looks straight up at the empty space above her head with an amazed open-mouth smile. Her head is just below the middle of the frame; the whole upper 40% of the frame is empty plain wall. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "e2",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s7.png",
+    "$SCRATCH/olivia/soul/s2.png",
+    "$SCRATCH/olivia/prod/p1.png"
+   ],
+   "prompt": "Same bedroom as @image_1 (cream plaster wall, window-pane sunlight, cane headboard, dried flowers) and same soft warm light. She sits cross-legged on the bed with the cushion on her lap, wearing the peach satin robe and the white padded headband from @image_2, no mirror and no magazine. One hand holds an open cream cotton make-up pouch with small printed daisies on her lap; the other arm is raised straight up, triumphantly holding up the OLIVIA Skin Purifying Face Wash tube from @image_3: flat turquoise squeeze tube with a crimped top, lime-green band with white daisies and aloe, turquoise flip cap at the bottom; label reads Olivia / SKIN PURIFYING / FACE WASH / with Chamomile, Aloe Vera & Green Tea Extracts / For Sensitive. About 15 cm tall and 5 cm wide, a little longer than her palm, label to camera, above head height. Proud closed-mouth smirk at the camera. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Copy each label exactly from its photo, sharp and upright-readable; fingers never cover the Olivia logo. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "f1",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s3.png",
+    "$SCRATCH/olivia/prod/p1.png"
+   ],
+   "prompt": "Same bathroom, robe, headband and light as @image_1. She raises one hand high at forehead height holding the OLIVIA Skin Purifying Face Wash tube from @image_2: flat turquoise squeeze tube with a crimped top, lime-green band with white daisies and aloe, turquoise flip cap at the bottom; label reads Olivia / SKIN PURIFYING / FACE WASH / with Chamomile, Aloe Vera & Green Tea Extracts / For Sensitive. About 15 cm tall and 5 cm wide, a little longer than her palm upside down (cap end pointing down, cap flipped open), squeezing a thin stream of clear gel down into her other open palm at chest height. She concentrates on it with lips pursed in a playful 'ooh'. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Copy each label exactly from its photo, sharp and upright-readable; fingers never cover the Olivia logo. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "f2",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s3.png",
+    "$SCRATCH/olivia/prod/p1.png"
+   ],
+   "prompt": "Extreme close-up macro in the same bathroom: only her two hands, bathroom tiles as a soft sage-green blur. One hand holds the OLIVIA Skin Purifying Face Wash tube from @image_2: flat turquoise squeeze tube with a crimped top, lime-green band with white daisies and aloe, turquoise flip cap at the bottom; label reads Olivia / SKIN PURIFYING / FACE WASH / with Chamomile, Aloe Vera & Green Tea Extracts / For Sensitive. About 15 cm tall and 5 cm wide, a little longer than her palm tilted cap-down with the flip cap open, the tube's daisy label large and facing the camera, a glossy ribbon of clear gel falling onto the fingers of her other open palm. Skin creases visible, natural short nude nails. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Copy each label exactly from its photo, sharp and upright-readable; fingers never cover the Olivia logo. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "f3",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s3.png"
+   ],
+   "prompt": "Same bathroom, robe, headband and light as @image_1, waist-up. She massages a light white foamy lather over both cheeks with her fingertips, eyes squeezed shut, big playful grin. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "f4",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s4.png",
+    "$SCRATCH/olivia/soul/s3.png"
+   ],
+   "prompt": "Tight close-up of her face in the bathroom from @image_2 (sage-green tiles blurred behind). White padded headband. Thin white cleansing lather over her cheeks, forehead and chin, eyes and lips clear of foam; fingertips of both hands on her cheeks. She looks into the lens with a happy closed-mouth smile. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "f5",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s3.png"
+   ],
+   "prompt": "Same bathroom, robe, headband and light as @image_1, waist-up, slightly further back. She brushes her teeth energetically with a plain white toothbrush, nose scrunched, one shoulder raised, funny face at the mirror. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "f6",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s3.png"
+   ],
+   "prompt": "Same bathroom, robe, headband and light as @image_1, chest-up, body turned side-on, looking back over her shoulder into the lens with a fresh satisfied smile, clean damp face, holding a small folded white towel at chest height. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "g1",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s2.png",
+    "$SCRATCH/olivia/prod/p2.png"
+   ],
+   "prompt": "Same bedroom as @image_1 (cream plaster wall, window-pane sunlight, cane headboard, dried flowers) and same soft warm light. She wears the peach satin robe and the wide white padded headband from @image_1. She holds the OLIVIA Clear Boost Serum bottle from @image_2: small tapered clear glass bottle with green leaf artwork, silver collar and white rubber dropper bulb; white label reads Olivia / CLEAR Boost / Serum with / TEA TREE AND ROSEMARY. About 9.5 cm tall and 4 cm wide, clearly shorter than her hand upright close to the lens in the lower-middle of the frame, label sharp and large, her other open palm presented underneath it; her smiling face is softly out of focus behind at the upper right. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Copy each label exactly from its photo, sharp and upright-readable; fingers never cover the Olivia logo. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "g2",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s4.png",
+    "$SCRATCH/olivia/soul/s2.png",
+    "$SCRATCH/olivia/prod/p2.png"
+   ],
+   "prompt": "Tight close-up in the bedroom from @image_2. White headband, peach robe. She holds the glass dropper of the serum (white rubber bulb, silver collar) beside her cheekbone, well below the eye, a single clear drop at its tip, and holds the OLIVIA Clear Boost Serum bottle from @image_3: small tapered clear glass bottle with green leaf artwork, silver collar and white rubber dropper bulb; white label reads Olivia / CLEAR Boost / Serum with / TEA TREE AND ROSEMARY. About 9.5 cm tall and 4 cm wide, clearly shorter than her hand without its dropper low in the frame near her collarbone. She looks at the camera with a sly pout. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Copy each label exactly from its photo, sharp and upright-readable; fingers never cover the Olivia logo. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "g3",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s2.png"
+   ],
+   "prompt": "Same bedroom as @image_1 (cream plaster wall, window-pane sunlight, cane headboard, dried flowers) and same soft warm light. She wears the peach satin robe and the wide white padded headband from @image_1. Chest-up. She presses both flat palms gently onto her cheeks, eyes closed, blissful calm smile, dewy skin. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "g4",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s4.png",
+    "$SCRATCH/olivia/soul/s2.png"
+   ],
+   "prompt": "Close-up in the bedroom from @image_2, three-quarter view. White headband, peach robe. She pats her neck under the jaw with the back of her fingers and looks at the camera with lips parted in a small delighted 'ooh', dewy fresh skin. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "h1",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s2.png",
+    "$SCRATCH/olivia/prod/p3.png"
+   ],
+   "prompt": "Same bedroom as @image_1 (cream plaster wall, window-pane sunlight, cane headboard, dried flowers) and same soft warm light. She wears the peach satin robe and the wide white padded headband from @image_1. Waist-up. She holds the OLIVIA Skin Sync Pink Strobe Cream tube from @image_2: slim glossy black tube with a crimped top, white Olivia logo, large vertical pink metallic letters SKIN SYNC, white script Pink Strobe Cream, 3-IN-1, PRIME MOISTURISE ILLUMINATE, silver neck and clear cap at the bottom. About 12 cm tall and 2.5 cm wide, slim like a marker pen upright beside her face at cheek height, label to camera, eyes closed in a delighted scrunchy smile. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Copy each label exactly from its photo, sharp and upright-readable; fingers never cover the Olivia logo. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "h2",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s4.png",
+    "$SCRATCH/olivia/prod/p3.png"
+   ],
+   "prompt": "Same close-up, light and room as @image_1. She holds the OLIVIA Skin Sync Pink Strobe Cream tube from @image_2: slim glossy black tube with a crimped top, white Olivia logo, large vertical pink metallic letters SKIN SYNC, white script Pink Strobe Cream, 3-IN-1, PRIME MOISTURISE ILLUMINATE, silver neck and clear cap at the bottom. About 12 cm tall and 2.5 cm wide, slim like a marker pen diagonally in front of one eye, covering that eye, label to camera, and smiles at the lens with the other eye. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Copy each label exactly from its photo, sharp and upright-readable; fingers never cover the Olivia logo. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "h3",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s4.png"
+   ],
+   "prompt": "Same close-up, headband, robe, light and room as @image_1, face turned three-quarter. A small swipe of pearly pale-pink shimmering cream sits on her cheekbone, well below the eye. She gives the camera a confident side-eye and a small smile. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "h4",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s4.png"
+   ],
+   "prompt": "Same close-up, headband, robe, light and room as @image_1. She blends cream over both cheekbones with the fingertips of both hands, sweeping upward, eyes glancing sideways, lips in a playful 'ooh'. Her cheekbones have a soft pearly pink sheen. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "h5",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s4.png"
+   ],
+   "prompt": "Same close-up, headband, robe and room as @image_1, but framed even tighter on her face turned three-quarter toward the window light, her fingertips resting at her jaw. High cheekbones catch the light with a luminous natural pearly glow. Dreamy confident look into the lens. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "i1",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s5.png"
+   ],
+   "prompt": "Same dim room, window and hard golden sunbeam as @image_1. She stands side-on at the window in the peach satin robe and white headband, seen from the hips up, one arm raised pulling the cord of the linen blind so that sunlight floods onto her face; eyes squinting, big happy smile. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "i2",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s5.png",
+    "$SCRATCH/olivia/prod/p4.png"
+   ],
+   "prompt": "Same dim room, robe, headband and hard golden sunbeam as @image_1. Chin lifted, eyes closed, smiling into the sun, she holds the OLIVIA Ultra Protect++ sunscreen tube from @image_2: flat turquoise squeeze tube with a crimped top, orange band, white daisies, purple round SPF 50 badge, glossy orange cap at the bottom; label reads Olivia / ULTRA PROTECT ++ / SUNSCREEN / With Chamomile & Licorice / SPF 50. About 12 cm tall and 4.5 cm wide, about as long as her palm at chest height in the sunbeam with both hands, label to camera, thumb flipping its orange cap. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Copy each label exactly from its photo, sharp and upright-readable; fingers never cover the Olivia logo. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "i3",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s5.png",
+    "$SCRATCH/olivia/prod/p4.png"
+   ],
+   "prompt": "Same dim room, robe, headband and hard golden sunbeam as @image_1. She stretches her arm toward the lens holding the OLIVIA Ultra Protect++ sunscreen tube from @image_2: flat turquoise squeeze tube with a crimped top, orange band, white daisies, purple round SPF 50 badge, glossy orange cap at the bottom; label reads Olivia / ULTRA PROTECT ++ / SUNSCREEN / With Chamomile & Licorice / SPF 50. About 12 cm tall and 4.5 cm wide, about as long as her palm large and sharp in the lower-middle of the frame, tilted slightly, brightly lit by the sun, label to camera; her smiling face is out of focus in shadow behind it. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Copy each label exactly from its photo, sharp and upright-readable; fingers never cover the Olivia logo. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "i4",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s5.png",
+    "$SCRATCH/olivia/prod/p4.png"
+   ],
+   "prompt": "Extreme close-up in the same hard golden sunbeam: only her hands, dark warm blurred background with a hint of peach satin. One hand holds the OLIVIA Ultra Protect++ sunscreen tube from @image_2: flat turquoise squeeze tube with a crimped top, orange band, white daisies, purple round SPF 50 badge, glossy orange cap at the bottom; label reads Olivia / ULTRA PROTECT ++ / SUNSCREEN / With Chamomile & Licorice / SPF 50. About 12 cm tall and 4.5 cm wide, about as long as her palm tilted with the orange cap flipped open and pointing down, SPF 50 badge visible, squeezing a line of smooth white cream along the index and middle fingers of her other hand. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Copy each label exactly from its photo, sharp and upright-readable; fingers never cover the Olivia logo. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "i5",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s4.png",
+    "$SCRATCH/olivia/soul/s5.png"
+   ],
+   "prompt": "Extreme close-up of the side of her face, cheek, eye and corner of her smile filling the frame, in the hard golden sunbeam and dark room from @image_2, white headband at the edge. Healthy hydrated skin with visible pores and fine vellus hair; her two fingers finish blending the last sheer trace of white sunscreen into her cheek. Eye looks into the lens. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ },
+ {
+  "label": "j",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/soul/s6.png",
+    "$SCRATCH/olivia/prod/p1.png",
+    "$SCRATCH/olivia/prod/p2.png",
+    "$SCRATCH/olivia/prod/p3.png",
+    "$SCRATCH/olivia/prod/p4.png"
+   ],
+   "prompt": "Keep the image exactly the same, but place four products standing upright in a neat row on the black tray, evenly spaced, labels facing the camera, from left to right: the OLIVIA Skin Purifying Face Wash tube from @image_2: flat turquoise squeeze tube with a crimped top, lime-green band with white daisies and aloe, turquoise flip cap at the bottom; label reads Olivia / SKIN PURIFYING / FACE WASH / with Chamomile, Aloe Vera & Green Tea Extracts / For Sensitive. About 15 cm tall and 5 cm wide, a little longer than her palm; the OLIVIA Clear Boost Serum bottle from @image_3: small tapered clear glass bottle with green leaf artwork, silver collar and white rubber dropper bulb; white label reads Olivia / CLEAR Boost / Serum with / TEA TREE AND ROSEMARY. About 9.5 cm tall and 4 cm wide, clearly shorter than her hand; the OLIVIA Skin Sync Pink Strobe Cream tube from @image_4: slim glossy black tube with a crimped top, white Olivia logo, large vertical pink metallic letters SKIN SYNC, white script Pink Strobe Cream, 3-IN-1, PRIME MOISTURISE ILLUMINATE, silver neck and clear cap at the bottom. About 12 cm tall and 2.5 cm wide, slim like a marker pen; the OLIVIA Ultra Protect++ sunscreen tube from @image_5: flat turquoise squeeze tube with a crimped top, orange band, white daisies, purple round SPF 50 badge, glossy orange cap at the bottom; label reads Olivia / ULTRA PROTECT ++ / SUNSCREEN / With Chamomile & Licorice / SPF 50. About 12 cm tall and 4.5 cm wide, about as long as her palm. All four stand on the same line with soft contact shadows and true relative heights (face wash tallest, serum shortest). She is mid-sentence, warm smile. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Copy each label exactly from its photo, sharp and upright-readable; fingers never cover the Olivia logo. Same woman as @image_1: identical face, bone structure, skin tone, small marks and hair. Natural unretouched skin with visible pores. Real creator-shot phone video still, vertical 9:16, one full-frame photograph. Correct hands with five fingers. No captions, no other text, logos or products."
+  }
+ }
+]
