@@ -6,3 +6,16 @@ rv1_tablet,argo,muse-video-2,done,0.0302,132,/tmp/claude-0/s/909264505517/scratc
 music_v1,argolink,seed-audio-1.5,done,0.016,8,used in reel
 music_v2,argolink,seed-audio-1.5,done,0.016,8,alternate
 soul_frames_x2,higgsfield,soul_2,done,0,,2 x 0.12 credits = 0.24 credits (cdf83674 stall, a385a246 tablet)
+r2_pos,argo,nano-banana-2.1,done,0.02,34,/tmp/claude-0/s/909264505517/scratchpad/respark/edits/r2_pos.png
+r3_whatsapp,argo,nano-banana-2.1,done,0.02,49,/tmp/claude-0/s/909264505517/scratchpad/respark/edits/r3_whatsapp.png
+r4_catalog,argo,nano-banana-2.1,done,0.02,173,/tmp/claude-0/s/909264505517/scratchpad/respark/edits/r4_catalog.png
+r5_member,argo,nano-banana-2.1,done,0.02,57,/tmp/claude-0/s/909264505517/scratchpad/respark/edits/r5_member.png
+r6_inventory,argo,nano-banana-2.1,done,0.02,57,/tmp/claude-0/s/909264505517/scratchpad/respark/edits/r6_inventory.png
+rv2_pos,argo,muse-video-2,done,0.0302,91,/tmp/claude-0/s/909264505517/scratchpad/respark/clips/rv2_pos.mp4 (00392333-48aa-4b2b-9190-d8d7c2777f21)
+rv3_whatsapp,argo,muse-video-2,done,0.0302,91,/tmp/claude-0/s/909264505517/scratchpad/respark/clips/rv3_whatsapp.mp4 (b3e2b0ea-8cbf-41a3-a91d-1ea8b77e80fa)
+rv4_catalog,argo,muse-video-2,done,0.0302,81,/tmp/claude-0/s/909264505517/scratchpad/respark/clips/rv4_catalog.mp4 (add06453-e1b1-4917-a39b-2b5288cee372)
+rv5_member,argo,muse-video-2,done,0.0302,92,/tmp/claude-0/s/909264505517/scratchpad/respark/clips/rv5_member.mp4 (b7d5c9af-7911-43e3-abd1-c2cee397e221)
+rv6_inventory,argo,muse-video-2,done,0.0302,82,/tmp/claude-0/s/909264505517/scratchpad/respark/clips/rv6_inventory.mp4 (4ac5692d-a728-4f34-8151-ce14885fddd8)
+music_v3,argolink,seed-audio-1.5,done,0.03,15,v2 alternate
+music_v4,argolink,seed-audio-1.5,done,0.03,15,used in v2
+soul_features_x5,higgsfield,soul_2,done,0,,5 x 0.12 = 0.6 credits (b390efe2 pos, 11f54fce whatsapp, 4b5489a2 catalog, bbaf7c93 membership, c8299e0b inventory)

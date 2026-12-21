@@ -1,0 +1,77 @@
+[
+ {
+  "label": "r2_pos",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/respark/soul/s2.png",
+    "$SCRATCH/respark/feat/POS_Billing-Software-1.png"
+   ],
+   "prompt": "Edit @image_1. Replace the content of the laptop screen in the foreground with the billing software screen shown on the laptop in @image_2: the white RESPARK POS interface with the red-and-charcoal RESPARK wordmark at top left, a row of tabs, service category buttons on the left, the service table with prices in the middle and blue action buttons at the bottom right, crisp, filling the laptop screen with correct perspective. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ },
+ {
+  "label": "r3_whatsapp",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/respark/soul/s3.png",
+    "$SCRATCH/respark/feat/Whats-App-marketing.png"
+   ],
+   "prompt": "Edit @image_1. Replace the content of the smartphone screen she holds with the chat screen shown on the phone in @image_2: a chat from RESPARK with the red-and-charcoal RESPARK logo header and promotional offer images ('Summer OFFER' style salon offer cards), crisp and filling the phone screen with correct perspective. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ },
+ {
+  "label": "r4_catalog",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/respark/soul/s4.png",
+    "$SCRATCH/respark/feat/Digital-Catalog.png"
+   ],
+   "prompt": "Edit @image_1. Replace the phone screen content with the digital catalog app screen shown on the phone in @image_2 (pink and white BEAUTY & HAIR catalog with service photos, Trending and Our Services sections, a pink Book Appointment button), crisp, filling the phone screen. Replace the garbled printed card on the acrylic standee with the RESPARK standee card shown in @image_2: the red-and-charcoal RESPARK logo at the top, a QR code, and 'Scan the QR code to view our Catalogue & Offers' in small dark text; remove all other garbled words. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ },
+ {
+  "label": "r5_member",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/respark/soul/s5.png",
+    "$SCRATCH/respark/feat/Membership.png"
+   ],
+   "prompt": "Edit @image_1. Replace the garbled text on the gold card with the design of the gold membership card in @image_2: elegant script 'Gold' with 'Member' beneath on the gold background, and small 'Member no.' and 'Valid till' lines at the bottom, no other text. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ },
+ {
+  "label": "r6_inventory",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/respark/soul/s6.png",
+    "$SCRATCH/respark/feat/Inventory-Management-1.png"
+   ],
+   "prompt": "Edit @image_1. Replace the content of the tablet screen with the inventory software screen shown in @image_2: the white RESPARK interface with the RESPARK wordmark at top left, a left menu, coloured summary tiles (purple, green, red, yellow) at the top, inventory and product summary numbers, and a row of top-selling product thumbnails, crisp, filling the tablet screen. Make all labels on the boxes and bottles on the shelves plain and unreadable (no words), keeping their colours. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ }
+]

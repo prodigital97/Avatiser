@@ -1,21 +1,32 @@
 #!/usr/bin/env python3
-"""ReSpark × BBD Vadodara 2027 exhibitor announcement (7.7 s, 1080x1920, 30 fps).
+"""ReSpark × BBD Vadodara 2027 exhibitor announcement (14.6 s, 1080x1920, 30 fps).
 
-Usage: python3 -I build.py WORK_DIR BBD_LOGO.png OUT.mp4 [--stall "Stall No. 12"]
+Usage: python3 -I build.py WORK_DIR BBD_LOGO.png OUT.mp4 [--stall "Stall No. 12"] [--music music_v4.wav]
 
-WORK_DIR holds clips/rv0_stall.mp4, clips/rv1_tablet.mp4 (Muse Video 2), dl/Respark_new_logo.png
-(transparent logo from respark.in) and audio/music_v1.wav (Seed Audio 1.5).
+WORK_DIR holds clips/rv*.mp4 (Muse Video 2), dl/Respark_new_logo.png (logo from respark.in),
+feat/<client>.png and feat/Group-1171277080.png (client logos and Google-rating badge from respark.in)
+and audio/<music> (Seed Audio 1.5).
 
-Cuts sit on the music's hits: 0–32 hook (spark impact at 1.07 s) · 32–80 stall · 80–114 tablet ·
-114–231 end card (big hit at 3.79 s).
+Cuts sit on music_v4's 128 BPM grid: spark impact 1.16 s, drops at 5.61 s and 9.12 s, end card 10.3 s.
 """
 import os, subprocess, sys, tempfile
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 FPS, W, H = 30, 1080, 1920
-HOOK, STALL, TAB, END = 32, 80, 114, 231
 RED, CHAR, INK = (236, 37, 39), (58, 58, 60), (18, 18, 18)
 FD = "/usr/share/fonts/opentype/inter/"
+HOOK = 35
+# clip, start (s), end frame, caption title, caption line, caption y
+SHOTS = [("rv0_stall", 0.5, 77, None, None, 1530),
+         ("rv1_tablet", 0.6, 105, "ONLINE APPOINTMENTS", "Clients book their stylist 24/7", 1450),
+         ("rv2_pos", 0.5, 133, "POS BILLING", "Invoices on WhatsApp & SMS", 1640),
+         ("rv3_whatsapp", 0.5, 168, "WHATSAPP MARKETING", "Offers & birthday wishes, automated", 150),
+         ("rv4_catalog", 0.5, 197, "DIGITAL CATALOG", "Services & offers in one scan", 150),
+         ("rv5_member", 0.5, 225, "MEMBERSHIP & LOYALTY", "Packages applied at checkout", 1450),
+         ("rv6_inventory", 0.5, 253, "INVENTORY", "Real-time stock & low-stock alerts", 1500)]
+TRUST, END = 309, 437
+CLIENTS = ["tonyguy", "Javed-Habib", "naturals", "radisson-blue", "lyra", "tbc",
+           "monsoon", "signature", "four-fountains", "sohum-spa", "skinpro", "Eloras"]
 def font(w, s): return ImageFont.truetype(f"{FD}Inter-{w}.otf", s)
 def ease(t): t = min(1, max(0, t)); return 1 - (1 - t) ** 3
 def run(c): subprocess.run(c, check=True)
@@ -57,34 +68,67 @@ def hook_frames(out, logo):
         im.save(f"{out}/{f:04d}.png")
 
 
-def caption_png(path, lines, start, n, style):
-    """PNG sequence of animated captions for an overlay (RGBA)."""
+def caption_png(path, n, title, line, y0, stall=False):
+    """RGBA overlay frames: red feature pill + white benefit line (or the stall caption)."""
     os.makedirs(path, exist_ok=True)
     for f in range(n):
         lay = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(lay)
-        if style == "stall":
-            a = ease((f - start) / 6)
-            if a > 0:
+        a = ease((f - 3) / 6)
+        if a > 0:
+            y = y0 + round(26 * (1 - a))
+            if stall:
                 f1, f2 = font("SemiBold", 50), font("ExtraBold", 74)
-                y = 1530 + round(28 * (1 - a))
-                w = max(d.textlength(lines[0], font=f1), d.textlength(lines[1], font=f2)) + 80
+                t1, t2 = "ReSpark is exhibiting at", "BBD VADODARA 2027"
+                w = max(d.textlength(t1, font=f1), d.textlength(t2, font=f2)) + 80
                 d.rounded_rectangle(((W - w) / 2, y - 30, (W + w) / 2, y + 170), 26, fill=(18, 18, 18, int(200 * a)))
-                text_c(d, y, lines[0], f1, (255, 255, 255, int(255 * a)))
-                text_c(d, y + 66, lines[1], f2, RED + (int(255 * a),))
-        else:  # three feature words pop one after another
-            fb = font("ExtraBold", 70)
-            for i, word in enumerate(lines):
-                a = ease((f - start - i * 9) / 4)
-                if a <= 0: continue
-                y = 1340 + i * 120
-                w = d.textlength(word, font=fb) + 70
-                d.rounded_rectangle(((W - w) / 2, y - 14, (W + w) / 2, y + 96), 18, fill=RED + (int(235 * a),))
-                text_c(d, y, word, fb, (255, 255, 255, int(255 * a)))
+                text_c(d, y, t1, f1, (255, 255, 255, int(255 * a)))
+                text_c(d, y + 66, t2, f2, RED + (int(255 * a),))
+            else:
+                ft, fl = font("ExtraBold", 66), font("SemiBold", 42)
+                wt = d.textlength(title, font=ft) + 76
+                d.rounded_rectangle(((W - wt) / 2, y, (W + wt) / 2, y + 104), 22, fill=RED + (int(240 * a),))
+                text_c(d, y + 14, title, ft, (255, 255, 255, int(255 * a)))
+                a2 = ease((f - 7) / 6)
+                if a2 > 0:
+                    wl = d.textlength(line, font=fl) + 60
+                    d.rounded_rectangle(((W - wl) / 2, y + 122, (W + wl) / 2, y + 196), 18, fill=(18, 18, 18, int(190 * a2)))
+                    text_c(d, y + 134, line, fl, (255, 255, 255, int(255 * a2)))
         lay.save(f"{path}/{f:04d}.png")
 
 
-def end_frames(out, logo, bbd, stall):
-    n = END - TAB
+def trust_frames(out, work, n):
+    """Dark card: 'Trusted by top salon & spa brands', 12 client logo cards pop in, Google 4.8 badge."""
+    cards = [ImageOps.contain(Image.open(f"{work}/feat/{c}.png").convert("RGBA"), (300, 300)) for c in CLIENTS]
+    gb = Image.open(f"{work}/feat/Group-1171277080.png").convert("RGBA")
+    gb = gb.resize((420, round(gb.height * 420 / gb.width)), Image.LANCZOS)
+    ft, fr = font("SemiBold", 48), font("ExtraBold", 70)
+    cw, ch, gx, gy = 300, 209, 30, 26
+    x0 = (W - (3 * cw + 2 * gx)) // 2
+    for f in range(n):
+        im = Image.new("RGBA", (W, H), INK + (255,)); d = ImageDraw.Draw(im)
+        a = ease(f / 5)
+        text_c(d, 230 + round(20 * (1 - a)), "TRUSTED BY", ft, (255, 255, 255, int(255 * a)))
+        text_c(d, 295 + round(20 * (1 - a)), "TOP SALON & SPA BRANDS", fr, RED + (int(255 * a),))
+        for i, c in enumerate(cards):
+            t = ease((f - 4 - i * 1.5) / 5)
+            if t <= 0: continue
+            r, k = divmod(i, 3)
+            sc = 0.85 + 0.15 * t
+            cc = c.resize((round(c.width * sc), round(c.height * sc)), Image.LANCZOS)
+            cc.putalpha(cc.getchannel("A").point(lambda v: int(v * t)))
+            cx = x0 + k * (cw + gx) + (cw - cc.width) // 2
+            cy = 470 + r * (ch + gy) + (ch - cc.height) // 2
+            im.alpha_composite(cc, (cx, cy))
+        t = ease((f - 24) / 6)
+        if t > 0:
+            g = gb.copy(); g.putalpha(g.getchannel("A").point(lambda v: int(v * t)))
+            im.alpha_composite(g, ((W - gb.width) // 2, 1480 + round(20 * (1 - t))))
+        if f >= n - 2:
+            im = Image.blend(im.convert("RGB"), Image.new("RGB", (W, H), "white"), 0.5 if f == n - 2 else 0.85).convert("RGBA")
+        im.convert("RGB").save(f"{out}/{f:04d}.png")
+
+
+def end_frames(out, logo, bbd, stall, n):
     lg = logo.resize((860, round(logo.height * 860 / logo.width)))
     bb = bbd.resize((520, round(bbd.height * 520 / bbd.width)))
     fm, fb, fs, fx = font("Medium", 44), font("ExtraBold", 58), font("SemiBold", 40), font("Bold", 46)
@@ -131,24 +175,32 @@ def main():
     a = sys.argv[1:]
     work, bbd_path, out = a[0], a[1], a[2]
     stall = a[a.index("--stall") + 1].upper() if "--stall" in a else None
+    music = a[a.index("--music") + 1] if "--music" in a else "music_v4.wav"
     tmp = tempfile.mkdtemp()
     logo = Image.open(f"{work}/dl/Respark_new_logo.png").convert("RGBA")
     bbd = Image.open(bbd_path).convert("RGB")
     enc = ["-c:v", "libx264", "-crf", "14", "-pix_fmt", "yuv420p"]
     vf = f"fps={FPS},scale={W}:{H}:flags=lanczos,setsar=1"
-    for name, fn in (("hook", lambda p: hook_frames(p, logo)), ("end", lambda p: end_frames(p, logo, bbd, stall))):
+    parts = []
+    def seq(name, fn):
         os.makedirs(f"{tmp}/{name}"); fn(f"{tmp}/{name}")
         run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", f"{tmp}/{name}/%04d.png", *enc, f"{tmp}/{name}.mp4"])
-    caption_png(f"{tmp}/cap1", ["ReSpark is exhibiting at", "BBD VADODARA 2027"], 6, STALL - HOOK, "stall")
-    caption_png(f"{tmp}/cap2", ["BILLING", "APPOINTMENTS", "WHATSAPP"], 2, TAB - STALL, "words")
-    for clip, ss, n, cap, nm in (("rv0_stall", 0.5, STALL - HOOK, "cap1", "s1"), ("rv1_tablet", 0.6, TAB - STALL, "cap2", "s2")):
+        parts.append(name)
+    seq("hook", lambda p: hook_frames(p, logo))
+    prev = HOOK
+    for i, (clip, ss, endf, title, line, y) in enumerate(SHOTS):
+        n = endf - prev; prev = endf
+        caption_png(f"{tmp}/cap{i}", n, title, line, y, stall=title is None)
         run(["ffmpeg", "-v", "error", "-y", "-ss", str(ss), "-i", f"{work}/clips/{clip}.mp4", "-framerate", str(FPS),
-             "-i", f"{tmp}/{cap}/%04d.png", "-filter_complex", f"[0:v]{vf}[v];[v][1:v]overlay=0:0",
-             "-frames:v", str(n), "-an", *enc, f"{tmp}/{nm}.mp4"])
+             "-i", f"{tmp}/cap{i}/%04d.png", "-filter_complex", f"[0:v]{vf}[v];[v][1:v]overlay=0:0",
+             "-frames:v", str(n), "-an", *enc, f"{tmp}/s{i}.mp4"])
+        parts.append(f"s{i}")
+    seq("trust", lambda p: trust_frames(p, work, TRUST - prev))
+    seq("end", lambda p: end_frames(p, logo, bbd, stall, END - TRUST))
     with open(f"{tmp}/list.txt", "w") as fh:
-        for p in ("hook", "s1", "s2", "end"): fh.write(f"file '{tmp}/{p}.mp4'\n")
+        for p in parts: fh.write(f"file '{tmp}/{p}.mp4'\n")
     dur = END / FPS
-    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{tmp}/list.txt", "-i", f"{work}/audio/music_v1.wav",
+    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{tmp}/list.txt", "-i", f"{work}/audio/{music}",
          "-filter_complex", f"[1:a]apad,atrim=0:{dur},afade=t=out:st={dur - 0.4}:d=0.4,loudnorm=I=-14:TP=-1:LRA=11,aresample=48000[a]",
          "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-crf", "16", "-preset", "slow", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "192k", "-t", f"{dur}", "-movflags", "+faststart", out])

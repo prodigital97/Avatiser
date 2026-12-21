@@ -1,0 +1,82 @@
+[
+ {
+  "label": "rv2_pos",
+  "edit_window": "use 0.5\u20131.45 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical video, 24 fps, natural motion, light held constant. Slow push-in toward the laptop screen; the receptionist's fingers tap the trackpad and the client behind smiles and raises her phone. The RESPARK logo and the software screens stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/respark/edits/r2_pos.png"
+   }
+  }
+ },
+ {
+  "label": "rv3_whatsapp",
+  "edit_window": "use 0.5\u20131.7 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical video, 24 fps, natural motion, light held constant. Static close shot: she glances from the phone to the camera with a delighted smile, raising her eyebrows; her thumb scrolls the chat gently up. The phone stays facing the camera. The RESPARK logo and the software screens stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/respark/edits/r3_whatsapp.png"
+   }
+  }
+ },
+ {
+  "label": "rv4_catalog",
+  "edit_window": "use 0.5\u20131.45 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical video, 24 fps, natural motion, light held constant. Static shot with a slight push-in: the hand lowers the phone a little toward the QR standee as the catalog on the screen scrolls smoothly; the standee stays fixed and readable. The RESPARK logo and the software screens stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/respark/edits/r4_catalog.png"
+   }
+  }
+ },
+ {
+  "label": "rv5_member",
+  "edit_window": "use 0.5\u20131.45 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical video, 24 fps, natural motion, light held constant. Static shot: the stylist hands the gold card forward and the client takes it with a happy laugh, both smiling; the card stays sharp and facing the camera. The RESPARK logo and the software screens stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/respark/edits/r5_member.png"
+   }
+  }
+ },
+ {
+  "label": "rv6_inventory",
+  "edit_window": "use 0.5\u20131.45 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical video, 24 fps, natural motion, light held constant. Slow push-in: the manager tilts the tablet slightly toward the camera and taps a tile on the screen with his thumb, smiling confidently; shelves stay still behind him. The RESPARK logo and the software screens stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/respark/edits/r6_inventory.png"
+   }
+  }
+ }
+]
