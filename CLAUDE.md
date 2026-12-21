@@ -14,3 +14,8 @@ Video is billed per second and the edit keeps only 1–2 s of each clip, so leng
 - **Go one step longer only when the beats need it, and say why in the job list:** a two-beat action (grip then squeeze), or a start-to-end-frame move with real travel (a reveal, a landing). Don't add seconds for "handles" or safety.
 - **Before rendering, write each clip's planned edit window** (e.g. "use 0.5–1.8 s"). If the window fits inside the minimum, render the minimum.
 - This overrides longer defaults in skills and templates (e.g. the 8 s Seedance motion block in beauty-campaign-director).
+
+## Ask before generating, and work in small batches
+
+- **Ask the user before every generation round** (images or video): say what will be made, how many, on which model and the cost. An approval covers only what was described; ask again for retakes or extras.
+- **Never generate a full set of images at once.** Make a small first batch (one to four), show it, and continue only after the user approves the look.

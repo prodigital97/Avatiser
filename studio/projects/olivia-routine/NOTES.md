@@ -1,4 +1,4 @@
-# Olivia four-step routine reel (for BBD Vadodara 2027), in progress
+# Olivia four-step routine reel (for BBD Vadodara 2027)
 
 Reference: instagram.com/reel/DUkmqVwkiZg, 44.5 s creator routine reel. We keep the structure and timing only: own script, voice, music, set and wardrobe.
 Structure: 0-10.3 talk to camera with six hands offering products, 10.3 sip "hydration break", 12.1 mirror laugh + focus-mode menu overlay, 13.9 headband,
@@ -21,7 +21,14 @@ H a8870323-a896-4ae5-82e2-7544ecb88cff (recommended) · I 1457009f-b2a0-4039-b2e
 ## Frames
 Client direction: don't swap the face into Anna's frames, generate every shot fresh with the face as reference. jobs/make_shots.py writes 28 Muse Image 2 jobs (sheet + portrait + packshots as references, $0.004 each); it replaces make_frames.py, which now only supplies the pack descriptions.
 Findings: Muse Image 2 copies the Olivia labels accurately when the pack is generated in the shot, but returns the input unchanged when asked to add a pack to an existing frame. Face swaps on it went tan with brown lips; Nano Banana 2.1 swaps kept Anna's darker hands and legs. Fresh generation fixed both.
-Frames are not committed (regenerate from shots.json). Next: jobs/make_clips.py, 28 Muse Video 2 clips.
+Frames are not committed (regenerate from shots.json). 
+
+## Clips and edit
+jobs/make_clips.py: 28 Muse Video 2 clips (720p, $0.90, no retakes). Talking shots a1, a2, j use reference mode with the voice slice; their audio lines up with the slice at 0.0 s offset, so clips start at 0 and the clean voiceover sits on top.
+build.py cuts 44.9 s at 1080x1920, 30 fps: cuts from b to i5 snap to the music's half-beat (0.2456 s, phase 0.2045); routine voice lines run at 1.07x. Focus menu, product pop-ups, captions and end card are drawn in code.
+Avoided moments: g2 1.0-2.2 s (dropper passes near the eye), i3 0.3-0.6 s (label blur). h1 has white specks on the throat, removed in fix_neck(). h2 after 2 s shows a mark on the forearm (not used).
+Render: build.py WORK OUT --part i/4 (four in parallel), then --join 4. Needs scipy (cutouts) and opencv-python-headless. Cutouts: jobs/cutouts.py.
+Event details on the end card come from the BBD poster: 6 & 7 January 2027, Regenta Inn by Royal Orchid Hotels, Sayajiganj, Vadodara. Label the post as AI-generated content.
 
 ## Audio
 audio/vo_v1.m4a (Seed Audio 1.5, word-perfect), audio/music_v1.m4a (44.9 s electro-funk, ends on a hit). Both independent of the model's face.
