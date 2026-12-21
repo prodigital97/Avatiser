@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """ReSpark × BBD Vadodara 2027 exhibitor announcement (14.6 s, 1080x1920, 30 fps).
 
-Usage: python3 -I build.py WORK_DIR BBD_LOGO.png OUT.mp4 [--stall "Stall No. 12"] [--music music_v4.wav]
+Usage: python3 -I build.py WORK_DIR BBD_LOGO.png OUT.mp4 [--stall "Stall No. 12"] [--music music_v4.m4a]
 
 WORK_DIR holds clips/rv*.mp4 (Muse Video 2), dl/Respark_new_logo.png (logo from respark.in),
 feat/<client>.png and feat/Group-1171277080.png (client logos and Google-rating badge from respark.in)
@@ -175,7 +175,7 @@ def main():
     a = sys.argv[1:]
     work, bbd_path, out = a[0], a[1], a[2]
     stall = a[a.index("--stall") + 1].upper() if "--stall" in a else None
-    music = a[a.index("--music") + 1] if "--music" in a else "music_v4.wav"
+    music = a[a.index("--music") + 1] if "--music" in a else "music_v4.m4a"
     tmp = tempfile.mkdtemp()
     logo = Image.open(f"{work}/dl/Respark_new_logo.png").convert("RGBA")
     bbd = Image.open(bbd_path).convert("RGB")

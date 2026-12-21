@@ -1,0 +1,65 @@
+{
+ "_note": "Rebuild the BBD reel: recover_assets.py this file WORK --poster <client poster PDF>, then build.py WORK OUT.mp4. Logo-edited stills (edits/) were not kept; the Muse clips below already contain them.",
+ "argo_videos": {
+  "clips/m00_phone.mp4": "8e4d6e37-9659-45fa-833b-caec752309a6",
+  "clips/m01_wall.mp4": "9a76f7af-30c6-4bd9-a1d4-7802c0d587a4",
+  "clips/m02_brushes.mp4": "63868bdf-5d8e-430b-9871-5d5b355760b1",
+  "clips/m03_chai.mp4": "4188282a-f146-4450-93f1-17c41d41f006",
+  "clips/m04_visitor.mp4": "f9585c55-2b87-4bc5-b541-4b0faa2e42bb",
+  "clips/m05_gyk.mp4": "7dacd8e3-0307-436f-a5b2-2dc931642909",
+  "clips/m06_bluesky.mp4": "86360aef-c2bd-4aaf-811f-604fb7fc595f",
+  "clips/m07_facial.mp4": "a22df2df-4d25-4149-a62e-f080d83d189e",
+  "clips/m08_makeup.mp4": "d74bd132-2738-4217-b02d-77d59d3d57f5",
+  "clips/m09_brows.mp4": "91bbd13b-90fe-4de1-bb76-0e90c469ac93",
+  "clips/m10_lash.mp4": "e4db27be-951d-4f75-9cc1-92ce2f4d20ab",
+  "clips/m11_cheers.mp4": "8601a5fe-9b75-4432-9467-33065257b694",
+  "clips/m12_blowdry.mp4": "ab3d2f14-6f07-4d25-9614-3b2cff7dc29f",
+  "clips/m13_olivia.mp4": "d5c6bf59-8923-4f61-9f1a-3d389370f678",
+  "clips/m14_handshake.mp4": "19277ca6-5aaa-4f9c-bed8-84e460d65744",
+  "clips/m15_ballroom.mp4": "95a4e550-b0d4-4a82-b4e6-95b9e128c883",
+  "clips/m16_ikonic.mp4": "0708e0d6-d051-4e44-8d7a-74785153a0d5"
+ },
+ "urls": {
+  "soul/s00.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_140301_57508958-baf7-4554-b155-62e00f33aaaf.png",
+  "soul/s01.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_140305_6aa9a299-7789-4a8e-b929-4eacb22109c6.png",
+  "soul/s02.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_140511_7f8fb7a6-93cd-4ac7-97d6-25d6c7a472a2.png",
+  "soul/s03.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_140307_8c5e64c0-4bfd-45e5-a008-0d0988d11837.png",
+  "soul/s04.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_140308_b8118928-0d40-4156-979b-1b5287262b06.png",
+  "soul/s05.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_140308_f9493450-7c4f-45bc-92a3-975df6bd094c.png",
+  "soul/s06.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_140309_3633f63f-6f3b-4c88-b1fa-e416682a547d.png",
+  "soul/s07.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_140309_49955a3c-768c-4bca-be02-41498218eb86.png",
+  "soul/s08.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_140313_6895e27b-1194-4b31-baaa-d917c26c758f.png",
+  "soul/s09.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_140511_c2e95e66-fdd5-439e-860a-f7ff9b2d0a0b.png",
+  "soul/s10.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_140512_57b26414-1c05-4596-8eae-4e2741a7c321.png",
+  "soul/s11.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_140512_f5afea6a-98b8-4135-abe7-21be7df8b922.png",
+  "soul/s12.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_140513_10dd15fc-b519-4aed-8791-b6b28878d677.png",
+  "soul/s13.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_140513_90e6ef40-6ca8-41d4-828a-dd6f49b00e8d.png",
+  "soul/s14.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_140514_82745203-baad-4fd5-aeb2-ba69e305a029.png",
+  "soul/s15.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_140514_9a423903-9bb9-4b9c-b8d8-ea73e42a33d2.png",
+  "soul/s16.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_141107_42e2302b-a1de-48bc-a208-03a1251d0e2d.png"
+ },
+ "repo_files": {
+  "audio/music_v2.m4a": "studio/projects/bbd-vadodara/audio/music_v2.m4a",
+  "audio/music_v1.m4a": "studio/projects/bbd-vadodara/audio/music_v1.m4a"
+ },
+ "poster_crops": {
+  "logos/ikonic_bbd.png": [
+   624,
+   198,
+   1135,
+   633
+  ],
+  "logos/footer.png": [
+   66,
+   2228,
+   1683,
+   2355
+  ],
+  "logos/bbd.png": [
+   633,
+   387,
+   1135,
+   624
+  ]
+ }
+}

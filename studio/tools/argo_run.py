@@ -20,7 +20,9 @@ import base64, csv, json, mimetypes, os, sys, time, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 
 BASE = "https://argolink.io/v1"
-HDR = {"Authorization": "Bearer proxy-injected"}
+# Key: ARGOLINK_API_KEY on a local machine; in the Claude cloud session the proxy injects it.
+HDR = {"Authorization": "Bearer " + os.environ.get("ARGOLINK_API_KEY", "proxy-injected"),
+       "User-Agent": "curl/8.5.0"}  # the default Python agent is refused on some ArgoLink paths
 PRICE = {"seedream-5.5": {"1k": 0.01, "2k": 0.0175, "ref": 0.004},
          "nano-banana-pro": {"1k": 0.03, "2k": 0.03, "4k": 0.03},
          "nano-banana-3": {"1k": 0.02, "2k": 0.02, "4k": 0.025},

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """BBD Vadodara 2027 promo reel: cut to the Pinterest reference's exact frame timing.
 
-Usage: python3 -I build.py WORK_DIR OUT.mp4 [--music music_v2.wav] [--music-offset 0.05]
+Usage: python3 -I build.py WORK_DIR OUT.mp4 [--music music_v2.m4a] [--music-offset 0.05]
 
 WORK_DIR holds:
   clips/m00_phone.mp4 … m16_ikonic.mp4   Muse Video 2 clips (720x1280, 24 fps, 4 s)
@@ -94,7 +94,7 @@ def render_endcard(work, out_dir, n):
 def main():
     a = sys.argv[1:]
     work, out = a[0], a[1]
-    music = a[a.index("--music") + 1] if "--music" in a else "music_v2.wav"
+    music = a[a.index("--music") + 1] if "--music" in a else "music_v2.m4a"
     moff = float(a[a.index("--music-offset") + 1]) if "--music-offset" in a else 0.05
     tmp = tempfile.mkdtemp()
     vf = f"fps={FPS},scale={W}:{H}:flags=lanczos,setsar=1"

@@ -1,0 +1,55 @@
+{
+ "_note": "Rebuild the ReSpark video: recover_assets.py this file WORK --poster <BBD poster PDF> (for the BBD logo), then build.py WORK WORK/logos/bbd.png OUT.mp4 [--stall 'Stall No. X'].",
+ "argo_videos": {
+  "clips/rv0_stall.mp4": "4ccd1d87-77a3-4526-af41-9f576720d656",
+  "clips/rv1_tablet.mp4": "bcdef101-b70e-4675-b96c-efdd7f1f9c77",
+  "clips/rv2_pos.mp4": "00392333-48aa-4b2b-9190-d8d7c2777f21",
+  "clips/rv3_whatsapp.mp4": "b3e2b0ea-8cbf-41a3-a91d-1ea8b77e80fa",
+  "clips/rv4_catalog.mp4": "add06453-e1b1-4917-a39b-2b5288cee372",
+  "clips/rv5_member.mp4": "b7d5c9af-7911-43e3-abd1-c2cee397e221",
+  "clips/rv6_inventory.mp4": "4ac5692d-a728-4f34-8151-ce14885fddd8"
+ },
+ "urls": {
+  "soul/s0.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_153613_cdf83674-5171-4626-b99f-3f5e476c6931.png",
+  "soul/s1.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_153613_a385a246-1ced-4f6c-8352-45e470bd0502.png",
+  "soul/s2.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_154654_b390efe2-abb1-494e-9e52-46b7c2f5b48c.png",
+  "soul/s3.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_154654_11f54fce-7ff8-4e56-ba70-0ad002a69614.png",
+  "soul/s4.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_154655_4b5489a2-cdbd-4a0c-9fb4-070bd4d87bc4.png",
+  "soul/s5.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_154655_bbaf7c93-3879-4dea-ab79-2bbe0dd12f83.png",
+  "soul/s6.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_154656_c8299e0b-12c3-4b9f-ba1c-8fa949493f01.png",
+  "dl/Respark_new_logo.png": "https://respark.in/wp-content/uploads/2026/10/Respark_new_logo.png",
+  "feat/Group-1171277080.png": "https://respark.in/wp-content/uploads/2026/12/Group-1171277080.png",
+  "feat/tonyguy.png": "https://respark.in/wp-content/uploads/2026/12/tonyguy.png",
+  "feat/Javed-Habib.png": "https://respark.in/wp-content/uploads/2026/12/Javed-Habib.png",
+  "feat/naturals.png": "https://respark.in/wp-content/uploads/2026/12/naturals.png",
+  "feat/radisson-blue.png": "https://respark.in/wp-content/uploads/2026/12/radisson-blue.png",
+  "feat/lyra.png": "https://respark.in/wp-content/uploads/2026/12/lyra.png",
+  "feat/tbc.png": "https://respark.in/wp-content/uploads/2026/12/tbc.png",
+  "feat/monsoon.png": "https://respark.in/wp-content/uploads/2026/12/monsoon.png",
+  "feat/signature.png": "https://respark.in/wp-content/uploads/2026/12/signature.png",
+  "feat/four-fountains.png": "https://respark.in/wp-content/uploads/2026/12/four-fountains.png",
+  "feat/sohum-spa.png": "https://respark.in/wp-content/uploads/2026/12/sohum-spa.png",
+  "feat/skinpro.png": "https://respark.in/wp-content/uploads/2026/12/skinpro.png",
+  "feat/Eloras.png": "https://respark.in/wp-content/uploads/2026/12/Eloras.png",
+  "feat/POS_Billing-Software-1.webp": "https://respark.in/wp-content/uploads/2026/10/POS_Billing-Software-1.webp",
+  "feat/Online-Appointments-1.webp": "https://respark.in/wp-content/uploads/2026/10/Online-Appointments-1.webp",
+  "feat/Whats-App-marketing.webp": "https://respark.in/wp-content/uploads/2026/10/Whats-App-marketing.webp",
+  "feat/Digital-Catalog.webp": "https://respark.in/wp-content/uploads/2026/10/Digital-Catalog.webp",
+  "feat/Membership.webp": "https://respark.in/wp-content/uploads/2026/10/Membership.webp",
+  "feat/Inventory-Management-1.webp": "https://respark.in/wp-content/uploads/2026/10/Inventory-Management-1.webp"
+ },
+ "repo_files": {
+  "audio/music_v1.m4a": "studio/projects/respark-bbd/audio/music_v1.m4a",
+  "audio/music_v2.m4a": "studio/projects/respark-bbd/audio/music_v2.m4a",
+  "audio/music_v3.m4a": "studio/projects/respark-bbd/audio/music_v3.m4a",
+  "audio/music_v4.m4a": "studio/projects/respark-bbd/audio/music_v4.m4a"
+ },
+ "poster_crops": {
+  "logos/bbd.png": [
+   633,
+   387,
+   1135,
+   624
+  ]
+ }
+}

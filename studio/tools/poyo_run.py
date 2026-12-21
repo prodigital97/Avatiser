@@ -16,7 +16,7 @@ Prices seen (credits): kling-4.0-image 2K 14, seedream-5.5 2K 7, nano-banana-pro
 import argparse, csv, json, os, subprocess, sys, time, urllib.request
 
 API = "https://api.poyo.ai/api"
-H = {"Authorization": "Bearer proxy-injected", "Content-Type": "application/json"}
+H = {"Authorization": "Bearer " + os.environ.get("POYO_API_KEY", "proxy-injected"), "Content-Type": "application/json"}  # POYO_API_KEY locally
 USD_PER_CREDIT = 0.005
 
 

@@ -12,7 +12,7 @@ Prices seen (credits): flux-2/pro-image-to-image 2K 7, seedream/5-5-image-to-ima
 import argparse, csv, json, os, subprocess, sys, time, urllib.request
 
 API = "https://api.kie.ai/api/v1"
-H = {"Authorization": "Bearer proxy-injected", "Content-Type": "application/json"}
+H = {"Authorization": "Bearer " + os.environ.get("KIE_API_KEY", "proxy-injected"), "Content-Type": "application/json"}  # KIE_API_KEY locally
 
 
 def call(path, body=None):
