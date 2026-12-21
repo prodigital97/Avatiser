@@ -16,7 +16,12 @@ A 64259bf6-979f-45e6-a506-03c799d2dcbf · B efab1dd2-ff35-4437-a65f-4a8a9ab75be9
 Round 3 (softer brows, light make-up, daylight):
 E b995891e-6650-4f57-80ca-d00d098553c7 · F da452e2b-70fb-411e-8e2e-ea9408f96640 · G ddaf98c9-c1b8-4367-9aea-65a2e223a2ca
 H a8870323-a896-4ae5-82e2-7544ecb88cff (recommended) · I 1457009f-b2a0-4039-b2ef-11b25669f04b · J 70c8845b-4b61-4073-beca-df9cf1155e89
-Pick pending. Set, robe and framing of the Anna anchors worked; re-shoot them with the new face, then run jobs/frames.json (27 edits) and jobs/clips.json (28 Muse clips).
+**Pick: H** (model/H_portrait.jpg). Character sheet model/H_sheet.jpg, made on Muse Image 2 (jobs/make_sheet.py).
+
+## Frames
+Client direction: don't swap the face into Anna's frames, generate every shot fresh with the face as reference. jobs/make_shots.py writes 28 Muse Image 2 jobs (sheet + portrait + packshots as references, $0.004 each); it replaces make_frames.py, which now only supplies the pack descriptions.
+Findings: Muse Image 2 copies the Olivia labels accurately when the pack is generated in the shot, but returns the input unchanged when asked to add a pack to an existing frame. Face swaps on it went tan with brown lips; Nano Banana 2.1 swaps kept Anna's darker hands and legs. Fresh generation fixed both.
+Frames are not committed (regenerate from shots.json). Next: jobs/make_clips.py, 28 Muse Video 2 clips.
 
 ## Audio
 audio/vo_v1.m4a (Seed Audio 1.5, word-perfect), audio/music_v1.m4a (44.9 s electro-funk, ends on a hit). Both independent of the model's face.

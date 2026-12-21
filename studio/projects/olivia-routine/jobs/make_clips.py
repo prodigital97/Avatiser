@@ -1,16 +1,16 @@
-"""Writes clips.json: Muse Video 2 jobs. Talking shots use reference mode (frame + Anna's voice line) so the lips follow
+"""Writes clips.json: Muse Video 2 jobs. Talking shots use reference mode (frame + the recorded voice line) so the lips follow
 the recorded voiceover; everything else is a silent 4 s (model minimum) start-frame clip."""
 import json, os
 G = " Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing."
 def s(label, win, prompt, img=None):
-    return {"label": label, "edit_window": win, "kind": "video", "body": {"model": "muse-video-2", "duration": 4, "resolution": "720p", "aspect_ratio": "adaptive", "generate_audio": False, "prompt": "Animate from the start frame. " + prompt + G, "start_image": {"file": img or f"$SCRATCH/olivia/edits/{label}.png"}}}
+    return {"label": label, "edit_window": win, "kind": "video", "body": {"model": "muse-video-2", "duration": 4, "resolution": "720p", "aspect_ratio": "adaptive", "generate_audio": False, "prompt": "Animate from the start frame. " + prompt + G, "start_image": {"file": img or f"$SCRATCH/olivia/shots/{label}.png"}}}
 def t(label, dur, win, audio, prompt):
-    return {"label": label, "edit_window": win, "kind": "video", "body": {"model": "muse-video-2", "duration": dur, "resolution": "720p", "aspect_ratio": "9:16", "generate_audio": True, "prompt": f"One continuous locked-off shot that opens exactly on @Image 1: same woman, same room, same framing. She speaks to the camera with perfect lip sync to @Audio 1, saying exactly those words in that voice and timing, starting at once. " + prompt + " No music, no other voices, only her voice." + G, "reference_images": [{"file": f"$SCRATCH/olivia/edits/{label}.png"}], "reference_audios": [{"file": f"$SCRATCH/olivia/audio/{audio}.mp3"}]}}
+    return {"label": label, "edit_window": win, "kind": "video", "body": {"model": "muse-video-2", "duration": dur, "resolution": "720p", "aspect_ratio": "9:16", "generate_audio": True, "prompt": f"One continuous locked-off shot that opens exactly on @Image 1: same woman, same room, same framing. She speaks to the camera with perfect lip sync to @Audio 1, saying exactly those words in that voice and timing, starting at once. " + prompt + " No music, no other voices, only her voice." + G, "reference_images": [{"file": f"$SCRATCH/olivia/shots/{label}.png"}], "reference_audios": [{"file": f"$SCRATCH/olivia/audio/{audio}.mp3"}]}}
 J = [
  t("a1", 5, "use all of line 1 (4.4 s of speech)", "la1", "Exasperated and funny: eyebrows up, eyes flicking to the products around her, small head shake. The six arms wave their products gently, insistently, staying at the frame edges."),
  t("a2", 7, "use lines 2+3 (about 6 s of speech)", "la2", "Bright and friendly, free hand gesturing: she shows four fingers on the word 'four', nods, and ends with a quick excited grin on 'let's go'."),
  s("b", "0.2-2.3 s", "She takes a long cheeky sip through the straw, cheeks drawing in, eyes sliding to the camera, one eyebrow lifting."),
- s("c", "0.2-1.8 s", "She laughs with her whole body, head rolling back, then looks at herself in the hand mirror and laughs again.", "$SCRATCH/olivia/soul/s7.png"),
+ s("c", "0.2-1.8 s", "She laughs with her whole body, head rolling back, then looks at herself in the hand mirror and laughs again."),
  s("d", "0.3-1.2 s", "She pushes the headband back into place with both hands, scrunches her face, then opens her eyes to the camera with a small smile."),
  s("e", "0.2-2.8 s", "She peeks into the pouch, then looks up in amazement at the empty space above her head, eyes tracking left to right, mouth open in delight."),
  s("e2", "0.1-1.1 s", "She thrusts the tube a little higher with a proud little shimmy and a smirk."),

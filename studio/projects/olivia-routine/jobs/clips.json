@@ -12,7 +12,7 @@
    "prompt": "One continuous locked-off shot that opens exactly on @Image 1: same woman, same room, same framing. She speaks to the camera with perfect lip sync to @Audio 1, saying exactly those words in that voice and timing, starting at once. Exasperated and funny: eyebrows up, eyes flicking to the products around her, small head shake. The six arms wave their products gently, insistently, staying at the frame edges. No music, no other voices, only her voice. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "reference_images": [
     {
-     "file": "$SCRATCH/olivia/edits/a1.png"
+     "file": "$SCRATCH/olivia/shots/a1.png"
     }
    ],
    "reference_audios": [
@@ -35,7 +35,7 @@
    "prompt": "One continuous locked-off shot that opens exactly on @Image 1: same woman, same room, same framing. She speaks to the camera with perfect lip sync to @Audio 1, saying exactly those words in that voice and timing, starting at once. Bright and friendly, free hand gesturing: she shows four fingers on the word 'four', nods, and ends with a quick excited grin on 'let's go'. No music, no other voices, only her voice. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "reference_images": [
     {
-     "file": "$SCRATCH/olivia/edits/a2.png"
+     "file": "$SCRATCH/olivia/shots/a2.png"
     }
    ],
    "reference_audios": [
@@ -57,7 +57,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She takes a long cheeky sip through the straw, cheeks drawing in, eyes sliding to the camera, one eyebrow lifting. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/b.png"
+    "file": "$SCRATCH/olivia/shots/b.png"
    }
   }
  },
@@ -73,7 +73,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She laughs with her whole body, head rolling back, then looks at herself in the hand mirror and laughs again. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/soul/s7.png"
+    "file": "$SCRATCH/olivia/shots/c.png"
    }
   }
  },
@@ -89,7 +89,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She pushes the headband back into place with both hands, scrunches her face, then opens her eyes to the camera with a small smile. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/d.png"
+    "file": "$SCRATCH/olivia/shots/d.png"
    }
   }
  },
@@ -105,7 +105,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She peeks into the pouch, then looks up in amazement at the empty space above her head, eyes tracking left to right, mouth open in delight. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/e.png"
+    "file": "$SCRATCH/olivia/shots/e.png"
    }
   }
  },
@@ -121,7 +121,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She thrusts the tube a little higher with a proud little shimmy and a smirk. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/e2.png"
+    "file": "$SCRATCH/olivia/shots/e2.png"
    }
   }
  },
@@ -137,7 +137,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. A thin glossy stream of clear gel falls from the tube into her palm while she lowers her eyes to it, lips in an 'ooh'. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/f1.png"
+    "file": "$SCRATCH/olivia/shots/f1.png"
    }
   }
  },
@@ -153,7 +153,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. The fingers squeeze the tube; a ribbon of clear gel folds onto the fingertips and pools glossily. Slow push-in. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/f2.png"
+    "file": "$SCRATCH/olivia/shots/f2.png"
    }
   }
  },
@@ -169,7 +169,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She rubs the foam over her cheeks in quick little circles, scrunching her face and grinning. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/f3.png"
+    "file": "$SCRATCH/olivia/shots/f3.png"
    }
   }
  },
@@ -185,7 +185,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. Her fingertips glide the foam over her cheeks in slow circles; she opens her smile to the lens. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/f4.png"
+    "file": "$SCRATCH/olivia/shots/f4.png"
    }
   }
  },
@@ -201,7 +201,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She brushes her teeth fast and comically, shoulders bouncing, nose scrunched. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/f5.png"
+    "file": "$SCRATCH/olivia/shots/f5.png"
    }
   }
  },
@@ -217,7 +217,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She dabs her jaw with the towel, turns her face to the camera over her shoulder and smiles, fresh and satisfied. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/f6.png"
+    "file": "$SCRATCH/olivia/shots/f6.png"
    }
   }
  },
@@ -233,7 +233,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She brings the bottle a touch closer to the lens and tilts it so the glass catches the light; her face stays soft behind and smiles. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/g1.png"
+    "file": "$SCRATCH/olivia/shots/g1.png"
    }
   }
  },
@@ -249,7 +249,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She presses the drop from the dropper onto her cheekbone; it trails down slightly; she smirks at the camera. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/g2.png"
+    "file": "$SCRATCH/olivia/shots/g2.png"
    }
   }
  },
@@ -265,7 +265,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She presses her palms softly into her cheeks, breathes in, shoulders dropping, and opens her eyes with a calm smile. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/g3.png"
+    "file": "$SCRATCH/olivia/shots/g3.png"
    }
   }
  },
@@ -281,7 +281,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She pats her neck lightly with the back of her fingers and mouths a small delighted 'ooh' at the camera. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/g4.png"
+    "file": "$SCRATCH/olivia/shots/g4.png"
    }
   }
  },
@@ -297,7 +297,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She wiggles the tube beside her face, eyes opening with a delighted smile. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/h1.png"
+    "file": "$SCRATCH/olivia/shots/h1.png"
    }
   }
  },
@@ -313,7 +313,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She slides the tube sideways off her eye, revealing it, and winks. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/h2.png"
+    "file": "$SCRATCH/olivia/shots/h2.png"
    }
   }
  },
@@ -329,7 +329,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She touches the pink cream swipe with one fingertip and starts to blend it upward along her cheekbone; it melts to a pearly sheen. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/h3.png"
+    "file": "$SCRATCH/olivia/shots/h3.png"
    }
   }
  },
@@ -345,7 +345,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She sweeps her fingertips up over both cheekbones, blending, eyes sliding to the camera. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/h4.png"
+    "file": "$SCRATCH/olivia/shots/h4.png"
    }
   }
  },
@@ -361,7 +361,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She turns her face slowly through the window light; the pearly highlight glides along her cheekbone; she looks into the lens and smiles. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/h5.png"
+    "file": "$SCRATCH/olivia/shots/h5.png"
    }
   }
  },
@@ -377,7 +377,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She pulls the cord; the blind rises and golden sunlight sweeps up over her face; she squints and laughs. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/i1.png"
+    "file": "$SCRATCH/olivia/shots/i1.png"
    }
   }
  },
@@ -393,7 +393,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She flicks the orange cap open with her thumb, breathes in the sun, then looks down at the tube smiling. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/i2.png"
+    "file": "$SCRATCH/olivia/shots/i2.png"
    }
   }
  },
@@ -409,7 +409,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. She pushes the tube a few centimetres toward the lens and tilts it so sunlight slides across the label; her face stays soft behind. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/i3.png"
+    "file": "$SCRATCH/olivia/shots/i3.png"
    }
   }
  },
@@ -425,7 +425,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. The tube glides along two fingers laying an even line of white cream from base to fingertip. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/i4.png"
+    "file": "$SCRATCH/olivia/shots/i4.png"
    }
   }
  },
@@ -441,7 +441,7 @@
    "generate_audio": false,
    "prompt": "Animate from the start frame. Her two fingers pat and blend the last trace of sunscreen into her cheek until it disappears; she looks into the lens and smiles. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "start_image": {
-    "file": "$SCRATCH/olivia/edits/i5.png"
+    "file": "$SCRATCH/olivia/shots/i5.png"
    }
   }
  },
@@ -458,7 +458,7 @@
    "prompt": "One continuous locked-off shot that opens exactly on @Image 1: same woman, same room, same framing. She speaks to the camera with perfect lip sync to @Audio 1, saying exactly those words in that voice and timing, starting at once. Warm and confident; on 'actually works' she gestures with open hands at the four products on the tray in front of her, never touching them, then leans in with an inviting smile for the last sentence. No music, no other voices, only her voice. Real handheld creator video, 24 fps, natural continuous motion, light held constant. Product packs, labels and logos stay sharp, unchanged and at constant size. Her face keeps its exact identity; correct hands; natural skin texture. No new text, no extra objects, no flicker, no morphing.",
    "reference_images": [
     {
-     "file": "$SCRATCH/olivia/edits/j.png"
+     "file": "$SCRATCH/olivia/shots/j.png"
     }
    ],
    "reference_audios": [

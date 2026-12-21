@@ -1,0 +1,438 @@
+[
+ {
+  "label": "a1",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png",
+    "$SCRATCH/olivia/prod/p3.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She sits cross-legged on the bed with a chunky cream knitted cushion on her lap, wearing an oversized white cotton shirt and beige linen trousers, hair down, no headband. Seen from the lap up, clear wall above her head. She holds the OLIVIA Skin Sync Pink Strobe Cream tube from @image_3: slim glossy black tube with a crimped top, white Olivia logo, large vertical pink metallic letters SKIN SYNC, white script Pink Strobe Cream, 3-IN-1, PRIME MOISTURISE ILLUMINATE, silver neck and clear cap at the bottom. About 12 cm tall and 2.5 cm wide, slim like a marker pen upright in one hand just below her chin like a tiny microphone, mid-sentence, with an overwhelmed, wide-eyed exasperated look at the camera. Six other people's bare forearms reach in from the left and right edges, three on each side at different heights around her head and shoulders, each hand holding out a different plain unbranded skincare item: a yellow tube, a red dropper bottle, a gold jar, a mint jar, a white pump bottle, a lilac bottle, all blank with no labels. The arms frame her and never touch or cover her. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Reproduce each pack and its whole label exactly as in its photo, sharp, upright and readable; fingers never cover the Olivia logo. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no other text and no other products."
+  }
+ },
+ {
+  "label": "a2",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png",
+    "$SCRATCH/olivia/prod/p3.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She sits cross-legged on the bed with a chunky cream knitted cushion on her lap, wearing an oversized white cotton shirt and beige linen trousers, hair down, no headband. Framed waist-up, her face in the upper-middle. She holds the OLIVIA Skin Sync Pink Strobe Cream tube from @image_3: slim glossy black tube with a crimped top, white Olivia logo, large vertical pink metallic letters SKIN SYNC, white script Pink Strobe Cream, 3-IN-1, PRIME MOISTURISE ILLUMINATE, silver neck and clear cap at the bottom. About 12 cm tall and 2.5 cm wide, slim like a marker pen upright in one hand just below her chin like a tiny microphone and talks to the camera, bright, friendly and animated, her other hand raised in an open gesture. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Reproduce each pack and its whole label exactly as in its photo, sharp, upright and readable; fingers never cover the Olivia logo. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no other text and no other products."
+  }
+ },
+ {
+  "label": "b",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She stands beside the bed turned side-on, waist-up, in a soft apricot-peach satin wrap robe, hair down, no headband. She sips through a straw from a large plain matte turquoise insulated tumbler with a handle, held up with both hands, eyes glancing sideways at the camera with a cheeky look. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no text, logos or branded products."
+  }
+ },
+ {
+  "label": "c",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She sits on the bed, chest-up on the right half of the frame, in a soft apricot-peach satin wrap robe tied neatly and high at the neck, both shoulders fully covered, hair down, no headband. She holds a small round brass-framed hand mirror by its handle up in front of her at face height, seen from its side, and looks into it, laughing with her whole face, eyes creased. The left half of the frame is plain wall. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no text, logos or branded products."
+  }
+ },
+ {
+  "label": "d",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Chest-up. Both hands are up at the sides of the headband pushing it into place, eyes closed, chin slightly turned, soft amused smile. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no text, logos or branded products."
+  }
+ },
+ {
+  "label": "e",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. She sits cross-legged on the bed, wearing cream cotton lounge trousers covering her legs under the robe, an open cream cotton drawstring pouch printed with small white daisies on her lap, her hands holding it open. She looks straight up at the empty space above her head with an amazed open-mouth smile. Her head is just below the middle of the frame; the whole upper 40% of the frame is empty plain wall. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no text, logos or branded products."
+  }
+ },
+ {
+  "label": "e2",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png",
+    "$SCRATCH/olivia/prod/p1.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. She sits cross-legged on the bed, wearing cream cotton lounge trousers covering her legs under the robe. One hand holds an open cream cotton drawstring pouch printed with small white daisies on her lap; the other arm is raised straight up, triumphantly holding up the OLIVIA Skin Purifying Face Wash tube from @image_3: flat turquoise squeeze tube with a crimped top, lime-green band with white daisies and aloe, turquoise flip cap at the bottom; label reads Olivia / SKIN PURIFYING / FACE WASH / with Chamomile, Aloe Vera & Green Tea Extracts / For Sensitive. About 15 cm tall and 5 cm wide, a little longer than her palm, label to camera, above head height. Proud closed-mouth smirk at the camera. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Reproduce each pack and its whole label exactly as in its photo, sharp, upright and readable; fingers never cover the Olivia logo. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no other text and no other products."
+  }
+ },
+ {
+  "label": "f1",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png",
+    "$SCRATCH/olivia/prod/p1.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a small bathroom with sage-green glossy square tiles, a white basin with a brass tap, the edge of a round brass mirror on the right, soft diffused daylight from a white-framed window on the left. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Waist-up. She raises one hand to forehead height holding the OLIVIA Skin Purifying Face Wash tube from @image_3: flat turquoise squeeze tube with a crimped top, lime-green band with white daisies and aloe, turquoise flip cap at the bottom; label reads Olivia / SKIN PURIFYING / FACE WASH / with Chamomile, Aloe Vera & Green Tea Extracts / For Sensitive. About 15 cm tall and 5 cm wide, a little longer than her palm, tipped so its flip cap is at the bottom and open, squeezing a thin stream of clear gel down into her other open palm at chest height. She watches it with lips pursed in a playful 'ooh'. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Reproduce each pack and its whole label exactly as in its photo, sharp, upright and readable; fingers never cover the Olivia logo. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no other text and no other products."
+  }
+ },
+ {
+  "label": "f2",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png",
+    "$SCRATCH/olivia/prod/p1.png"
+   ],
+   "prompt": "The hands belong to the woman in @image_1 and @image_2: a 25-year-old Indian woman with fair, light golden skin, slim fingers, short natural nails, visible knuckle creases. Her face is not in the shot. Setting: a small bathroom with sage-green glossy square tiles, a white basin with a brass tap, the edge of a round brass mirror on the right, soft diffused daylight from a white-framed window on the left. Extreme close-up of two hands only, sage-green tiles a soft blur. One hand holds the OLIVIA Skin Purifying Face Wash tube from @image_3: flat turquoise squeeze tube with a crimped top, lime-green band with white daisies and aloe, turquoise flip cap at the bottom; label reads Olivia / SKIN PURIFYING / FACE WASH / with Chamomile, Aloe Vera & Green Tea Extracts / For Sensitive. About 15 cm tall and 5 cm wide, a little longer than her palm upright with its open flip cap at the bottom, the daisy label large and facing the camera, a glossy ribbon of clear gel falling onto the fingers of the other open palm. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Reproduce each pack and its whole label exactly as in its photo, sharp, upright and readable; fingers never cover the Olivia logo. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no other text and no other products."
+  }
+ },
+ {
+  "label": "f3",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a small bathroom with sage-green glossy square tiles, a white basin with a brass tap, the edge of a round brass mirror on the right, soft diffused daylight from a white-framed window on the left. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Waist-up. She massages a light white foamy lather over both cheeks with her fingertips, eyes squeezed shut, big playful grin. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no text, logos or branded products."
+  }
+ },
+ {
+  "label": "f4",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a small bathroom with sage-green glossy square tiles, a white basin with a brass tap, the edge of a round brass mirror on the right, soft diffused daylight from a white-framed window on the left. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Tight close-up of her face, tiles blurred behind. Thin white cleansing lather over her cheeks, forehead and chin, eyes and lips clear of foam, fingertips of both hands on her cheeks. She looks into the lens with a happy closed-mouth smile. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no text, logos or branded products."
+  }
+ },
+ {
+  "label": "f5",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a small bathroom with sage-green glossy square tiles, a white basin with a brass tap, the edge of a round brass mirror on the right, soft diffused daylight from a white-framed window on the left. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Waist-up, slightly further back. She brushes her teeth with a plain white toothbrush, grinning around it, a little white foam at the corner of her mouth, brows raised high, eyes wide and playful, one shoulder raised, pulling a silly happy face at the mirror. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no text, logos or branded products."
+  }
+ },
+ {
+  "label": "f6",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a small bathroom with sage-green glossy square tiles, a white basin with a brass tap, the edge of a round brass mirror on the right, soft diffused daylight from a white-framed window on the left. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Chest-up, body turned side-on, looking back over her shoulder into the lens with a fresh satisfied smile, clean damp face, holding a small folded white towel at chest height. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no text, logos or branded products."
+  }
+ },
+ {
+  "label": "g1",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png",
+    "$SCRATCH/olivia/prod/p2.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. She holds the OLIVIA Clear Boost Serum bottle from @image_3: small tapered clear glass bottle with green leaf artwork, silver collar and white rubber dropper bulb; white label reads Olivia / CLEAR Boost / Serum with / TEA TREE AND ROSEMARY. About 9.5 cm tall and 4 cm wide, clearly shorter than her hand upright close to the lens in the lower-middle of the frame, label sharp and large, her other open palm presented underneath it; her smiling face is softly out of focus behind at the upper middle. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Reproduce each pack and its whole label exactly as in its photo, sharp, upright and readable; fingers never cover the Olivia logo. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no other text and no other products."
+  }
+ },
+ {
+  "label": "g2",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png",
+    "$SCRATCH/olivia/prod/p2.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Tight close-up. She holds the bottle's glass dropper (white rubber bulb, silver collar) beside her cheekbone, well below the eye, a single clear drop at its tip, and with the other hand holds the open bottle low in the frame near her collarbone: the OLIVIA Clear Boost Serum bottle from @image_3: small tapered clear glass bottle with green leaf artwork, silver collar and white rubber dropper bulb; white label reads Olivia / CLEAR Boost / Serum with / TEA TREE AND ROSEMARY. About 9.5 cm tall and 4 cm wide, clearly shorter than her hand, here without its dropper. She looks at the camera with a sly pout. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Reproduce each pack and its whole label exactly as in its photo, sharp, upright and readable; fingers never cover the Olivia logo. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no other text and no other products."
+  }
+ },
+ {
+  "label": "g3",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Chest-up. She presses both flat palms gently onto her cheeks, eyes closed, blissful calm smile, dewy skin. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no text, logos or branded products."
+  }
+ },
+ {
+  "label": "g4",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Close-up, three-quarter view. She pats her neck under the jaw with the back of her fingers and looks at the camera with lips parted in a small delighted 'ooh', dewy fresh skin. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no text, logos or branded products."
+  }
+ },
+ {
+  "label": "h1",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png",
+    "$SCRATCH/olivia/prod/p3.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Waist-up. One hand holds up the OLIVIA Skin Sync Pink Strobe Cream tube from @image_3: slim glossy black tube with a crimped top, white Olivia logo, large vertical pink metallic letters SKIN SYNC, white script Pink Strobe Cream, 3-IN-1, PRIME MOISTURISE ILLUMINATE, silver neck and clear cap at the bottom. About 12 cm tall and 2.5 cm wide, slim like a marker pen, beside her face at cheek height, label to camera; her eyes are closed in a delighted scrunchy smile. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Reproduce each pack and its whole label exactly as in its photo, sharp, upright and readable; fingers never cover the Olivia logo. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no other text and no other products."
+  }
+ },
+ {
+  "label": "h2",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png",
+    "$SCRATCH/olivia/prod/p3.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Close-up of her face. She holds the OLIVIA Skin Sync Pink Strobe Cream tube from @image_3: slim glossy black tube with a crimped top, white Olivia logo, large vertical pink metallic letters SKIN SYNC, white script Pink Strobe Cream, 3-IN-1, PRIME MOISTURISE ILLUMINATE, silver neck and clear cap at the bottom. About 12 cm tall and 2.5 cm wide, slim like a marker pen diagonally in front of one eye, covering that eye, label to camera, and smiles at the lens with the other eye. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Reproduce each pack and its whole label exactly as in its photo, sharp, upright and readable; fingers never cover the Olivia logo. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no other text and no other products."
+  }
+ },
+ {
+  "label": "h3",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Tight close-up, her face filling most of the frame, turned slightly three-quarter. A small swipe of pearly pale-pink shimmering cream sits on her cheekbone, well below the eye. Her eyes look straight into the lens, with a confident small smile. The robe is light apricot orange-peach. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no text, logos or branded products."
+  }
+ },
+ {
+  "label": "h4",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Close-up. She blends cream over both cheekbones with the fingertips of both hands, sweeping upward, eyes glancing sideways, lips in a playful 'ooh'. Her cheekbones have a soft pearly pink sheen. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no text, logos or branded products."
+  }
+ },
+ {
+  "label": "h5",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Very tight close-up of her face turned three-quarter toward the window light, her fingertips resting at her jaw. Her cheekbones catch the light with a luminous natural pearly glow. Dreamy confident look into the lens. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no text, logos or branded products."
+  }
+ },
+ {
+  "label": "i1",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: the same bedroom with the cream linen blind lowered, so the room is dim and warm-brown, and one hard golden beam of low sun cuts across her; deep soft shadows elsewhere. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. She stands side-on at the window, seen from the hips up, one arm raised pulling the cord of the linen blind so that sunlight floods onto her face; eyes squinting, big happy smile. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no text, logos or branded products."
+  }
+ },
+ {
+  "label": "i2",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png",
+    "$SCRATCH/olivia/prod/p4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: the same bedroom with the cream linen blind lowered, so the room is dim and warm-brown, and one hard golden beam of low sun cuts across her; deep soft shadows elsewhere. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Waist-up. Chin lifted, eyes closed, smiling into the sun, she holds the OLIVIA Ultra Protect++ sunscreen tube from @image_3: flat turquoise squeeze tube with a crimped top, orange band, white daisies, purple round SPF 50 badge, glossy orange cap at the bottom; label reads Olivia / ULTRA PROTECT ++ / SUNSCREEN / With Chamomile & Licorice / SPF 50. About 12 cm tall and 4.5 cm wide, about as long as her palm at chest height in the sunbeam with both hands, label to camera, thumb on its orange cap. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Reproduce each pack and its whole label exactly as in its photo, sharp, upright and readable; fingers never cover the Olivia logo. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no other text and no other products."
+  }
+ },
+ {
+  "label": "i3",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png",
+    "$SCRATCH/olivia/prod/p4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: the same bedroom with the cream linen blind lowered, so the room is dim and warm-brown, and one hard golden beam of low sun cuts across her; deep soft shadows elsewhere. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Chest-up. In the lower-middle of the frame, close to the lens, her hand holds the OLIVIA Ultra Protect++ sunscreen tube from @image_3: flat turquoise squeeze tube with a crimped top, orange band, white daisies, purple round SPF 50 badge, glossy orange cap at the bottom; label reads Olivia / ULTRA PROTECT ++ / SUNSCREEN / With Chamomile & Licorice / SPF 50. About 12 cm tall and 4.5 cm wide, about as long as her palm large and sharp, tilted slightly, brightly lit by the sun, label to camera, her sleeve covering her forearm. Behind it her smiling face is softly out of focus. Only her head, shoulders and that one hand are in the frame; no legs. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Reproduce each pack and its whole label exactly as in its photo, sharp, upright and readable; fingers never cover the Olivia logo. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no other text and no other products."
+  }
+ },
+ {
+  "label": "i4",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png",
+    "$SCRATCH/olivia/prod/p4.png"
+   ],
+   "prompt": "The hands belong to the woman in @image_1 and @image_2: a 25-year-old Indian woman with fair, light golden skin, slim fingers, short natural nails, visible knuckle creases. Her face is not in the shot. Setting: the same bedroom with the cream linen blind lowered, so the room is dim and warm-brown, and one hard golden beam of low sun cuts across her; deep soft shadows elsewhere. Extreme close-up of two hands only, dark warm blurred background with a hint of apricot satin sleeve. One hand holds the OLIVIA Ultra Protect++ sunscreen tube from @image_3: flat turquoise squeeze tube with a crimped top, orange band, white daisies, purple round SPF 50 badge, glossy orange cap at the bottom; label reads Olivia / ULTRA PROTECT ++ / SUNSCREEN / With Chamomile & Licorice / SPF 50. About 12 cm tall and 4.5 cm wide, about as long as her palm with its orange flip cap open at the bottom, SPF 50 badge visible, squeezing a line of smooth white cream along the index and middle fingers of the other hand. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Reproduce each pack and its whole label exactly as in its photo, sharp, upright and readable; fingers never cover the Olivia logo. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no other text and no other products."
+  }
+ },
+ {
+  "label": "i5",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: the same bedroom with the cream linen blind lowered, so the room is dim and warm-brown, and one hard golden beam of low sun cuts across her; deep soft shadows elsewhere. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. Extreme close-up of the side of her face: cheek, eye and the corner of her smile fill the frame in the sunbeam, white headband at the edge. Healthy hydrated skin; her two fingers finish blending the last sheer trace of white sunscreen into her cheek. Her eye looks into the lens. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no text, logos or branded products."
+  }
+ },
+ {
+  "label": "j",
+  "kind": "image",
+  "body": {
+   "model": "muse-image-2",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/olivia/sheet/sheet_muse.png",
+    "$SCRATCH/olivia/cast/r3_4.png",
+    "$SCRATCH/olivia/prod/p1.png",
+    "$SCRATCH/olivia/prod/p2.png",
+    "$SCRATCH/olivia/prod/p3.png",
+    "$SCRATCH/olivia/prod/p4.png"
+   ],
+   "prompt": "A brand-new photograph of the woman in @image_1 (her six-view character sheet) and @image_2 (her portrait). The references give her identity only: same soft oval face, large dark brown eyes, natural dark brows of medium thickness, straight nose with a rounded tip, natural rose lips, faint freckles, near-black wavy hair, small gold hoops. She is a 25-year-old Indian woman with fair, light golden skin, the same on face, neck, chest, arms, hands and legs; never tanned, bronzed or orange. Setting: a calm bedroom, cream limewash plaster wall, low cane-webbed headboard in pale oak, white cotton bedding, a small oak side table on the right with dried flowers in a glass vase, late-morning sun throwing one soft window-pane pattern on the wall to the right of her. She wears a soft apricot-peach satin wrap robe (light orange-peach, not pink), modestly closed, and a wide white padded terry headband, hair down behind her shoulders with two loose strands in front. She lies on her front on the bed facing the camera, propped on her forearms, chest-up behind a low black tray in the foreground. On the tray four products stand upright in a neat row, evenly spaced, labels facing the camera, from left to right: the OLIVIA Skin Purifying Face Wash tube from @image_3: flat turquoise squeeze tube with a crimped top, lime-green band with white daisies and aloe, turquoise flip cap at the bottom; label reads Olivia / SKIN PURIFYING / FACE WASH / with Chamomile, Aloe Vera & Green Tea Extracts / For Sensitive. About 15 cm tall and 5 cm wide, a little longer than her palm; the OLIVIA Clear Boost Serum bottle from @image_4: small tapered clear glass bottle with green leaf artwork, silver collar and white rubber dropper bulb; white label reads Olivia / CLEAR Boost / Serum with / TEA TREE AND ROSEMARY. About 9.5 cm tall and 4 cm wide, clearly shorter than her hand; the OLIVIA Skin Sync Pink Strobe Cream tube from @image_5: slim glossy black tube with a crimped top, white Olivia logo, large vertical pink metallic letters SKIN SYNC, white script Pink Strobe Cream, 3-IN-1, PRIME MOISTURISE ILLUMINATE, silver neck and clear cap at the bottom. About 12 cm tall and 2.5 cm wide, slim like a marker pen; the OLIVIA Ultra Protect++ sunscreen tube from @image_6: flat turquoise squeeze tube with a crimped top, orange band, white daisies, purple round SPF 50 badge, glossy orange cap at the bottom; label reads Olivia / ULTRA PROTECT ++ / SUNSCREEN / With Chamomile & Licorice / SPF 50. About 12 cm tall and 4.5 cm wide, about as long as her palm. All four stand on the same line with soft contact shadows and true relative heights (face wash tallest, serum shortest), nothing else on the tray. Her face is clear above them; she is mid-sentence with a warm smile. STRICT PRODUCT SCALE LOCK: every pack keeps its true size against her hand and face. Reproduce each pack and its whole label exactly as in its photo, sharp, upright and readable; fingers never cover the Olivia logo. Shot on a phone by a creator, vertical 9:16, natural phone-lens perspective, neutral white balance, slight sensor noise. Real skin: visible pores, fine vellus hair, small unevenness, natural oil sheen; no smoothing, no beauty filter, no visible make-up. Hands with five fingers and short natural nails. One single full-frame photograph, no collage. No captions or watermarks, no other text and no other products."
+  }
+ }
+]
