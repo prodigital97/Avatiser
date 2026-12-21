@@ -11,6 +11,8 @@ CTA: Visit Olivia at Vadodara 2027.
 Anna was dropped by the client (doesn't read Indian). Casting of 21 Dec 2026, Soul 2.0, job ids:
 1 3c82a63b-0ded-41e9-85be-bda553d4c714 · 2 7c401445-3cce-4a45-aaa8-2fd12726750b · 3 f77ed138-c978-406e-8c1b-fe076d08ab47
 4 dffb1d1a-bf83-49cc-8f86-679a5ee25437 · 5 bda670a1-6b1f-4a6a-9504-9000253ea6a7 · 6 fd8c92bf-840e-4a69-9855-6a49a9a63a68
+Round 2 (brief: Indian, fair skin, model features):
+A 64259bf6-979f-45e6-a506-03c799d2dcbf · B efab1dd2-ff35-4437-a65f-4a8a9ab75be9 · C b010ce2b-cb7e-4dd4-aed2-e4fda780d445 · D b29ab0c2-fbcf-4f18-9255-3afc768eac1c (recommended)
 Pick pending. Set, robe and framing of the Anna anchors worked; re-shoot them with the new face, then run jobs/frames.json (27 edits) and jobs/clips.json (28 Muse clips).
 
 ## Audio
