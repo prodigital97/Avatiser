@@ -1,0 +1,34 @@
+[
+ {
+  "label": "rv0_stall",
+  "edit_window": "use 0.5\u20132.1 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Smooth confident push-in and slight upward tilt toward the RESPARK stall header. The representative swipes the counter tablet and turns it toward the two women, who lean in, smile and nod; visitors pass softly in the background. The RESPARK logo and the calendar screens stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/respark/edits/r0_stall.png"
+   }
+  }
+ },
+ {
+  "label": "rv1_tablet",
+  "edit_window": "use 0.6\u20131.75 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, 24 fps, natural motion, warm ballroom light held constant. Static close shot with a very slight push-in: her index finger taps an appointment block on the tablet, the block lights up with a soft highlight, then her finger drags it one row down; the man's pointing hand follows. Chandelier bokeh twinkles behind. The RESPARK logo and the calendar screens stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/respark/edits/r1_tablet.png"
+   }
+  }
+ }
+]

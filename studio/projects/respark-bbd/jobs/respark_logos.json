@@ -1,0 +1,34 @@
+[
+ {
+  "label": "r0_stall",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/respark/soul/s0.png",
+    "$SCRATCH/respark/dl/logo_white.png",
+    "$SCRATCH/respark/dl/calendar.png"
+   ],
+   "prompt": "Edit @image_1. On the white backlit header panel, remove the word 'Noy' and the small marks, and print the RESPARK logo exactly as in @image_2: 'RE' in bright red and 'SPARK' in dark charcoal grey, wide geometric capitals, the K ending in a red upward arrow, the TM mark, and 'Digitizing Salons, Spas & Clinics' in charcoal below, centred and large on the panel, following the panel's perspective. Replace the content of the large wall screen with the salon appointment calendar software screen shown on the tablet in @image_3 (white interface, columns of stylists, coloured appointment blocks), filling the screen. On the small tablet on the counter, show the same calendar interface. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ },
+ {
+  "label": "r1_tablet",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/respark/soul/s1.png",
+    "$SCRATCH/respark/dl/calendar.png",
+    "$SCRATCH/respark/dl/logo_white.png"
+   ],
+   "prompt": "Edit @image_1. Replace the tablet's screen content with the salon appointment calendar software screen shown in @image_2: a white interface with a small red-and-charcoal RESPARK wordmark (as in @image_3) at the top left, a header row of stylist columns with small avatars, and coloured appointment blocks in red, green, yellow and light blue, crisp and filling the screen. Change the woman's hand pose so that only her index finger is extended and lightly touching one appointment block on the screen, her other fingers softly curled, thumb relaxed, natural and anatomically correct, same nude nails and gold bangle. Keep everything else in @image_1 exactly the same: people, faces, skin texture, hands, light, colours, grain, framing and composition. "
+  }
+ }
+]

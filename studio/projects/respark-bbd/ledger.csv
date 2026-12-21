@@ -1,0 +1,8 @@
+label,provider,model,status,usd,seconds,info
+r0_stall,argo,nano-banana-2.1,done,0.02,54,/tmp/claude-0/s/909264505517/scratchpad/respark/edits/r0_stall.png
+r1_tablet,argo,nano-banana-2.1,done,0.02,60,/tmp/claude-0/s/909264505517/scratchpad/respark/edits/r1_tablet.png
+rv0_stall,argo,muse-video-2,done,0.0302,82,/tmp/claude-0/s/909264505517/scratchpad/respark/clips/rv0_stall.mp4 (4ccd1d87-77a3-4526-af41-9f576720d656)
+rv1_tablet,argo,muse-video-2,done,0.0302,132,/tmp/claude-0/s/909264505517/scratchpad/respark/clips/rv1_tablet.mp4 (bcdef101-b70e-4675-b96c-efdd7f1f9c77)
+music_v1,argolink,seed-audio-1.5,done,0.016,8,used in reel
+music_v2,argolink,seed-audio-1.5,done,0.016,8,alternate
+soul_frames_x2,higgsfield,soul_2,done,0,,2 x 0.12 credits = 0.24 credits (cdf83674 stall, a385a246 tablet)
