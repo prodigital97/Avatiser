@@ -1,0 +1,29 @@
+{
+ "_note": "Rebuild the Bluesky video: recover_assets.py this file WORK --poster <BBD poster PDF> (cuts the BBD logo to WORK/bbd.png), then build.py WORK OUT.mp4. edits/b_logo.png and edits/b_products.png (end card) came back as inline images, not hosted files: if they are gone, re-run jobs/bluesky_assets.json into WORK/edits (about $0.06; output will differ slightly).",
+ "argo_videos": {
+  "clips/bv0_hero.mp4": "9bce43b3-10d0-4bc2-a2ea-d827162c121f",
+  "clips/bv1_stall.mp4": "1e4a3793-0ae8-4e2b-8268-c29e95ad1e87",
+  "clips/bv2_close.mp4": "116cd648-7147-41bc-a364-6d63dd15a5ef",
+  "clips/bv3_admire.mp4": "03190a24-2573-4cd9-923b-de46febe77a8"
+ },
+ "urls": {
+  "soul/s0.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_184817_0ee1fdb7-4d68-4767-a107-d0f568459afd.png",
+  "soul/s1.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_184818_299d7b43-f60f-4766-b9ff-adb6673138d6.png",
+  "soul/s2.png": "https://d8j0ntlcm91z4.cloudfront.net/user_34RquSMrzmMt9lWEZH7LYB2OCR6/hf_20261221_184818_c36e1987-c8fa-4cb8-b163-30758124e919.png",
+  "site/BLUESKY-LOGO1.png": "https://blueskygelindia.com/wp-content/uploads/2021/10/BLUESKY-LOGO1.png",
+  "site/Sapphire-Sernity.jpg": "https://blueskygelindia.com/wp-content/uploads/2025/01/Sapphire-Sernity.jpg",
+  "site/Blazing-Ruby.jpg": "https://blueskygelindia.com/wp-content/uploads/2025/05/Blazing-Ruby.jpg",
+  "site/Astral-Blue.jpg": "https://blueskygelindia.com/wp-content/uploads/2025/01/Astral-Blue.jpg"
+ },
+ "repo_files": {
+  "audio/music_v2.m4a": "studio/projects/bluesky-bbd/audio/music_v2.m4a"
+ },
+ "poster_crops": {
+  "bbd.png": [
+   633,
+   387,
+   1135,
+   624
+  ]
+ }
+}

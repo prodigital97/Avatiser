@@ -1,0 +1,48 @@
+[
+ {
+  "label": "b_logo",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bluesky/site/logo_crop.png",
+    "$SCRATCH/bluesky/site/BLUESKY-LOGO1.png"
+   ],
+   "prompt": "Redraw the BLUESKY logo from @image_1 as a clean, sharp, high-resolution flat vector-style graphic on a pure solid black background: the gold four-petal flower icon (two interlocking curved diamond outlines forming a flower, exactly as in @image_1 and @image_2) centred above the word BLUESKY in white, wide-spaced geometric sans-serif capitals exactly as in @image_1. Copy the icon shape and letterforms exactly; no other text, no tagline, no effects, no shadow. Logo centred, filling about 70% of the width."
+  }
+ },
+ {
+  "label": "b_hero",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bluesky/site/Sapphire-Sernity.jpg",
+    "$SCRATCH/bluesky/site/Blazing-Ruby.jpg",
+    "$SCRATCH/bluesky/site/Astral-Blue.jpg"
+   ],
+   "prompt": "Vertical luxury product photograph on a glossy black reflective surface with a dark black background and a soft diagonal shaft of light from the top left: a playful balanced stack of six BLUESKY gel polish bottles, some standing and some lying on their side across each other, forming a tower. Every bottle is the real product from the reference photos: a square-shouldered glossy black glass bottle with a tall black cylindrical cap and a clear collar showing the colour, the gold four-petal flower logo and white BLUESKY wordmark, and the white label text CAT EYE GEL POLISH 10ml exactly as on @image_1 and @image_2 (one bottle may be the NO WIPE SMART TOP COAT from @image_3). Collars show sapphire blue, ruby red and silver shimmer. From the top left, an open brush cap drips a glossy thread of sapphire-blue gel onto the top bottle. A woman's elegant hand with long nude almond nails reaches in from the right edge toward the stack. Crisp reflections, a few droplets on the glass, high-end beauty campaign look. STRICT PRODUCT SCALE LOCK: each bottle is about 7 cm tall including cap, about the length of her finger. Labels copied exactly from the reference photos; no other text or logos."
+  }
+ },
+ {
+  "label": "b_products",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "1:1",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bluesky/site/Blazing-Ruby.jpg",
+    "$SCRATCH/bluesky/site/Sapphire-Sernity.jpg"
+   ],
+   "prompt": "Square luxury product shot on a pure black background: on a round glossy black podium with a thin gold rim and a soft gold glow behind, two BLUESKY Blazing Ruby cat-eye gel polish bottles on the left and two BLUESKY Sapphire Serenity cat-eye gel polish bottles on the right, slightly angled toward the centre, exactly as the bottles in @image_1 and @image_2 (glossy black bottles, tall black caps, coloured collars, gold four-petal logo, white BLUESKY wordmark, CAT EYE GEL POLISH 10ml label). Above the left pair float two nail-tip swatches in ruby red cat-eye with a light band, above the right pair two swatches in sapphire blue cat-eye, exactly as the swatches in the reference photos. Rim light on bottle edges, subtle reflections on the podium. Labels copied exactly; no other text."
+  }
+ }
+]

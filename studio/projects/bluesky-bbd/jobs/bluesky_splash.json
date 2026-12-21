@@ -1,0 +1,14 @@
+[
+ {
+  "label": "e_stall_splash",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": ["$SCRATCH/bluesky/edits/e_stall.png"],
+   "prompt": "Keep everything in @image_1 exactly the same: the stall, the BLUESKY logos, both women, faces, hands, counter and light. Add only a burst of glossy liquid gel-polish splashes flying toward the camera in the near foreground, frozen mid-air with high-speed-flash sharpness: thick curling ribbons and droplets of sapphire blue, ruby red, magenta and gold-glitter gel, coming from the bottom and both sides and framing the edges of the picture, covering about 40% of the frame mostly around the borders, with some droplets motion-blurred close to the lens. The centre of the frame, with the nail technician, the client's face and their hands, stays clear and visible. No text added."
+  }
+ }
+]

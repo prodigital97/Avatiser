@@ -1,0 +1,66 @@
+[
+ {
+  "label": "bv0_hero",
+  "edit_window": "use 0.3\u20132.9 s (drip, touch, burst: two-beat action, fits in 4 s)",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Luxury product commercial, vertical, black studio, light held constant. Slow push-in. A glossy thread of sapphire-blue gel drips from the brush cap onto the top bottle and runs down its shoulder; the woman's hand glides in from the right and her fingertip taps the stack, and at that instant the bottles burst outward into an explosion of glossy liquid gel splashes in sapphire blue, ruby red, magenta and gold glitter that fly toward the camera and fill the frame. The BLUESKY logos and bottle labels stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; product size never changes; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bluesky/edits/b_hero.png"
+   }
+  }
+ },
+ {
+  "label": "bv1_stall",
+  "edit_window": "use 0.3\u20132.2 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, warm ballroom light held constant. The liquid gel splashes in the foreground fly outward past the camera and clear out of frame in the first second, revealing the stall, while the camera pushes in toward the two women. The nail technician keeps painting the client's nail; the client gasps with delight, eyes wide, and brings her free hand to her chest. The BLUESKY logos and bottle labels stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; product size never changes; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bluesky/edits/e_stall_splash.png"
+   }
+  }
+ },
+ {
+  "label": "bv2_close",
+  "edit_window": "use 0.5\u20131.9 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Macro beauty close-up, vertical, light held constant. Static camera with a very slight push-in. The brush lays one smooth, even stroke of sapphire-blue cat-eye gel from the cuticle to the tip of the nail; the magnetic shimmer band glints and shifts as the light catches it. Hands steady and natural. The BLUESKY logos and bottle labels stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; product size never changes; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bluesky/edits/e_close.png"
+   }
+  }
+ },
+ {
+  "label": "bv3_admire",
+  "edit_window": "use 1.0\u20131.7 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. Realistic vertical event video, stall light held constant. She slowly turns her raised hand toward the camera and back, fingers spread, admiring her nails; the blue cat-eye shimmer glints and moves across each nail. She smiles and glances to the camera. Slight handheld push-in. The BLUESKY logos and bottle labels stay perfectly sharp, unchanged and legible; no new text appears. Faces keep their exact identity; natural skin texture; product size never changes; no flicker, no morphing.",
+   "start_image": {
+    "file": "$SCRATCH/bluesky/edits/e_admire.png"
+   }
+  }
+ }
+]

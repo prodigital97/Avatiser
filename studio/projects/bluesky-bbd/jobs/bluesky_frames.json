@@ -1,0 +1,51 @@
+[
+ {
+  "label": "e_stall",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bluesky/soul/s0.png",
+    "$SCRATCH/bluesky/edits/b_logo.png",
+    "$SCRATCH/bluesky/site/Sapphire-Sernity.jpg",
+    "$SCRATCH/bluesky/site/Blazing-Ruby.jpg"
+   ],
+   "prompt": "Keep everything else in @image_1 exactly the same: both women, their faces, expressions, hands, pose, hair and clothing, the camera angle, the glass counter, the shelves and the light. Make only these changes: 1) The large white illuminated header panel at the top becomes a glossy black panel with a thin gold border, showing only the BLUESKY logo from @image_2 (gold four-petal flower icon above the white BLUESKY wordmark), large and centred; remove the old lettering completely. 2) The black front of the counter at the bottom right shows only the gold BLUESKY flower icon from @image_2; remove the old lettering there. 3) All the small bottles on the counter and on the shelves become the real BLUESKY gel polish bottle from @image_3 and @image_4: square-shouldered glossy black bottle, tall black cap, small gold flower logo and white BLUESKY wordmark; keep their positions and sizes. 4) The small white jar at the front left becomes a matching black BLUESKY bottle. 5) Add a small gold BLUESKY flower logo on the chest of the nail technician's black top. Black-and-gold luxury stall look. No other text anywhere; remove all other lettering, including on the paper on the counter (make it blank)."
+  }
+ },
+ {
+  "label": "e_close",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bluesky/soul/s1.png",
+    "$SCRATCH/bluesky/site/Sapphire-Sernity.jpg"
+   ],
+   "prompt": "Keep everything else in @image_1 exactly the same: the hands, the brush, the sapphire-blue cat-eye nails with their shimmer, the framing and the light. Make only these changes: 1) The bottle at the bottom right becomes the real BLUESKY Sapphire Serenity gel polish bottle from @image_2: square-shouldered glossy black bottle, tall black cap, gold four-petal flower logo, white BLUESKY wordmark and the label text CAT EYE GEL POLISH copied exactly from @image_2; same position and size, partly cut off by the frame edge as now. 2) The beige apron in the background becomes a matte black apron; remove the small printed word on it completely. No other text anywhere."
+  }
+ },
+ {
+  "label": "e_admire",
+  "kind": "image",
+  "body": {
+   "model": "nano-banana-2.1",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "n": 1,
+   "files": [
+    "$SCRATCH/bluesky/soul/s2.png",
+    "$SCRATCH/bluesky/edits/b_logo.png",
+    "$SCRATCH/bluesky/site/Sapphire-Sernity.jpg",
+    "$SCRATCH/bluesky/site/Blazing-Ruby.jpg"
+   ],
+   "prompt": "Keep everything else in @image_1 exactly the same: the woman, her face, smile, hair and outfit, her raised hand and the blue cat-eye nails, the man on the left, the shelves, the camera angle and the light. Make only these changes: 1) The gold lettering on the black header at the top is replaced by only the BLUESKY logo from @image_2 (gold four-petal flower icon beside the white BLUESKY wordmark), centred; remove the old lettering completely. 2) The two bottles on the counter at the bottom become the real BLUESKY gel polish bottles: the left one is Sapphire Serenity from @image_3 and the right one is Blazing Ruby from @image_4, each a square-shouldered glossy black bottle with tall black cap, gold four-petal flower logo, white BLUESKY wordmark and the label text CAT EYE GEL POLISH copied exactly from the references; same positions and sizes. 3) The small bottles on the shelves behind become plain black BLUESKY bottles. No other text anywhere."
+  }
+ }
+]

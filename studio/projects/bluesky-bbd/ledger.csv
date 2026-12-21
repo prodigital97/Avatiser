@@ -1,0 +1,12 @@
+label,provider,model,status,usd,seconds,info
+b_logo,argo,nano-banana-2.1,done,0.02,31,/tmp/claude-0/s/909264505517/scratchpad/bluesky/edits/b_logo.png
+b_hero,argo,nano-banana-2.1,done,0.02,42,/tmp/claude-0/s/909264505517/scratchpad/bluesky/edits/b_hero.png
+b_products,argo,nano-banana-2.1,done,0.02,55,/tmp/claude-0/s/909264505517/scratchpad/bluesky/edits/b_products.png
+e_stall,argo,nano-banana-2.1,done,0.02,104,/tmp/claude-0/s/909264505517/scratchpad/bluesky/edits/e_stall.png
+e_close,argo,nano-banana-2.1,done,0.02,84,/tmp/claude-0/s/909264505517/scratchpad/bluesky/edits/e_close.png
+e_admire,argo,nano-banana-2.1,done,0.02,95,/tmp/claude-0/s/909264505517/scratchpad/bluesky/edits/e_admire.png
+e_stall_splash,argo,nano-banana-2.1,done,0.02,71,/tmp/claude-0/s/909264505517/scratchpad/bluesky/edits/e_stall_splash.png
+bv0_hero,argo,muse-video-2,done,0.0302,82,/tmp/claude-0/s/909264505517/scratchpad/bluesky/clips/bv0_hero.mp4 (9bce43b3-10d0-4bc2-a2ea-d827162c121f)
+bv1_stall,argo,muse-video-2,done,0.0302,143,/tmp/claude-0/s/909264505517/scratchpad/bluesky/clips/bv1_stall.mp4 (1e4a3793-0ae8-4e2b-8268-c29e95ad1e87)
+bv2_close,argo,muse-video-2,done,0.0302,132,/tmp/claude-0/s/909264505517/scratchpad/bluesky/clips/bv2_close.mp4 (116cd648-7147-41bc-a364-6d63dd15a5ef)
+bv3_admire,argo,muse-video-2,done,0.0302,122,/tmp/claude-0/s/909264505517/scratchpad/bluesky/clips/bv3_admire.mp4 (03190a24-2573-4cd9-923b-de46febe77a8)
