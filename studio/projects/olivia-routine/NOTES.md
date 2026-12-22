@@ -47,3 +47,4 @@ Character sheets in both outfits (jobs/make_sheets2.py, Seedream 5.5, $0.051): m
 1. jobs/make_base.py: 11 Soul 2.0 photos ($0.0057 each) with natural light and unlabelled stand-in packs. The API queue can be slow: collect by request id (assets.json), never resubmit.
 2. jobs/make_swap.py: Seedream 5.5 puts in H (outfit sheet + portrait), the outfit and the real pack, light unchanged ($0.03 each). Batch 1 (06, 08, 10): light and pose kept, packs good. Distance to the outfit sheet 0.41, 0.33, 0.37 (base photos 0.44-0.58); to H's portrait 0.48-0.52.
 To fix in batch 1: 06 fingers cover FACE WASH; 08 small print under Serum garbled, headband sits like a towel; 10 cream edge looks cut out, hand darker than the face.
+All 11 Soul base photos are in. 09 looks sad (change the expression to a happy one in the Seedream pass); 11 tube is upside down with a braided headband; paintings and earrings differ between shots.
