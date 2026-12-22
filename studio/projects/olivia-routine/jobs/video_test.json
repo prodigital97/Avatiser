@@ -1,0 +1,41 @@
+[
+ {
+  "label": "talk_seed",
+  "edit_window": "0-4.6 s, all of line 2",
+  "kind": "video",
+  "body": {
+   "model": "seedance-2.0-mini",
+   "duration": 5,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "generate_audio": true,
+   "prompt": "The shot opens on @Image 1 and keeps its framing. She talks straight to the camera and says exactly the words of @Audio 1, in that voice and at that timing, starting at once: \"So let me show you the four Olivia products you actually need to keep your routine simple.\" Her lips, jaw and cheeks move clearly and precisely with every word and close when the voice stops. Small head tilts, one raised eyebrow; the tube stays below her chin and never covers her mouth. Filmed on a phone in one continuous take: tiny natural hand-held sway, natural blinks, visible pores and skin texture kept, window light held constant. Her face, blouse or robe, hair and room stay exactly as in the photo. The product keeps its size, shape and label. No music, no on-screen text, no cuts, no zoom, no morphing.",
+   "reference_images": [
+    {
+     "file": "/tmp/claude-0/s/909264505517/scratchpad/olivia/swap3/02_talk.png"
+    }
+   ],
+   "reference_audios": [
+    {
+     "file": "/tmp/claude-0/s/909264505517/scratchpad/olivia/vt/line2.mp3"
+    }
+   ]
+  }
+ },
+ {
+  "label": "wash_muse",
+  "edit_window": "0.3-1.8 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "prompt": "Animate from the start frame. She gives the tube one small squeeze and a little more clear gel drops into her open palm; she glances down at it and back to the camera with a playful look. Filmed on a phone in one continuous take: tiny natural hand-held sway, natural blinks, visible pores and skin texture kept, window light held constant. Her face, blouse or robe, hair and room stay exactly as in the photo. The product keeps its size, shape and label. No music, no on-screen text, no cuts, no zoom, no morphing.",
+   "start_image": {
+    "file": "/tmp/claude-0/s/909264505517/scratchpad/olivia/swap2/06_squeeze.png"
+   }
+  }
+ }
+]
