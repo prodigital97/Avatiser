@@ -115,3 +115,9 @@ base_12_table,higgsfield_api,soul_2,done,0.0057,,base (01a29b15-8d36-730c-b89a-e
 06_squeeze,argo,nano-banana-3,failed,0,22,"200 {'error': {'code': 'content_policy_violation', 'message': 'The request or the generated result did not pass content review. Change the prompt or the references and submit again. Details: prompt or image unsafe.', 'type': 'invalid_request_error'}}"
 08_serum,argo,nano-banana-3,done,0.02,30,/tmp/claude-0/s/909264505517/scratchpad/olivia/nb3/08_serum.png
 10_cream,argo,nano-banana-3,failed,0,17,"200 {'error': {'code': 'content_policy_violation', 'message': 'The request or the generated result did not pass content review. Change the prompt or the references and submit again. Details: prompt or image unsafe.', 'type': 'invalid_request_error'}}"
+03_sip,argo,seedream-5.5,done,0.0295,45,/tmp/claude-0/s/909264505517/scratchpad/olivia/swap2/03_sip.png
+07_lather,argo,seedream-5.5,done,0.0335,38,/tmp/claude-0/s/909264505517/scratchpad/olivia/swap2/07_lather.png
+10_cream,argo,seedream-5.5,done,0.0335,40,/tmp/claude-0/s/909264505517/scratchpad/olivia/swap2/10_cream.png
+06_squeeze,argo,seedream-5.5,done,0.0375,50,/tmp/claude-0/s/909264505517/scratchpad/olivia/swap2/06_squeeze.png
+08_serum,argo,seedream-5.5,done,0.0375,38,/tmp/claude-0/s/909264505517/scratchpad/olivia/swap2/08_serum.png
+12_table,argo,seedream-5.5,done,0.0455,52,/tmp/claude-0/s/909264505517/scratchpad/olivia/swap2/12_table.png
