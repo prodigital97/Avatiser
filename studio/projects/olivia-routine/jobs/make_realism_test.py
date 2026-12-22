@@ -1,0 +1,18 @@
+"""Realism test on the tumbler shot: (A) current Soul-base edit + colour codes and camera detail, (B) Seedream only, long described scene, no Soul photo.
+Usage: SCRATCH=<dir> make_realism_test.py OUT.json"""
+import json, os, subprocess, sys, tempfile
+here = os.path.dirname(os.path.abspath(__file__)); M = os.path.abspath(os.path.join(here, "../model")) + "/"
+HEX = "HEX VALUES: " + json.dumps("#b09c7f #4a453d #1d0e09 #62594f #d4a77a #2e312c #e2c199 #0999a5 #848072 #64311a #935e43 #b68852 #95b6bf".split())
+t = tempfile.mktemp(suffix=".json"); subprocess.run([sys.executable, os.path.join(here, "make_swap.py"), t, "03_sip"], check=True)
+a = json.load(open(t))[0]; a["label"] = "A_soul_plus"
+a["body"]["prompt"] += (" The picture is a phone front-camera frame: mild wide-angle stretch towards the edges, deep focus with the painting and wardrobe as sharp as she is, slightly underexposed room, warm late sun in one window-grid patch on the wall, dull grey-brown shadows, weak contrast, fine noise in the dark corners. "
+ "Colours stay muted and dirty as measured in @image_1; nothing cleaner, brighter or more saturated. " + HEX)
+SKIN = ("Her skin is real and unretouched: visible pores on nose and cheeks, light redness around the nostrils and cheeks, two or three tiny marks, faint under-eye shadows, fine facial hair at the jaw, a slight uneven shine on the forehead, a few loose flyaway hairs.")
+b = ("A slightly low-angle, medium close-up vertical phone selfie-video frame features the exact woman of @image_1 (character sheet, six views) and @image_2 (portrait), an Indian woman in her mid twenties, with the same face shape, eyes, brows, nose, lips, chin and hairline. "
+ + SKIN + " Her long near-black hair hangs loose over her shoulders, a little messy, with no headband. She wears the peach satin wrap robe from @image_1, modestly closed with a tied belt, wide sleeves, creased from wear, and small plain gold hoops. "
+ "She sips through the clear straw of a turquoise insulated travel tumbler, slim tapered base, white lid, side handle, about 25 cm tall and 9 cm wide, no longer than her forearm. One hand holds the handle, the other steadies the straw. Her eyes look sideways to the camera, amused, caught mid-sip rather than posed. She stands slightly left of centre, seen from the hips up, the ceiling visible above her. "
+ "The setting is an ordinary lived-in Indian bedroom: a cream plaster wall with small scuffs, a tilted ceiling line with a narrow patterned border, a rust-orange eyelet curtain on a black metal rod in front of a dark doorway, a dark red-brown wooden wardrobe on the left edge, a large unframed naive painting of a yellow house on the right, a glass vase of white and pink flowers on a cluttered black side table, a corner of a crumpled grey blanket. "
+ "The light is low late-afternoon sun from a window behind the camera, falling as one warm window-grid patch on the wall beside her; she herself stands mostly in soft, dim room light with gentle shadow on one side of her face. The rest of the room is underexposed grey-brown. "
+ "Captured on an ordinary smartphone front camera: mild wide-angle stretch towards the edges, deep focus with the wall as sharp as she is, slightly crooked framing, fine noise in the shadows, weak contrast, no studio light, no beauty filter, no background blur, no cinematic grade. The mood is casual, funny and private, like a frame paused from a friend's video story. Hands have five fingers. No text anywhere. " + HEX)
+B = {"label": "B_seedream_only", "kind": "image", "body": {"model": "seedream-5.5", "prompt": b, "aspect_ratio": "9:16", "resolution": "2k", "n": 1, "files": [M + "H_sheet_robe.jpg", M + "H_portrait.jpg"]}}
+json.dump([a, B], open(sys.argv[1], "w"), indent=1)
