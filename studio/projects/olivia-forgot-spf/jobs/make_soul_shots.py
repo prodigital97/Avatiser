@@ -1,0 +1,15 @@
+"""Soul 2.0 bases for leaving, lift and return, each in the matching reference shot's measured palette. Usage: python3 make_soul_shots.py OUT.json"""
+import json, sys
+H = {"leave": "#9a8e7c #6c5d50 #8f826f #8b4d35 #a59581 #837463 #ab634c #b7ad9c #553c2f #a18771 #ada18d #1b1314",
+ "lift": "#171316 #99664c #7e4734 #ad795f #5d3122 #382019 #2b2d32 #4c4a48 #76746f #ece3d5 #9a9388 #bcb6a9",
+ "back": "#918675 #8a806e #a99d8b #9a8c7a #a49482 #837867 #291c16 #844d4b #b2a595 #9e6865 #493127 #6c5f52"}
+HER = "a 26-year-old Indian woman, warm tan skin, black hair in a loose low bun with a few fine wisps"
+FIT = "a muted coral-rose linen co-ord: sleeveless top with thin straps and straight high neckline, matching high-waisted wide trousers"
+BAG = "a small structured cream leather shoulder bag"
+TUBE = "one small plain squeeze tube standing on its cap: muted turquoise tube, flat crimped turquoise top end, matte burnt-orange cap at the bottom, no label"
+FILM = "Shot on 35 mm motion-picture film, shallow depth of field, soft indirect daylight, open warm shadows, low contrast, creamy highlights, muted earth colours, fine grain. A frame from a quiet film, not an advert. Real skin with pores, not retouched. Natural hands, five fingers. No text. "
+P = {
+ "leave": f"Vertical film frame inside an old city apartment bedroom, camera low at table height. In the near foreground at the lower left, on a pale worn stone ledge, stands {TUBE}; it is 12 cm tall, sharp, and fills less than a quarter of the picture height. Behind it, three metres away and softly out of focus, {HER} walks away from us towards a tall ivory panelled door; we see her from behind, full back and hips, wearing {FIT}, {BAG} on her left shoulder, her right hand just reaching the dark metal door handle, the door starting to open onto a dim corridor. Warm greige walls with simple mouldings. ",
+ "lift": f"Vertical film frame, straight on at eye level, from the open doors of a lift: {HER} stands centred in a brushed-steel lift, seen from the waist up, wearing {FIT}. {BAG.capitalize()} hangs on her left shoulder and her left hand holds its strap; right arm relaxed at her side. Small gold drop earrings. She faces us, chin level, lips closed, calm and pleased with herself, looking just past the lens. One soft light from above; the brushed steel behind her shows blurred horizontal bands of light and dark. ",
+ "back": f"Vertical film frame, camera low at table height, close to a pale worn stone ledge. In the centre foreground stands {TUBE}; it is sharp, upright and about one third of the picture height, with free space above. Far behind it, strongly out of focus, a tall ivory panelled door has just been thrown open onto a dim corridor and {HER} rushes in through it towards us, wearing {FIT}, {BAG} swinging from her shoulder, one hand still on the door. Warm greige walls with simple mouldings. "}
+json.dump([{"label": k, "body": {"prompt": v + FILM + "HEX VALUES: " + json.dumps(H[k].split()), "aspect_ratio": "9:16", "resolution": "1080p", "batch_size": 1}} for k, v in P.items()], open(sys.argv[1], "w"), indent=1)
