@@ -10,3 +10,5 @@ Method (client's request): Soul 2.0 first with the reference reel's measured HEX
 - Soul `open_s1`: good face, top too red, palette overlap with the reference 44%.
 - Soul `open_s2`: lightness 45 vs 46, overlap 57% (rejected Bluesky frame: 27, 40%). Base for the lock. Flaws fixed in the lock: greenish eyes, grey earring, looping strand, tube too big.
 Do not add lightening or tan-removal claims.
+- Seedream `lock_open` ($0.0255): label exact, colours held (lightness 47, overlap 56%), eyes, earring and strand fixed. The tube kept its old size (almost face height) despite the scale lock; next edit: smaller, muted, softer. Sent to the client for approval of the look and the model.
+Next after approval: Soul bases for leaving, lift and return, then Seedream with `lock_open` as the face and outfit reference; 4 Muse clips; voice, music, sound; end card.
