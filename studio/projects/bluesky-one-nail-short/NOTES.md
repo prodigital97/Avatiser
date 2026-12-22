@@ -19,3 +19,6 @@ Product: Sapphire Serenity GGM05 cat-eye gel polish (10 ml). A curing lamp stays
 
 Continuity: the ring finger of her right hand is the bare one; keep it out of sight before the lift.
 Status: opening shot in three castings (jobs/make_open.py) for the client to pick face and look.
+
+Castings A, B, C rendered ($0.0765), sent to the client. B recommended: sharpest label, and her ring nails are out of sight, so the bare nail stays a surprise. In A and C one whole hand of painted nails shows; the opening shot would need the bare nail on the other hand.
+Next: four start photos in the chosen casting (leaving, lift, hand at the button, return and grab).
