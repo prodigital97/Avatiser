@@ -30,5 +30,18 @@
   "h5": "7c7e7bf5-9513-4361-89d4-03e3513a7d41"
  },
  "model_portrait_job": "a8870323-a896-4ae5-82e2-7544ecb88cff",
- "images": "regenerate from jobs/shots.json"
+ "images": "regenerate from jobs/shots.json",
+ "v2_soul_base": {
+  "03_sip": "01a29b15-8d1e-7643-bc78-771fdc7898e4",
+  "06_squeeze": "01a29b15-8d26-7038-af36-d70b691b8dc8",
+  "12_table": "01a29b15-8d36-730c-b89a-ef9c1c69ce5e",
+  "09_press": "01a29b15-8d39-7c22-9645-e8f7767654cf",
+  "08_serum": "01a29b15-8d39-771d-a4bf-4b850753a2c8",
+  "02_talk": "01a29b15-8d3c-79d1-98b6-bb6d205230d1",
+  "11_sun": "01a29b15-8e2e-77f9-8fe0-ff49bdc3b752",
+  "05_pouch": "01a29b15-8e35-7f4a-85ca-b50d4a2d923d",
+  "07_lather": "01a29b15-8d32-7ddd-9311-1ab42afdfd80",
+  "10_cream": "01a29b15-8d39-7fd4-ae13-90af795695ce",
+  "04_band": "01a29b15-8e22-7da7-bf03-25a1524b4935"
+ }
 }

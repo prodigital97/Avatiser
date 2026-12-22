@@ -95,3 +95,17 @@ q1,argo,seedream-5.5,done,0.0335,34,/tmp/claude-0/s/909264505517/scratchpad/oliv
 q3,argo,seedream-5.5,done,0.0295,34,/tmp/claude-0/s/909264505517/scratchpad/olivia/sd55/q3.png
 sheet_blouse,argo,seedream-5.5,done,0.0255,35,/tmp/claude-0/s/909264505517/scratchpad/olivia/sheet2/sheet_blouse.png
 sheet_robe,argo,seedream-5.5,done,0.0255,34,/tmp/claude-0/s/909264505517/scratchpad/olivia/sheet2/sheet_robe.png
+06_squeeze,argo,seedream-5.5,done,0.0335,40,/tmp/claude-0/s/909264505517/scratchpad/olivia/swap/06_squeeze.png
+08_serum,argo,seedream-5.5,done,0.0335,35,/tmp/claude-0/s/909264505517/scratchpad/olivia/swap/08_serum.png
+10_cream,argo,seedream-5.5,done,0.0295,35,/tmp/claude-0/s/909264505517/scratchpad/olivia/swap/10_cream.png
+base_02_talk,higgsfield_api,soul_2,queued,0,,base (01a29b15-8d3c-79d1-98b6-bb6d205230d1)
+base_03_sip,higgsfield_api,soul_2,done,0.0057,,base (01a29b15-8d1e-7643-bc78-771fdc7898e4)
+base_04_band,higgsfield_api,soul_2,queued,0,,base (01a29b15-8e22-7da7-bf03-25a1524b4935)
+base_05_pouch,higgsfield_api,soul_2,queued,0,,base (01a29b15-8e35-7f4a-85ca-b50d4a2d923d)
+base_06_squeeze,higgsfield_api,soul_2,done,0.0057,,base (01a29b15-8d26-7038-af36-d70b691b8dc8)
+base_07_lather,higgsfield_api,soul_2,done,0.0057,,base (01a29b15-8d32-7ddd-9311-1ab42afdfd80)
+base_08_serum,higgsfield_api,soul_2,done,0.0057,,base (01a29b15-8d39-771d-a4bf-4b850753a2c8)
+base_09_press,higgsfield_api,soul_2,queued,0,,base (01a29b15-8d39-7c22-9645-e8f7767654cf)
+base_10_cream,higgsfield_api,soul_2,done,0.0057,,base (01a29b15-8d39-7fd4-ae13-90af795695ce)
+base_11_sun,higgsfield_api,soul_2,queued,0,,base (01a29b15-8e2e-77f9-8fe0-ff49bdc3b752)
+base_12_table,higgsfield_api,soul_2,done,0.0057,,base (01a29b15-8d36-730c-b89a-ef9c1c69ce5e)
