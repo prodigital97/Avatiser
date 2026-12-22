@@ -1,0 +1,14 @@
+"""Four Muse Video 2 clips (4 s minimum) from the approved start frames. Usage: python3 make_clips.py WORK OUT.json [label,...]"""
+import json, sys
+S = sys.argv[1].rstrip("/") + "/start/"
+REAL = (" A quiet 35 mm film take, camera locked with only a faint handheld breath, soft light constant, film grain and visible skin texture kept. Her face, clothes, hair and the room stay exactly as in the first picture. No music, no on-screen text, no cuts, no zoom, no morphing, correct hands with five fingers.")
+PACK = " The sunscreen tube keeps its exact size, shape and sharp readable label."
+def clip(label, window, does, sound=False): return {"label": label, "edit_window": window, "kind": "video", "body": dict(model="muse-video-2", duration=4, resolution="720p", aspect_ratio="adaptive", generate_audio=sound, start_image={"file": S + label + ".png"}, prompt="Animate from the start frame. " + does + REAL)}
+C = [
+ clip("open", "0.3-1.9 s", "She finishes fastening the gold earring, her fingers let go of it, she turns her head slightly to look at it in the mirror, then her eyes come back and one corner of her mouth lifts in a small satisfied smile. Her hands drift down." + PACK + " The tube and its reflection do not move."),
+ clip("leave", "0.3-2.7 s", "At once she pulls the door open, steps through it into the dim corridor without looking back, and pulls the door shut behind her; by the third second the room is empty and the door is closed. Brisk, purposeful walk, bag on her shoulder." + PACK + " The tube stands completely still in sharp focus on the ledge the whole time; the background stays softly out of focus."),
+ clip("lift", "0.2-3.7 s: two beats, calm then the line", "First second: she waits calmly, lips closed, eyes ahead. Then her eyes widen and flick down to the side as she remembers something, her brows pull together, her shoulders drop, and at about two seconds she says in a hushed, dismayed voice of a young Indian woman, natural urban Indian English accent: \"Oh no... sunscreen!\" Lips round on 'Oh', open on 'no', lips press fully together on the m-like close before 'sunscreen' and stay clear and precise; mouth closes after the line. Only her voice and a faint lift hum are heard.", True),
+ clip("back", "0.2-2.4 s", "She rushes from the door straight to the ledge in quick steps, her out-of-focus body growing until it fills the background, reaches out one hand, closes her fingers round the sunscreen tube from the side with the label still visible between them, and snatches it up out of the frame. By the third second the tube has left the ledge. Urgent, a little comic." + PACK + " Focus stays on the tube and her hand."),
+]
+want = sys.argv[3].split(",") if len(sys.argv) > 3 else [c["label"] for c in C]
+json.dump([c for c in C if c["label"] in want], open(sys.argv[2], "w"), indent=1)
