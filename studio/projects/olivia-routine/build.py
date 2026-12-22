@@ -50,7 +50,7 @@ START = {l: f / FPS for l, _, f in TL}
 def rc(size, wght=800):
     f = ImageFont.truetype(FD + "robotocondensed/RobotoCondensed.ttf", size); f.set_variation_by_axes([wght]); return f
 def inter(w, s): return ImageFont.truetype(f"{FD}inter/Inter-{w}.otf", s)
-EMO = ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", 109)
+EMO = next(ImageFont.truetype(f, s) for f, s in (("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", 109), ("C:/Windows/Fonts/seguiemj.ttf", 109), ("/System/Library/Fonts/Apple Color Emoji.ttc", 160)) if os.path.exists(f))
 def ease(t): t = min(1., max(0., t)); return 1 - (1 - t) ** 3
 def back(t):
     t = min(1., max(0., t)); c = 1.9; return 1 + (c + 1) * (t - 1) ** 3 + c * (t - 1) ** 2

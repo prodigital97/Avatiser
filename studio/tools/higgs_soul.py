@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Higgsfield Soul 2.0 stills through the user's own API key (api.higgsfield.ai; the session proxy adds the key).
+"""Higgsfield Soul 2.0 stills through the user's own API key (api.higgsfield.ai).
+The key comes from studio/.env (HF_KEY) on a local machine; in the Claude cloud session the proxy adds it.
 
   python3 studio/tools/higgs_soul.py JOBS.json OUT_DIR [--ledger LEDGER.csv]
 
@@ -13,9 +14,17 @@ API = "https://api.higgsfield.ai"
 MODEL = "higgsfield-ai/soul/v2/standard"
 PRICE = {"720p": .0032, "1080p": .0057}  # listed on open.higgsfield.ai, Dec 2026
 
+_ENV = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".env")   # studio/.env (git-ignored) holds local keys
+if os.path.exists(_ENV):
+    for _l in open(_ENV, encoding="utf-8-sig"):
+        _k, _s, _v = _l.strip().partition("=")
+        if _s and _k and not _k.startswith("#") and _v.strip(): os.environ.setdefault(_k.strip(), _v.strip().strip("\"'"))
+_E = os.environ.get
+KEY = _E("HF_KEY") or ":".join(x for x in (_E("HF_API_KEY") or _E("HF_API_KEY_ID"), _E("HF_API_SECRET") or _E("HF_API_KEY_SECRET")) if x)
+HDR = {"Content-Type": "application/json", "User-Agent": "studio-tools", **({"Authorization": "Key " + KEY} if KEY else {})}
+
 def call(method, path, body=None):
-    r = urllib.request.Request(API + path, json.dumps(body).encode() if body is not None else None,
-                               {"Content-Type": "application/json", "User-Agent": "studio-tools"}, method=method)
+    r = urllib.request.Request(API + path, json.dumps(body).encode() if body is not None else None, HDR, method=method)
     with urllib.request.urlopen(r, timeout=60) as f: return json.load(f)
 
 def run(job, out):
@@ -41,9 +50,9 @@ def run(job, out):
     return [label, rid, "done", PRICE.get(body.get("resolution", "720p"), 0) * len(files), " ".join(files)]
 
 if __name__ == "__main__":
-    jobs, out = json.load(open(sys.argv[1])), sys.argv[2]; os.makedirs(out, exist_ok=True)
+    jobs, out = json.load(open(sys.argv[1], encoding="utf-8")), sys.argv[2]; os.makedirs(out, exist_ok=True)
     with ThreadPoolExecutor(4) as ex: rows = list(ex.map(lambda j: run(j, out), jobs))
     for r in rows: print(r)
     if "--ledger" in sys.argv:
-        with open(sys.argv[sys.argv.index("--ledger") + 1], "a", newline="") as f:
+        with open(sys.argv[sys.argv.index("--ledger") + 1], "a", newline="", encoding="utf-8") as f:
             for l, rid, st, c, p in rows: csv.writer(f).writerow([l, "higgsfield_api", "soul_2", st, round(c, 4), "", f"{p} ({rid})"])

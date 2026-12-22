@@ -116,4 +116,4 @@ if __name__ == "__main__":
         p = subprocess.Popen(f"ffmpeg -v error -y -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r {FPS} -i - -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 -movflags +faststart".split() + [pic], stdin=subprocess.PIPE)
         for f in frames(work): p.stdin.write(f.tobytes())
         p.stdin.close(); p.wait()
-    mix(work, out + ".wav"); subprocess.run(f"ffmpeg -v error -y -i {pic} -i {out}.wav -c:v copy -c:a aac -b:a 256k -t {DUR} -movflags +faststart {out}".split(), check=True); print("done", DUR, NF)
+    mix(work, out + ".wav"); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", pic, "-i", out + ".wav", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-t", str(DUR), "-movflags", "+faststart", out], check=True); print("done", DUR, NF)

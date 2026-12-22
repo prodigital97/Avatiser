@@ -7,3 +7,10 @@ node_modules/
 .DS_Store
 studio/dashboard.html
 __pycache__/
+
+# local content next to the system: media, style tests, brand files (kept on the owner's computer)
+/START HERE.md
+/Style Tests.csv
+/[1-9] */
+/work/
+/out/

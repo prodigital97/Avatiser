@@ -3,33 +3,33 @@
 Handed over 21 Dec 2026 from a Claude Code cloud session. Rules for agents: `AGENTS.md`.
 
 ## 1. Connect (one time)
-```bash
-curl -fsSL https://raw.githubusercontent.com/prodigital97/Avatiser/claude/amazing-albattani-4ifhg8/handover/bootstrap.sh | bash
-# or, if the repo is private:  git clone https://github.com/prodigital97/Avatiser && cd Avatiser && bash handover/bootstrap.sh
+**Windows:** paste this in PowerShell. It puts the system in `Documents\Avatiser Content` and checks Python, ffmpeg and the keys. Run it again to update.
+```powershell
+irm https://raw.githubusercontent.com/prodigital97/Avatiser/claude/amazing-albattani-4ifhg8/handover/setup-windows.ps1 -OutFile "$env:TEMP\avatiser-setup.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\avatiser-setup.ps1"
 ```
-The bootstrap clones the repo (or updates it), checks out **`claude/amazing-albattani-4ifhg8`**, checks Python (Pillow, numpy),
-ffmpeg and pdftoppm, and creates `studio/.env` from `studio/.env.example` for your keys.
-Then in Antigravity: **File → Open Folder → the `Avatiser` folder**. The workspace rule in `.agent/rules/` points the agent here,
-and the `/resume` workflow in `.agent/workflows/` starts a session.
+**Mac or Linux:** `git clone -b claude/amazing-albattani-4ifhg8 https://github.com/prodigital97/Avatiser "Avatiser Content" && cd "Avatiser Content" && bash handover/bootstrap.sh`
 
-**Keys** go in `studio/.env` (git-ignored); `argo_run.py`, `kie_run.py` and `poyo_run.py` read it automatically:
-`ARGOLINK_API_KEY` (required), `KIE_API_KEY` and `POYO_API_KEY` (legacy, optional).
+Then open the `Avatiser Content` folder in Claude Code or Antigravity. `CLAUDE.md`, `AGENTS.md`, the skills and the `/style-test`,
+`/beauty` and `/campaign` commands load from it.
+
+**Keys** go in `studio/.env` (git-ignored); the tools read it automatically:
+`ARGOLINK_API_KEY` (images, video, sound), `HF_KEY` (Soul 2.0 photos), `KIE_API_KEY` and `POYO_API_KEY` (legacy, optional).
 
 **Windows:**
 - Run the bootstrap from Git Bash: `"C:\Program Files\Git\bin\bash.exe" handover/bootstrap.sh`. The `bash.exe` on PATH is WSL's.
 - Use `python` wherever these docs say `python3`; `python3` on Windows is usually a Microsoft Store stub.
 - Poster PDFs need Poppler (`winget install oschwartz10612.Poppler`, then reopen the terminal), or pass the poster as a JPG to `--poster`.
 - End cards use the Inter fonts bundled in `studio/fonts/inter` (OFL), so nothing needs installing. `INTER_DIR` overrides them.
-**Higgsfield:** connect the Higgsfield MCP server in Antigravity's MCP settings (use Higgsfield's official MCP URL; it isn't
-stored in this repo), or make Soul 2.0 frames on higgsfield.ai and drop them into the project's work folder.
 
 ## 2. Balances at handover
 - Higgsfield: about **3.52 credits** (Lite plan).
-- ArgoLink: **$4.36** (after the Bluesky reel).
+- ArgoLink: **$1.06** on 22 Dec 2026.
 
 ## 3. Finished work (latest first)
 | Project | Folder | Deliverable | Status |
 |---|---|---|---|
+| Olivia "Forgot something?" sunscreen reel (13 s, 9:16) | `studio/projects/olivia-forgot-spf` | Story film, end card for Vadodara 2027 | Delivered for review. Offered: redo the lift clip with a more worried look ($0.03). Event details and stall number to confirm. |
+| Olivia 4-step routine reel v2 (44.9 s, 9:16) | `studio/projects/olivia-routine` | Creator talking reel with model H | Delivered |
 | Bluesky × BBD Vadodara "Official Nail Care Partner" reel (12.8 s, 9:16) | `studio/projects/bluesky-bbd` | Beat-for-beat remake of the client's reference: bottle tower bursts into gel splashes, stall reveal, brush close-up, nails admired, glitter swirl into a black-and-gold poster | Delivered |
 | ReSpark × BBD Vadodara exhibitor video v2 (14.6 s, 9:16) | `studio/projects/respark-bbd` | Hook, stall, 6 features with real ReSpark screens, "Trusted by" wall, end card | Delivered. **Stall number unknown**: rebuild with `--stall "Stall No. X"` when known. Ask ReSpark to OK the client-logo wall. |
 | BBD Vadodara 2027 promo reel (14.33 s) | `studio/projects/bbd-vadodara` | Frame-exact remake of the Pinterest reference: phone-call opener, 16 Muse shots with real partner logos, poster-built end card | Delivered |

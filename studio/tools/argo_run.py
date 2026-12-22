@@ -23,7 +23,7 @@ BASE = "https://argolink.io/v1"
 # Key: ARGOLINK_API_KEY on a local machine; in the Claude cloud session the proxy injects it.
 _ENV = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".env")   # studio/.env (git-ignored) holds local keys
 if os.path.exists(_ENV):
-    for _l in open(_ENV, encoding="utf-8"):
+    for _l in open(_ENV, encoding="utf-8-sig"):
         _k, _s, _v = _l.strip().partition("=")
         if _s and _k and not _k.startswith("#") and _v.strip():
             os.environ.setdefault(_k.strip(), _v.strip().strip("\"'"))
@@ -175,7 +175,7 @@ def main():
     if "--upload" in a:
         f = a[a.index("--upload") + 1]; m = a[a.index("--model") + 1] if "--model" in a else "magi-2"
         print(upload(f, m)); return
-    jobs = json.load(open(a[0]))
+    jobs = json.load(open(a[0], encoding="utf-8"))
     led = a[a.index("--ledger") + 1] if "--ledger" in a else None
     only = a[a.index("--only") + 1].split(",") if "--only" in a else None
     if only: jobs = [j for j in jobs if j["label"] in only]
@@ -201,7 +201,7 @@ def main():
         print(f"{lab}: {st} ${usd:.4f} {int(dt)}s {info}")
         if led:
             new = not os.path.exists(led)
-            with open(led, "a", newline="") as f:
+            with open(led, "a", newline="", encoding="utf-8") as f:
                 w = csv.writer(f)
                 if new: w.writerow(["label", "provider", "model", "status", "usd", "seconds", "info"])
                 m = next(j["body"]["model"] for j in jobs if j["label"] == lab)

@@ -14,10 +14,12 @@ same, updated for the provider switch to ArgoLink.
 ## Generation providers (strict)
 | Provider | Use it for | How |
 |---|---|---|
-| **Higgsfield** | **Soul 2.0 images only** (`soul_2`, 9:16, 2k, ~0.12 credits each). Max 8 concurrent jobs. Saved character "Anna": soul_id `b878eff5-67cd-4f84-8d0a-24146019ff95`. | Higgsfield MCP server or higgsfield.ai. No other Higgsfield model. |
+| **Higgsfield** | **Soul 2.0 images only** (`soul_2`, 9:16, 2k, ~0.12 credits each). Max 8 concurrent jobs. Saved character "Anna": soul_id `b878eff5-67cd-4f84-8d0a-24146019ff95`. | `python3 studio/tools/higgs_soul.py JOBS.json OUT_DIR --ledger …` (key: `HF_KEY`, about $0.0057 per 1080p image), or the Higgsfield MCP server. No other Higgsfield model. |
 | **ArgoLink** (`https://argolink.io/v1`) | Everything else: Nano Banana 2.1 logo/label edits, Seedream 5.5, Muse Video 2, MAGI-2, Seedance, Kling, Seed Audio 1.5 music | `python3 studio/tools/argo_run.py JOBS.json OUT_DIR --ledger studio/projects/<slug>/ledger.csv` (key: `ARGOLINK_API_KEY`) |
 | Kie (`api.kie.ai`) | Legacy runner `studio/tools/kie_run.py`; its key returned 401 in Dec 2026, so the owner moved to ArgoLink | `KIE_API_KEY` |
 
+- **Video is Muse Video 2.** The owner doesn't want Seedance or another video model unless they ask for it.
+- **Ask before every generation round** (what, how many, which model, cost) and start with one to four images. Continue only after the owner approves the look.
 - If a model isn't on ArgoLink, stop and ask the owner. Don't fall back to another Higgsfield model.
 - **Before spending:** check balances (`python3 studio/tools/argo_run.py --balance`, Higgsfield balance) and give a cost estimate
   (`argo_run.py JOBS.json --estimate`). When the owner asks for a price comparison, compare; don't render.
@@ -39,6 +41,15 @@ Video is billed per second and edits keep 0.5–2 s of each clip.
    onsets and cut on them. Never reuse a reference reel's audio.
 5. **End cards are built in code** (PIL) from the client's real logos/poster crops. Never let a model type event details.
 6. Edit with ffmpeg at 1080x1920 / 30 fps, loudness about −14 LUFS. Copy the reference reel's cut frames when given one.
+
+## Style tests
+The owner tests ad styles across product categories. Styles are in `studio/STYLES.md`; start one with the `/style-test` workflow or
+`python studio/tools/new_test.py "<category>" "<brand product>" <style>`. Test folders, brand files and media live in the numbered
+folders at the top ("1 By Category" and so on), stay on the owner's computer and are git-ignored.
+
+**Realistic people with a real product (approved method, Dec 2026):** measure the reference's colours per shot → Soul 2.0 photo with that
+palette and a blank stand-in product → Seedream 5.5 puts in the real product and the chosen woman, light unchanged → Muse Video 2.
+Examples: `studio/projects/olivia-forgot-spf/jobs`. Music and effects: `jobs/make_audio.py` there. Spoken lines: see `olivia-routine/NOTES.md`.
 
 ## Studios
 Beauty & cosmetics = **Fourthwave Studio**; everything else = **Avatiser** (see `studio/BRANDS.md`).

@@ -25,7 +25,7 @@ PY=""; for c in python3 python py; do "$c" -c "import sys; assert sys.version_in
 command -v ffmpeg  >/dev/null || { echo "MISSING ffmpeg  (macOS: brew install ffmpeg · Windows: winget install Gyan.FFmpeg)"; ok=0; }
 command -v pdftoppm >/dev/null || echo "optional: pdftoppm for poster PDFs (macOS: brew install poppler · Windows: winget install oschwartz10612.Poppler) or pass the poster as a JPG"
 command -v node >/dev/null || echo "optional: node for studio/studio.js"
-"$PY" -c "import PIL, numpy" 2>/dev/null || "$PY" -m pip install --user pillow numpy
+"$PY" -c "import PIL, numpy, cv2, scipy" 2>/dev/null || "$PY" -m pip install --user -r studio/requirements.txt
 
 [ -f studio/.env ] || { cp studio/.env.example studio/.env; echo "created studio/.env: add ARGOLINK_API_KEY there"; }
 set -a; . <(tr -d "\r" < studio/.env); set +a   # tolerate Notepad CRLF line endings
