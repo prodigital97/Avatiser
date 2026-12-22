@@ -133,3 +133,6 @@ talk_muse,argo,muse-video-2,done,0.0378,92,/tmp/claude-0/s/909264505517/scratchp
 wash_muse,argo,muse-video-2,done,0.0302,92,/tmp/claude-0/s/909264505517/scratchpad/olivia/vt/wash_muse.mp4 (e0872dc0-ea65-4f8b-8a23-80da033681a4)
 02_talk,argo,seedream-5.5,done,0.0335,45,/tmp/claude-0/s/909264505517/scratchpad/olivia/fix/02_talk.png
 06_squeeze,argo,seedream-5.5,done,0.0255,54,/tmp/claude-0/s/909264505517/scratchpad/olivia/fix/06_squeeze.png
+talk_A,argo,muse-video-2,done,0.0378,224,/tmp/claude-0/s/909264505517/scratchpad/olivia/fix/talk_A.mp4 (e8e3072d-e638-4dfa-b9f9-ff7c17487cc9)
+talk_B,argo,muse-video-2,done,0.0378,112,/tmp/claude-0/s/909264505517/scratchpad/olivia/fix/talk_B.mp4 (6fb19138-69d0-41ab-b7a3-ea9d8fd5a54c)
+wash,argo,muse-video-2,done,0.0302,112,/tmp/claude-0/s/909264505517/scratchpad/olivia/fix/wash.mp4 (f69c943d-9594-4e7b-941d-80c233156bc1)
