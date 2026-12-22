@@ -27,3 +27,4 @@ Next, after approval: Muse 4 s clips with these edit windows: open 0.3–1.9, le
 - Outfit pulled to one coral in LAB (`LOOK`), `back` lifted in brightness.
 - Known weak points: her look in the lift is more cross than dismayed; nails pink in the mirror shot, red in the grab; looser hair and drop earrings in the lift.
 - Event date, venue and stall number still to be confirmed by the client.
+Media handed to the owner on 22 Dec 2026 as a local "Avatiser Content" folder (category > brand > style, with a style tracker); clip ids are in assets.json.

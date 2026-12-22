@@ -1,0 +1,13 @@
+{
+ "_note": "recover_assets.py this file WORK brings back clips and sound. build.py also needs WORK/c4.png (sunscreen cutout), logo.png and bbd.png, kept in the owner's local 'Avatiser Content/3 Brand Assets' folder; rename audio/*.m4a to .wav names via ffmpeg.",
+ "argo_videos": {
+  "clips/open.mp4": "57e68212-e770-4bf4-b5f3-4eb30a23fdca",
+  "clips/leave.mp4": "af613128-6e3b-4ae9-8126-d494501711a9",
+  "clips/lift.mp4": "146af3e5-e6f4-4595-98b9-b635a2aa91b9",
+  "clips/back.mp4": "2ce5e415-1ec2-4de5-ab04-02895136cbef"
+ },
+ "repo_files": {
+  "audio/music.m4a": "studio/projects/olivia-forgot-spf/audio/music.m4a",
+  "audio/sfx.m4a": "studio/projects/olivia-forgot-spf/audio/sfx.m4a"
+ }
+}
