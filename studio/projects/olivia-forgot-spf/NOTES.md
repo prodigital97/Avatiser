@@ -12,3 +12,9 @@ Method (client's request): Soul 2.0 first with the reference reel's measured HEX
 Do not add lightening or tan-removal claims.
 - Seedream `lock_open` ($0.0255): label exact, colours held (lightness 47, overlap 56%), eyes, earring and strand fixed. The tube kept its old size (almost face height) despite the scale lock; next edit: smaller, muted, softer. Sent to the client for approval of the look and the model.
 Next after approval: Soul bases for leaving, lift and return, then Seedream with `lock_open` as the face and outfit reference; 4 Muse clips; voice, music, sound; end card.
+
+## Start frames (four, about $0.13 for the round)
+`open_v2`, `leave`, `lift`, `back` = Soul base + Seedream lock, then `start_frames.py WORK` (free): square corners, ledge mark removed, same coral linen in all shots, tighter lift, opening tube muted.
+Seedream's text check refused the long "seen from behind" recast twice (not charged); a tube-only edit with the wording that passed for the opening shot worked. `back` was built on the `leave` room, so both share one set.
+Order in WORK: soul/ → lock/ → start/.
+Next, after approval: Muse 4 s clips with these edit windows: open 0.3–1.9, leave 0.3–2.7, lift 0.2–3.7 (calm, realises, "Oh no… sunscreen!"), back 0.2–2.2.

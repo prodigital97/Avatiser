@@ -5,3 +5,8 @@ open_v2,argo,seedream-5.5,done,0.0255,36,/tmp/claude-0/s/909264505517/scratchpad
 leave,higgsfield_api,soul_2,done,0.0057,,/tmp/claude-0/s/909264505517/scratchpad/ospf/soul/leave.png (01a29d38-361e-7185-9d66-06d9fec35c40)
 lift,higgsfield_api,soul_2,done,0.0057,,/tmp/claude-0/s/909264505517/scratchpad/ospf/soul/lift.png (01a29d38-35f0-7544-9848-246005eaa721)
 back,higgsfield_api,soul_2,done,0.0057,,/tmp/claude-0/s/909264505517/scratchpad/ospf/soul/back.png (01a29d38-3613-7c17-b309-9e597e8fad37)
+leave,argo,seedream-5.5,failed,0,18,"200 {'error': {'code': 'content_policy_violation', 'message': 'The request or the generated result did not pass content review. Change the prompt or the references and submit again. Details: The request failed because the input text may contain sensitive information.', 'type': 'invalid_request_error'}}"
+lift,argo,seedream-5.5,done,0.0255,36,/tmp/claude-0/s/909264505517/scratchpad/ospf/lock/lift.png
+leave,argo,seedream-5.5,failed,0,18,"200 {'error': {'code': 'content_policy_violation', 'message': 'The request or the generated result did not pass content review. Change the prompt or the references and submit again. Details: The request failed because the input text may contain sensitive information.', 'type': 'invalid_request_error'}}"
+leave,argo,seedream-5.5,done,0.0255,37,/tmp/claude-0/s/909264505517/scratchpad/ospf/lock/leave.png
+back,argo,seedream-5.5,done,0.0335,46,/tmp/claude-0/s/909264505517/scratchpad/ospf/lock/back.png
