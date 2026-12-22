@@ -1,5 +1,7 @@
 # Bluesky × BBD Vadodara 2027: "One Nail Short"
 
+Paused: the client moved this story to an Olivia product (see ../olivia-forgot-spf).
+
 Client reference: instagram.com/reel/DdWJTvMMOsu (thezeestudio_ai, 9.6 s, 720×1280, 30 fps). Story structure only; model, room, music and sound are ours.
 Reference cuts: mirror + earring 0–1.60 s, leaves without the product 1.60–4.17, lift, she realises 4.17–7.70 (music stops about 6.2, whispered swear), door slam and product grab 7.70–9.63.
 

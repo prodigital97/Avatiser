@@ -1,0 +1,11 @@
+"""Seedream 5.5 pass on the Soul opening photo: real Olivia SPF 50 tube at true size, small flaw fixes, colour untouched.
+Usage: WORK=<dir with soul/ and p4.png> python3 make_lock_open.py OUT.json [base label]"""
+import json, os, sys
+W = os.environ["WORK"].rstrip("/") + "/"; b = sys.argv[2] if len(sys.argv) > 2 else "open_s2"
+pr = ("Edit @image_1. Keep the photograph exactly as it is: the same woman, face shape, pose, hands, coral-rose linen top, curtains, brass mirror edge, pale ledge, framing, soft window light, film grain, focus and every colour. Do not brighten, sharpen, smooth, whiten or add contrast; shadows stay soft brown, highlights creamy, skin keeps its pores, freckles and warm tan tone. "
+ "Make only these changes. "
+ "1. Replace the plain turquoise tube on the ledge with the real OLIVIA Ultra Protect++ sunscreen tube of @image_2, copied exactly: flat squeeze tube standing on its cap, crimped turquoise end at the top, turquoise body with the white Olivia logo, orange band reading ULTRA PROTECT ++ / SUNSCREEN / With Chamomile & Licorice, white daisies, round purple SPF 50 badge, burnt-orange cap at the bottom. Label upright, facing the camera, readable, lit by the same soft light and as muted as the rest of the picture. "
+ "STRICT PRODUCT SCALE LOCK: the tube is only 12 cm tall and 4.5 cm wide. Draw it at two thirds of the height of the tube in @image_1, clearly shorter than her face, about as tall as from her chin to the bottom of her nose times two, standing low on the ledge at the right with free space around it and fully inside the frame. Its reflection in the mirror is the plain turquoise back of the same tube, smaller still, partly hidden behind it. Exactly one tube. "
+ "2. Her irises are dark brown. 3. The earring is a tiny plain polished gold drop. 4. Remove the long curled strand that loops down over her hand; leave two or three fine short wisps at the temple. "
+ "Natural hands, five fingers each. No other products, no other text.")
+json.dump([{"label": "lock_open", "kind": "image", "body": {"model": "seedream-5.5", "prompt": pr, "aspect_ratio": "9:16", "resolution": "2k", "n": 1, "files": [W + f"soul/{b}.png", W + "p4.png"]}}], open(sys.argv[1], "w"), indent=1)
