@@ -62,3 +62,4 @@ jobs/make_v2.py writes the shot 1 photo (Seedream 5.5), 8 silent clips and 3 tal
 build_v2.py: 13 cuts (12 shots plus a punch-in on "So, let's go!"), same audio, captions and end card as version 1. Changes: focus menu below her face, logo pop removed, real strobe cream tube pops up in shot 10.
 Likeness in motion 0.27-0.42 from the outfit sheets (s05 looking up is the highest, 0.423).
 Version 2 delivered (Olivia-Vadodara-2027-Reel-v2.mp4, 44.9 s, -14 LUFS). Spoken lines checked on the final file. Awaiting the user's review, the stall number and confirmation of the event details.
+Client: "Vadodara" was mispronounced (heard as Badodara). Fixed with tools/voice_line.py: 4 takes in the approved voice ($0.046); take 3, prompted as Vuh-doh-duh-raa, replaces everything from "Visit" on (audio/closing_line_v2.m4a = WORK/audio/lj_v2.wav). For Indian place names, always give the voice model a phonetic spelling and check with a blind listen.

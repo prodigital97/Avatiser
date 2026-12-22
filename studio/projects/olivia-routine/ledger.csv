@@ -148,3 +148,7 @@ s10,argo,muse-video-2,done,0.0454,92,/tmp/claude-0/s/909264505517/scratchpad/oli
 s11,argo,muse-video-2,done,0.0378,143,/tmp/claude-0/s/909264505517/scratchpad/olivia/v2/s11.mp4 (274b9a07-d645-4128-a03c-18d04c28b241)
 t02b,argo,muse-video-2,done,0.0302,82,/tmp/claude-0/s/909264505517/scratchpad/olivia/v2/t02b.mp4 (51353363-0f9f-422d-a341-26c77f2754e1)
 t12,argo,muse-video-2,done,0.0454,92,/tmp/claude-0/s/909264505517/scratchpad/olivia/v2/t12.mp4 (86b326d5-ff7a-4ba9-9896-44d977c0e619)
+vadodara_t1,argo,seed-audio-1.5,done,0.0115,,/tmp/claude-0/s/909264505517/scratchpad/olivia/vad/t1.wav
+vadodara_t2,argo,seed-audio-1.5,done,0.0115,,/tmp/claude-0/s/909264505517/scratchpad/olivia/vad/t2.wav
+vadodara_t3,argo,seed-audio-1.5,done,0.0115,,/tmp/claude-0/s/909264505517/scratchpad/olivia/vad/t3.wav
+vadodara_t4,argo,seed-audio-1.5,done,0.0115,,/tmp/claude-0/s/909264505517/scratchpad/olivia/vad/t4.wav

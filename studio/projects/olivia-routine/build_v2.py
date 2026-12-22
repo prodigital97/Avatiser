@@ -2,7 +2,7 @@
 """Olivia four-step routine reel for BBD Vadodara 2027, version 2: 12 shots (44.9 s, 1080x1920, 30 fps).
 
 Usage: python3 -I build.py WORK_DIR OUT.mp4 [--still 12.5,30 OUT.jpg]
-WORK_DIR: clips2/*.mp4 (Muse Video 2; t* already re-timed to the voice), audio/{la1,la2,lj}.mp3, vo1.wav, mu1.wav, gfx/c1..c4.png (cutouts),
+WORK_DIR: clips2/*.mp4 (Muse Video 2; t* already re-timed to the voice), audio/{la1,la2}.mp3, audio/lj_v2.wav, vo1.wav, mu1.wav, gfx/c1..c4.png (cutouts),
 prod/logo-new-des.png (black logo), bbd.png.
 Talking clips start at 0 because their lips follow the voice slices from frame one.
 """
@@ -24,7 +24,7 @@ CARD = 41.35
 # voice: file, in, out, timeline start, tempo
 VO = [("la1.mp3", 0, 4.55, 0, 1), ("la2.mp3", 0, 6.2, 4.55, 1), ("vo1.wav", 11.62, 13.95, 10.9, 1),
       ("vo1.wav", 14.6, 20.2, 17.35, TP), ("vo1.wav", 20.7, 25.0, 22.95, TP), ("vo1.wav", 25.08, 31.5, 26.95, TP),
-      ("vo1.wav", 31.75, 36.5, 32.95, TP), ("lj.mp3", 0, 6.16, 37.5, 1)]
+      ("vo1.wav", 31.75, 36.5, 32.95, TP), ("lj_v2.wav", 0, 6.0, 37.5, 1)]
 # captions: start, end, lines, centre x, top y, size, tilt
 CAPS = [(1.5, 4.45, ["Too many products? 😵‍💫"], 540, 1330, 84, 0),
         (7.35, 9.25, ["Just 4 steps ✨"], 540, 1420, 92, 0),
