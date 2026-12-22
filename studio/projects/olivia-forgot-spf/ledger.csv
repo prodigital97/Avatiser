@@ -10,3 +10,7 @@ lift,argo,seedream-5.5,done,0.0255,36,/tmp/claude-0/s/909264505517/scratchpad/os
 leave,argo,seedream-5.5,failed,0,18,"200 {'error': {'code': 'content_policy_violation', 'message': 'The request or the generated result did not pass content review. Change the prompt or the references and submit again. Details: The request failed because the input text may contain sensitive information.', 'type': 'invalid_request_error'}}"
 leave,argo,seedream-5.5,done,0.0255,37,/tmp/claude-0/s/909264505517/scratchpad/ospf/lock/leave.png
 back,argo,seedream-5.5,done,0.0335,46,/tmp/claude-0/s/909264505517/scratchpad/ospf/lock/back.png
+open,argo,muse-video-2,done,0.0302,102,/tmp/claude-0/s/909264505517/scratchpad/ospf/clips/open.mp4 (57e68212-e770-4bf4-b5f3-4eb30a23fdca)
+leave,argo,muse-video-2,done,0.0302,102,/tmp/claude-0/s/909264505517/scratchpad/ospf/clips/leave.mp4 (af613128-6e3b-4ae9-8126-d494501711a9)
+lift,argo,muse-video-2,done,0.0302,61,/tmp/claude-0/s/909264505517/scratchpad/ospf/clips/lift.mp4 (146af3e5-e6f4-4595-98b9-b635a2aa91b9)
+back,argo,muse-video-2,done,0.0302,71,/tmp/claude-0/s/909264505517/scratchpad/ospf/clips/back.mp4 (2ce5e415-1ec2-4de5-ab04-02895136cbef)

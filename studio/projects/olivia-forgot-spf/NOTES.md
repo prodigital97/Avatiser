@@ -18,3 +18,12 @@ Next after approval: Soul bases for leaving, lift and return, then Seedream with
 Seedream's text check refused the long "seen from behind" recast twice (not charged); a tube-only edit with the wording that passed for the opening shot worked. `back` was built on the `leave` room, so both share one set.
 Order in WORK: soul/ → lock/ → start/.
 Next, after approval: Muse 4 s clips with these edit windows: open 0.3–1.9, leave 0.3–2.7, lift 0.2–3.7 (calm, realises, "Oh no… sunscreen!"), back 0.2–2.2.
+
+## Reel v1 (13.0 s, 1080x1920, 30 fps, about -13.5 LUFS, peak -1.5 dBFS)
+`python3 build.py WORK OUT.mp4` (picture and sound), `--mix-only` for sound only (`mix.py`).
+- Clips: 4 Muse Video 2, sound: 1 music take + 1 effects sheet (Seed Audio 1.5). `audio/*.m4a` are copies of the takes.
+- `back` came back 10 s long for a 4 s request (billed as 4 s); the grab is at 3.9-6 s, so the edit cuts from the run to a punch-in on the hand.
+- Lift: Muse's own voice, unshifted. First half second at half speed for a longer calm beat; doors are drawn in code; music stops at 5.15 s.
+- Outfit pulled to one coral in LAB (`LOOK`), `back` lifted in brightness.
+- Known weak points: her look in the lift is more cross than dismayed; nails pink in the mirror shot, red in the grab; looser hair and drop earrings in the lift.
+- Event date, venue and stall number still to be confirmed by the client.

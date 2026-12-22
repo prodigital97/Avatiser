@@ -9,10 +9,15 @@ import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 FPS, W, H = 30, 1080, 1920
 HERE = os.path.dirname(os.path.abspath(__file__)); FD = os.path.join(HERE, "../../fonts/")
-# label, clip in-point (s), length on the timeline (s), speed
-SHOTS = [("open", .3, 1.6, 1), ("leave", .3, 2.4, 1), ("lift", .2, 3.5, 1), ("back", .2, 2.0, 1)]
+# clip, in-point (s), length on the timeline (s), speed, zoom, centre x, centre y, first piece of a shot
+SHOTS = [("open", .3, 1.6, 1, 1, .5, .5), ("leave", .3, 2.4, 1, 1, .5, .5),
+         ("lift", 0, 1.0, .5, 1, .5, .5), ("lift", .5, 2.6, 1, 1, .5, .5),
+         ("back", .1, 1.15, 1.5, 1, .5, .5), ("back", 3.95, 1.25, 1.6, 1.32, .30, .74)]
 CARD_LEN = 3.0
-exec(open(os.path.join(HERE, "edit.cfg.py")).read()) if os.path.exists(os.path.join(HERE, "edit.cfg.py")) else None
+LIFT_T, BACK_T = 4.0, 7.6                          # shot starts used by the doors and the sound
+# clip: (lightness gain, target a/b of the linen) so the outfit is one coral in every shot
+LOOK = {"open": (1.0, .75), "leave": (1.04, .85), "lift": (1.03, 0), "back": (1.16, .6)}
+CORAL = np.array([33.0, 19.5])
 T0 = np.cumsum([0] + [s[2] for s in SHOTS]); CARD = float(T0[-1]); DUR = CARD + CARD_LEN; NF = round(DUR * FPS)
 rng = np.random.default_rng(7); GR = [cv2.GaussianBlur(rng.normal(0, 1, (H, W)).astype(np.float32), (0, 0), .9) for _ in range(6)]
 def ease(t): t = min(1., max(0., t)); return 1 - (1 - t) ** 3
@@ -27,6 +32,14 @@ def load(work, label):
         if not ok: break
         o.append(im)
     return o, f
+
+def look(im, label):
+    g, k = LOOK[label]; l = cv2.cvtColor(im.astype(np.float32) / 255, cv2.COLOR_BGR2LAB); a, b = l[..., 1], l[..., 2]
+    if k:
+        h = np.degrees(np.arctan2(b, a)); c = np.hypot(a, b); m = np.clip((38 - h) / 8, 0, 1) * np.clip((h + 25) / 8, 0, 1) * np.clip((c - 13) / 8, 0, 1) * np.clip((l[..., 0] - 12) / 10, 0, 1)
+        m = cv2.GaussianBlur(m, (0, 0), 2) * k; t = np.arctan2(CORAL[1], CORAL[0]); l[..., 1] = a * (1 - m) + c * np.cos(t) * m; l[..., 2] = b * (1 - m) + c * np.sin(t) * m
+    if g != 1: x = l[..., 0] / 100; l[..., 0] = 100 * np.clip(x + (g - 1) * 2.6 * x * (1 - x) ** 1.6, 0, 1)
+    return (np.clip(cv2.cvtColor(l, cv2.COLOR_LAB2BGR), 0, 1) * 255).round().astype(np.uint8)
 
 def lift_doors(im, t):
     """Two dark, defocused steel doors slide away at the start of the lift shot."""
@@ -79,15 +92,20 @@ def frames(work, want=None):
         t = i / FPS
         if t >= CARD - 1e-6: im = C.frame(t - CARD)
         else:
-            k = int(np.searchsorted(T0, t + 1e-6, side="right") - 1); l, ss, _, sp = SHOTS[k]
+            k = int(np.searchsorted(T0, t + 1e-6, side="right") - 1); l, ss, _, sp, z, cx, cy = SHOTS[k]
             if cur[0] != l: cur = (l, *load(work, l))
-            im = cur[1][min(len(cur[1]) - 1, round((ss + (t - T0[k]) * sp) * cur[2]))]; im = cv2.resize(im, (W, H), interpolation=cv2.INTER_LANCZOS4)
-            if l == "lift": im = lift_doors(im, t - T0[k])
-            im = cv2.addWeighted(im, 1.25, cv2.GaussianBlur(im, (0, 0), 1.6), -.25, 0)
+            p = min(len(cur[1]) - 1.001, (ss + (t - T0[k]) * sp) * cur[2]); q = int(p); im = cur[1][q]
+            if sp < 1: im = cv2.addWeighted(im, 1 - (p - q), cur[1][q + 1], p - q, 0)      # slow part: blended frames
+            elif sp > 1: im = cv2.addWeighted(im, .6, cur[1][min(len(cur[1]) - 1, q + 1)], .4, 0)  # fast part: a little motion blur
+            im = look(im, l); h, w = im.shape[:2]; cw = min(w, h * 9 / 16) / z; ch = cw * 16 / 9
+            x = np.clip(cx * w - cw / 2, 0, w - cw); y = np.clip(cy * h - ch / 2, 0, h - ch); M = np.array([[W / cw, 0, -x * W / cw], [0, H / ch, -y * H / ch]])
+            im = cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REPLICATE)
+            if l == "lift": im = lift_doors(im, t - LIFT_T)
+            im = cv2.addWeighted(im, 1.35, cv2.GaussianBlur(im, (0, 0), 1.8), -.35, 0)
         yield grade(im, i)
 
 def mix(work, out):
-    import runpy; return runpy.run_path(os.path.join(HERE, "mix.py"))["mix"](work, out, SHOTS, T0, CARD, DUR)
+    import runpy; return runpy.run_path(os.path.join(HERE, "mix.py"))["mix"](work, out, CARD, DUR)
 
 if __name__ == "__main__":
     work, out = sys.argv[1].rstrip("/"), sys.argv[2]
