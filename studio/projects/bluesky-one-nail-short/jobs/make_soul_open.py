@@ -1,0 +1,11 @@
+"""Opening mirror shot on Soul 2.0 in the reference reel's measured palette, bottle small and soft. Usage: python3 make_soul_open.py OUT.json
+Seedream then only locks the real bottle label and nail gel; light, colour and skin stay as Soul made them."""
+import json, sys
+HEX = 'HEX VALUES: ["#71422a", "#85553c", "#f3ebe2", "#976753", "#877767", "#1d181a", "#ebe1d4", "#512c1e", "#b1a392", "#776254", "#a2836f", "#dbcfc0"]'
+def p(frame): return (f"{frame} An Indian woman of 26, warm golden-tan skin, softly angular oval face, large brown eyes, thick natural brows, straight nose, full lips, black hair in a loose low bun with a centre parting and fine strands falling at the temple. She leans towards a dressing-table mirror and we see her reflection from the chest up; head turned three-quarters, she fastens a tiny gold stud earring with both hands, eyes on herself, relaxed and sure. "
+ "She wears a muted coral-terracotta linen top with thin straps and a straight high neckline. Medium almond nails in deep glossy sapphire blue, the only blue in the picture. "
+ "A thin worn brass mirror edge and an off-white ledge cross the bottom of the frame. On the ledge, low and to the right, stands one very small plain black nail-polish bottle with a tall matte black cap, about the length of her little finger, 7 cm tall, less than half the height of her face, slightly out of focus. "
+ "Behind her, a tall window with sheer ivory curtains glows softly, with a taupe linen drape on the left. Large soft daylight from the window behind and one side, gentle warm bounce on her face, open brown shadows, no hard black, low contrast, creamy highlights, muted warm earth colours. "
+ "Shot on 35 mm motion-picture film, 85 mm lens, shallow depth of field, eyes and nails sharp, everything else soft; fine grain. Skin with pores, light freckles, slight redness and natural shine; light make-up, not retouched. A frame from a quiet film, not a studio advert. Natural hands with five fingers. No text. " + HEX)
+F = {"s1": "Vertical close-up film frame.", "s2": "Vertical medium close-up film frame, camera a little further back so more curtain and room show around her."}
+json.dump([{"label": f"soul_open_{k}", "body": {"prompt": p(v), "aspect_ratio": "9:16", "resolution": "1080p", "batch_size": 1}} for k, v in F.items()], open(sys.argv[1], "w"), indent=1)
