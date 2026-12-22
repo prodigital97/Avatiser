@@ -1,0 +1,59 @@
+[
+ {
+  "label": "talk_A",
+  "edit_window": "0-4.8 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 5,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "generate_audio": true,
+   "reference_images": [
+    {
+     "file": "/tmp/claude-0/s/909264505517/scratchpad/olivia/fix/02_talk.png"
+    }
+   ],
+   "prompt": "The shot opens on @Image 1 and keeps its framing. She speaks to the camera, in exact lip sync with @Audio 1, starting at once: \"So let me show you the four Olivia products you actually need to keep your routine simple.\" She is cheerful and inviting, like sharing a tip with a friend: smiling eyes, brows lifting on 'four' and 'actually', small nods, a warm smile on 'simple'. Never worried, no frown. She faces the lens with her head level. Lips press fully together on every m, b and p, lower lip touches the teeth on f and v, lips round on 'so', 'show' and 'you'; mouth closed once the line ends. The tube stays still, well below her chin. Filmed on a phone in one continuous take, tiny natural hand-held sway, natural blinks, visible pores and skin texture kept, window light constant. Her face, clothes, hair and room stay exactly as in the photo. The product keeps its size, shape and label. No music, no on-screen text, no cuts, no zoom, no morphing.",
+   "reference_audios": [
+    {
+     "file": "/tmp/claude-0/s/909264505517/scratchpad/olivia/vt/line2.mp3"
+    }
+   ]
+  }
+ },
+ {
+  "label": "talk_B",
+  "edit_window": "0-4.8 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 5,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "generate_audio": true,
+   "reference_images": [
+    {
+     "file": "/tmp/claude-0/s/909264505517/scratchpad/olivia/fix/02_talk.png"
+    }
+   ],
+   "prompt": "The shot opens on @Image 1 and keeps its framing. She speaks to the camera in a warm, bright young Indian woman's voice with a natural urban Indian English accent, close and dry, starting at once and saying only: \"So let me show you the four Olivia products you actually need to keep your routine simple.\" She is cheerful and inviting, like sharing a tip with a friend: smiling eyes, brows lifting on 'four' and 'actually', small nods, a warm smile on 'simple'. Never worried, no frown. She faces the lens with her head level. Lips press fully together on every m, b and p, lower lip touches the teeth on f and v, lips round on 'so', 'show' and 'you'; mouth closed once the line ends. The tube stays still, well below her chin. Filmed on a phone in one continuous take, tiny natural hand-held sway, natural blinks, visible pores and skin texture kept, window light constant. Her face, clothes, hair and room stay exactly as in the photo. The product keeps its size, shape and label. No music, no on-screen text, no cuts, no zoom, no morphing."
+  }
+ },
+ {
+  "label": "wash",
+  "edit_window": "0.3-2.0 s",
+  "kind": "video",
+  "body": {
+   "model": "muse-video-2",
+   "duration": 4,
+   "resolution": "720p",
+   "aspect_ratio": "adaptive",
+   "generate_audio": false,
+   "start_image": {
+    "file": "/tmp/claude-0/s/909264505517/scratchpad/olivia/fix/06_squeeze.png"
+   },
+   "prompt": "Animate from the start frame. She glances down at the gel in her palm, then back to the camera with a delighted smile, and lifts the tube a touch. The gel stays in her palm; nothing drips or falls; the cap stays closed. Filmed on a phone in one continuous take, tiny natural hand-held sway, natural blinks, visible pores and skin texture kept, window light constant. Her face, clothes, hair and room stay exactly as in the photo. The product keeps its size, shape and label. No music, no on-screen text, no cuts, no zoom, no morphing."
+  }
+ }
+]
