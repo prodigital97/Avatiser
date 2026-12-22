@@ -1,0 +1,20 @@
+"""Opening mirror shot in three castings (Seedream 5.5, 2K). Usage: WORK=<dir> python3 make_open.py OUT.json
+WORK/ref_bottle.png and WORK/ref_nail.png are crops of the site packshot Sapphire-Sernity.jpg."""
+import json, os, sys
+W = os.environ["WORK"].rstrip("/") + "/"
+CAST = {
+ "A": "an Indian woman, 26, medium wheatish-brown skin with a warm undertone, long oval face with a defined jaw, large deep-brown almond eyes, thick straight dark brows, a straight nose with a slightly rounded tip, full lips, a tiny mole under the left corner of the mouth, black hair in a loose low bun with a few strands escaping at the temples",
+ "B": "an Indian woman, 28, deep brown skin with a golden undertone, heart-shaped face with high cheekbones, wide-set dark eyes, softly arched full brows, a small broad nose with a tiny gold stud, wide full lips, natural black curls pinned up loosely with ringlets falling at the neck",
+ "C": "an Indian woman, 25, light-medium skin with a neutral olive undertone, softly square face, hooded hazel-brown eyes, dense natural brows, a slim nose with a slight bump on the bridge, medium lips with a clear cupid's bow, a few faint freckles over the nose, sleek dark-brown shoulder-length hair tucked behind one ear",
+}
+def prompt(who):
+    return (f"A candid film still, vertical, close shot into a dressing-table mirror: {who}. We see her as a reflection in the mirror, leaning in towards the glass from the chest up, head turned a little to the side, fastening a small gold drop earring with both hands, eyes on her own reflection, chin slightly lifted, lips closed, calm and sure of herself. "
+     "She wears a deep sapphire-blue satin top with thin straps, modest straight neckline, softly creased. "
+     "HER NAILS are the point of the picture: medium-length almond nails in the exact glossy sapphire-blue cat-eye gel of @image_2, a bright band of light glowing inside the deep blue, neat at the cuticles; at least five painted nails face the camera clearly. Every nail that can be seen is painted. "
+     "IN THE FOREGROUND, on this side of the mirror, stands exactly one bottle: the BLUESKY cat eye gel polish of @image_1, upright on the dressing table, label straight to the camera, slightly right of centre and low in the frame, fully inside the picture. Copy it exactly from @image_1: squat glossy black square-shouldered bottle, tall matte black cap, sapphire-blue band and clear tip at the top, gold four-petal butterfly emblem, white BLUESKY lettering, small lines CAT EYE and GEL POLISH below. Label sharp and readable. "
+     "STRICT PRODUCT SCALE LOCK: the bottle is about 8 cm tall and 3 cm wide, a little longer than her index finger; it looks large only because it stands close to the lens. Its reflection in the mirror shows just the plain black back of the bottle. "
+     "Set: an antique brass mirror edge running across the lower third, a dark walnut dressing table with fine scratches, a small black nail-curing lamp half in shadow at the left edge, cream panelled wall and a tall window with sheer cream curtains behind her in the reflection. "
+     "Light: soft late-afternoon daylight from that window, wrapping one side of her face, the other side falling into gentle warm shadow; dim room, muted cream, walnut and sapphire palette, slightly low contrast. "
+     "Her skin is real and unretouched: visible pores on the nose and cheeks, light redness around the nostrils, faint under-eye shadows, fine facial hair at the jaw, two or three small marks, slight natural shine on forehead and cheekbone; light everyday make-up. Fine creases on knuckles and fingers. "
+     "Shot on 35 mm film with a 50 mm lens, her eyes and nails in focus, fine grain, no beauty filter, no studio glow, not symmetrical, not posed. Natural hands with five fingers each. No other cosmetics or packs, no text except the bottle's own label.")
+json.dump([{"label": f"open_{k}", "kind": "image", "body": {"model": "seedream-5.5", "prompt": prompt(v), "aspect_ratio": "9:16", "resolution": "2k", "n": 1, "files": [W + "ref_bottle.png", W + "ref_nail.png"]}} for k, v in CAST.items()], open(sys.argv[1], "w"), indent=1)
