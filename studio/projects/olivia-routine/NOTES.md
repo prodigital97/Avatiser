@@ -63,3 +63,9 @@ build_v2.py: 13 cuts (12 shots plus a punch-in on "So, let's go!"), same audio, 
 Likeness in motion 0.27-0.42 from the outfit sheets (s05 looking up is the highest, 0.423).
 Version 2 delivered (Olivia-Vadodara-2027-Reel-v2.mp4, 44.9 s, -14 LUFS). Spoken lines checked on the final file. Awaiting the user's review, the stall number and confirmation of the event details.
 Client: "Vadodara" was mispronounced (heard as Badodara). Fixed with tools/voice_line.py: 4 takes in the approved voice ($0.046); take 3, prompted as Vuh-doh-duh-raa, replaces everything from "Visit" on (audio/closing_line_v2.m4a = WORK/audio/lj_v2.wav). For Indian place names, always give the voice model a phonetic spelling and check with a blind listen.
+
+## Seedream 5.5 realism test (tumbler shot, $0.055, jobs/make_realism_test.py)
+Idea from a page of long "describe a real phone photo + HEX values" prompts.
+- B, Seedream only (H sheet + portrait, long scene description with skin flaws, light, phone lens traits, clutter, HEX): most real skin, closest to H (best distance to the robe sheet 0.348; reel frame 0.374). Room is invented, so it changes per image; skin a little warmer and gaze not to camera.
+- A, Soul base + HEX and lens detail: no gain (0.410), larger hoops, white handle; HEX pushed the tumbler and robe colour. HEX in B did not hold the tumbler colour either: do not rely on HEX for product colours.
+- One image each, so a lead, not proof. Not tested yet: a shot with a labelled product, and the same room across several shots.
