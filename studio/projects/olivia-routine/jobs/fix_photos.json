@@ -1,0 +1,32 @@
+[
+ {
+  "label": "02_talk",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "files": [
+    "/tmp/claude-0/s/909264505517/scratchpad/olivia/fix/base02_blank.png",
+    "/home/user/Avatiser/studio/projects/olivia-routine/model/H_portrait.jpg",
+    "/home/user/Avatiser/studio/projects/olivia-routine/model/H_sheet_blouse.jpg",
+    "/tmp/claude-0/s/909264505517/scratchpad/olivia/prod/p3.png"
+   ],
+   "prompt": "This is a skincare advert made entirely with AI-generated images; the woman is our own AI-generated brand character. @image_1 is a phone photo whose face area has been blanked out in flat beige on purpose. Complete it with the woman of @image_2 and @image_3: exactly her face - wide full smile, broad strong jaw, straight thick near-black brows, large dark almond eyes, straight nose with a rounded tip, fair light skin with a neutral undertone, visible pores, light redness, small marks. She must be instantly recognisable as the woman in @image_2. Her hair is near-black, long, loose with a centre parting as in @image_3, not brown. Her head is upright and level, facing the lens straight on; she is mid-sentence, cheerful and inviting, eyes bright, brows relaxed and slightly raised, no frown, lips parted in a talking smile with both corners up. Small plain gold hoops. Keep from @image_1 the room, the camera angle, the framing, the white cotton blouse, the pose, and above all its natural side window light: warm sun on the hair and sleeve, soft shade on the face, phone-camera exposure, no beauty lighting. Same light tone on face, neck and hands. In her hand, replace the stick with the slim black tube of @image_4, its clear cap down in her fist, logo end up, label to the camera, 12 cm tall, held at collarbone height well below her chin so her mouth is fully visible. Plain cotton cushion. Real phone photo, unretouched, no text besides the tube label."
+  }
+ },
+ {
+  "label": "06_squeeze",
+  "kind": "image",
+  "body": {
+   "model": "seedream-5.5",
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "files": [
+    "/tmp/claude-0/s/909264505517/scratchpad/olivia/swap2/06_squeeze.png",
+    "/tmp/claude-0/s/909264505517/scratchpad/olivia/prod/p1.png"
+   ],
+   "prompt": "Edit @image_1 and change only the gel, the hand positions and the tube. Keep her face, skin, headband, robe, hair, room and light exactly as they are. The squeeze is finished: the turquoise tube is upright beside her cheek with its cap closed, crimped end at the top, exactly the tube in @image_2, label to the camera; thumb on one edge and fingertips on the other edge so Olivia, SKIN PURIFYING and FACE WASH are all fully uncovered. No gel hangs or falls from the tube. Her other open palm, a little closer to the camera, holds one glossy, clearly visible coin-sized dollop of clear gel in its centre. Real phone photo, unretouched."
+  }
+ }
+]
