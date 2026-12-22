@@ -127,3 +127,5 @@ base_12_table,higgsfield_api,soul_2,done,0.0057,,base (01a29b15-8d36-730c-b89a-e
 05_pouch,argo,seedream-5.5,done,0.0335,,/tmp/claude-0/s/909264505517/scratchpad/olivia/swap3/05_pouch.png
 02_talk,argo,seedream-5.5,done,0.0335,45,/tmp/claude-0/s/909264505517/scratchpad/olivia/swap3/02_talk.png
 11_sun,argo,seedream-5.5,done,0.0375,49,/tmp/claude-0/s/909264505517/scratchpad/olivia/swap3/11_sun.png
+02_talk,argo,seedream-5.5,lost to timeout (billed),0.0335,,
+11_sun,argo,seedream-5.5,lost to timeout (billed),0.0375,,
